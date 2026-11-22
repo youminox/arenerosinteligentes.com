@@ -61,6 +61,9 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
+  verification: {
+    google: "172C7_Myoxhj0Y7awkbiE22513T05NSfBYUdmPFvxgY",
+  },
   formatDetection: { telephone: false },
 };
 
