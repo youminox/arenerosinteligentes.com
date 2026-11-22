@@ -1,0 +1,2082 @@
+[
+  {
+    "slug": "resenas-areneros",
+    "pillar": "resenas-areneros",
+    "isPillar": true,
+    "isTransactional": true,
+    "primaryKeyword": "reseñas de areneros inteligentes",
+    "path": "/resenas-areneros/"
+  },
+  {
+    "slug": "comparativas",
+    "pillar": "comparativas",
+    "isPillar": true,
+    "isTransactional": true,
+    "primaryKeyword": "comparativa areneros autolimpiables",
+    "path": "/comparativas/"
+  },
+  {
+    "slug": "mejores-areneros",
+    "pillar": "mejores-areneros",
+    "isPillar": true,
+    "isTransactional": true,
+    "primaryKeyword": "mejores areneros inteligentes autolimpiables",
+    "path": "/mejores-areneros/"
+  },
+  {
+    "slug": "arenas-y-consumibles",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": true,
+    "isTransactional": false,
+    "primaryKeyword": "arena para arenero inteligente",
+    "path": "/arenas-y-consumibles/"
+  },
+  {
+    "slug": "adaptacion-y-comportamiento",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": true,
+    "isTransactional": false,
+    "primaryKeyword": "cómo acostumbrar a un gato al arenero automático",
+    "path": "/adaptacion-y-comportamiento/"
+  },
+  {
+    "slug": "limpieza-y-olores",
+    "pillar": "limpieza-y-olores",
+    "isPillar": true,
+    "isTransactional": false,
+    "primaryKeyword": "cómo limpiar un arenero inteligente y eliminar olores",
+    "path": "/limpieza-y-olores/"
+  },
+  {
+    "slug": "configuracion-y-problemas",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": true,
+    "isTransactional": false,
+    "primaryKeyword": "problemas y errores de areneros inteligentes",
+    "path": "/configuracion-y-problemas/"
+  },
+  {
+    "slug": "salud-e-higiene-felina",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": true,
+    "isTransactional": false,
+    "primaryKeyword": "monitoreo de salud urinaria en arenero inteligente",
+    "path": "/salud-e-higiene-felina/"
+  },
+  {
+    "slug": "hogar-y-ubicacion",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": true,
+    "isTransactional": false,
+    "primaryKeyword": "dónde colocar el arenero inteligente en casa",
+    "path": "/hogar-y-ubicacion/"
+  },
+  {
+    "slug": "tecnologia-smart-pet",
+    "pillar": "tecnologia-smart-pet",
+    "isPillar": true,
+    "isTransactional": false,
+    "primaryKeyword": "tecnología de sensores en areneros inteligentes",
+    "path": "/tecnologia-smart-pet/"
+  },
+  {
+    "slug": "petkit-pura-max-2",
+    "pillar": "resenas-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "Petkit Pura Max 2 opiniones y reseña",
+    "path": "/resenas-areneros/petkit-pura-max-2/"
+  },
+  {
+    "slug": "litter-robot-4-whisker",
+    "pillar": "resenas-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "Litter-Robot 4 opiniones y análisis",
+    "path": "/resenas-areneros/litter-robot-4-whisker/"
+  },
+  {
+    "slug": "neakasa-m1-arenero-abierto",
+    "pillar": "resenas-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "Neakasa M1 opiniones y reseña",
+    "path": "/resenas-areneros/neakasa-m1-arenero-abierto/"
+  },
+  {
+    "slug": "petkit-purobot-ultra-camara-ia",
+    "pillar": "resenas-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "Petkit Purobot Ultra reseña cámara IA",
+    "path": "/resenas-areneros/petkit-purobot-ultra-camara-ia/"
+  },
+  {
+    "slug": "petkit-pura-x-autolimpiable",
+    "pillar": "resenas-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "Petkit Pura X opiniones y análisis",
+    "path": "/resenas-areneros/petkit-pura-x-autolimpiable/"
+  },
+  {
+    "slug": "catlink-scooper-pro-ultra",
+    "pillar": "resenas-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "Catlink Scooper Pro Ultra opiniones",
+    "path": "/resenas-areneros/catlink-scooper-pro-ultra/"
+  },
+  {
+    "slug": "catlink-baymax-compacto",
+    "pillar": "resenas-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "Catlink BayMax reseña y opiniones",
+    "path": "/resenas-areneros/catlink-baymax-compacto/"
+  },
+  {
+    "slug": "meowant-mw-sc01-autolimpiable",
+    "pillar": "resenas-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "MeoWant arenero autolimpiable opiniones",
+    "path": "/resenas-areneros/meowant-mw-sc01-autolimpiable/"
+  },
+  {
+    "slug": "meowant-mw-sc02-entrada-baja",
+    "pillar": "resenas-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "MeoWant MW-SC02 reseña y precio",
+    "path": "/resenas-areneros/meowant-mw-sc02-entrada-baja/"
+  },
+  {
+    "slug": "petsafe-scoopfree-cristales",
+    "pillar": "resenas-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "PetSafe ScoopFree opiniones cristales",
+    "path": "/resenas-areneros/petsafe-scoopfree-cristales/"
+  },
+  {
+    "slug": "petsafe-scoopfree-smartspin",
+    "pillar": "resenas-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "PetSafe ScoopFree SmartSpin reseña",
+    "path": "/resenas-areneros/petsafe-scoopfree-smartspin/"
+  },
+  {
+    "slug": "catgenie-ai-lavable-desague",
+    "pillar": "resenas-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "CatGenie AI opiniones arenero lavable",
+    "path": "/resenas-areneros/catgenie-ai-lavable-desague/"
+  },
+  {
+    "slug": "popur-x5-bandeja-abierta",
+    "pillar": "resenas-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "Popur X5 opiniones arenero abierto",
+    "path": "/resenas-areneros/popur-x5-bandeja-abierta/"
+  },
+  {
+    "slug": "airrobo-arenero-autolimpiable",
+    "pillar": "resenas-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "AirRobo arenero autolimpiable opiniones",
+    "path": "/resenas-areneros/airrobo-arenero-autolimpiable/"
+  },
+  {
+    "slug": "petree-2-generacion-wifi",
+    "pillar": "resenas-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "Petree arenero autolimpiable opiniones",
+    "path": "/resenas-areneros/petree-2-generacion-wifi/"
+  },
+  {
+    "slug": "els-pet-arenero-inteligente-uv",
+    "pillar": "resenas-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "ELS PET arenero inteligente opiniones",
+    "path": "/resenas-areneros/els-pet-arenero-inteligente-uv/"
+  },
+  {
+    "slug": "homerunpet-cs106-smart-litter",
+    "pillar": "resenas-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "Homerunpet arenero inteligente reseña",
+    "path": "/resenas-areneros/homerunpet-cs106-smart-litter/"
+  },
+  {
+    "slug": "tonepie-t1-pro-autolimpiable",
+    "pillar": "resenas-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "Tonepie T1 Pro arenero opiniones",
+    "path": "/resenas-areneros/tonepie-t1-pro-autolimpiable/"
+  },
+  {
+    "slug": "petpivot-autoscooper-11-abierto",
+    "pillar": "resenas-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "PetPivot AutoScooper 11 opiniones",
+    "path": "/resenas-areneros/petpivot-autoscooper-11-abierto/"
+  },
+  {
+    "slug": "chillx-autoegg-compacto",
+    "pillar": "resenas-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "ChillX AutoEgg opiniones reseña",
+    "path": "/resenas-areneros/chillx-autoegg-compacto/"
+  },
+  {
+    "slug": "litter-robot-4-vs-petkit-pura-max-2",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "Litter-Robot 4 vs Petkit Pura Max 2",
+    "path": "/comparativas/litter-robot-4-vs-petkit-pura-max-2/"
+  },
+  {
+    "slug": "neakasa-m1-vs-petkit-pura-max-2",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "Neakasa M1 vs Petkit Pura Max 2",
+    "path": "/comparativas/neakasa-m1-vs-petkit-pura-max-2/"
+  },
+  {
+    "slug": "petkit-pura-max-2-vs-petkit-pura-x",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "Petkit Pura Max 2 vs Pura X",
+    "path": "/comparativas/petkit-pura-max-2-vs-petkit-pura-x/"
+  },
+  {
+    "slug": "petkit-purobot-ultra-vs-litter-robot-4",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "Petkit Purobot Ultra vs Litter-Robot 4",
+    "path": "/comparativas/petkit-purobot-ultra-vs-litter-robot-4/"
+  },
+  {
+    "slug": "catlink-scooper-pro-vs-petkit-pura-max",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "Catlink vs Petkit Pura Max",
+    "path": "/comparativas/catlink-scooper-pro-vs-petkit-pura-max/"
+  },
+  {
+    "slug": "meowant-sc01-vs-catlink-baymax",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "MeoWant vs Catlink BayMax",
+    "path": "/comparativas/meowant-sc01-vs-catlink-baymax/"
+  },
+  {
+    "slug": "neakasa-m1-vs-popur-x5",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "Neakasa M1 vs Popur X5",
+    "path": "/comparativas/neakasa-m1-vs-popur-x5/"
+  },
+  {
+    "slug": "petsafe-scoopfree-vs-tambor-rotatorio",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "PetSafe ScoopFree vs arenero tambor rotatorio",
+    "path": "/comparativas/petsafe-scoopfree-vs-tambor-rotatorio/"
+  },
+  {
+    "slug": "arenero-inteligente-cerrado-vs-abierto",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "arenero inteligente cerrado vs abierto",
+    "path": "/comparativas/arenero-inteligente-cerrado-vs-abierto/"
+  },
+  {
+    "slug": "arenero-autolimpiable-automatico-vs-semiautomatico",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "arenero automatico vs semiautomatico",
+    "path": "/comparativas/arenero-autolimpiable-automatico-vs-semiautomatico/"
+  },
+  {
+    "slug": "catgenie-lavable-vs-arenero-con-bolsas",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "CatGenie vs arenero autolimpiable con bolsas",
+    "path": "/comparativas/catgenie-lavable-vs-arenero-con-bolsas/"
+  },
+  {
+    "slug": "airrobo-vs-tonepie-vs-els-pet",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "AirRobo vs Tonepie vs ELS PET",
+    "path": "/comparativas/airrobo-vs-tonepie-vs-els-pet/"
+  },
+  {
+    "slug": "arena-bentonita-vs-arena-tofu-en-arenero-automatico",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "arena bentonita vs tofu arenero automatico",
+    "path": "/comparativas/arena-bentonita-vs-arena-tofu-en-arenero-automatico/"
+  },
+  {
+    "slug": "desodorizador-petkit-n50-vs-purificador-smart-spray",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "desodorizador Petkit N50 vs purificador inteligente",
+    "path": "/comparativas/desodorizador-petkit-n50-vs-purificador-smart-spray/"
+  },
+  {
+    "slug": "alfombrilla-panal-doble-capa-vs-rampa-recolectora",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "alfombrilla panal vs rampa arenero inteligente",
+    "path": "/comparativas/alfombrilla-panal-doble-capa-vs-rampa-recolectora/"
+  },
+  {
+    "slug": "mejores-areneros-inteligentes-calidad-precio",
+    "pillar": "mejores-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores areneros inteligentes calidad precio",
+    "path": "/mejores-areneros/mejores-areneros-inteligentes-calidad-precio/"
+  },
+  {
+    "slug": "mejores-areneros-automaticos-gatos-grandes-maine-coon",
+    "pillar": "mejores-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores areneros automaticos gatos grandes",
+    "path": "/mejores-areneros/mejores-areneros-automaticos-gatos-grandes-maine-coon/"
+  },
+  {
+    "slug": "mejores-areneros-inteligentes-para-varios-gatos",
+    "pillar": "mejores-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores areneros inteligentes para varios gatos",
+    "path": "/mejores-areneros/mejores-areneros-inteligentes-para-varios-gatos/"
+  },
+  {
+    "slug": "mejores-areneros-autolimpiables-baratos-economicos",
+    "pillar": "mejores-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores areneros autolimpiables baratos",
+    "path": "/mejores-areneros/mejores-areneros-autolimpiables-baratos-economicos/"
+  },
+  {
+    "slug": "mejores-areneros-inteligentes-silenciosos-dormitorio",
+    "pillar": "mejores-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "areneros inteligentes mas silenciosos",
+    "path": "/mejores-areneros/mejores-areneros-inteligentes-silenciosos-dormitorio/"
+  },
+  {
+    "slug": "mejores-areneros-inteligentes-abiertos-sin-techo",
+    "pillar": "mejores-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores areneros automaticos abiertos",
+    "path": "/mejores-areneros/mejores-areneros-inteligentes-abiertos-sin-techo/"
+  },
+  {
+    "slug": "mejores-areneros-inteligentes-compactos-pisos-pequenos",
+    "pillar": "mejores-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "areneros inteligentes compactos pequenos",
+    "path": "/mejores-areneros/mejores-areneros-inteligentes-compactos-pisos-pequenos/"
+  },
+  {
+    "slug": "mejores-areneros-inteligentes-con-camara-y-app-wifi",
+    "pillar": "mejores-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "areneros inteligentes con camara y app wifi",
+    "path": "/mejores-areneros/mejores-areneros-inteligentes-con-camara-y-app-wifi/"
+  },
+  {
+    "slug": "mejores-areneros-entrada-baja-gatos-mayores-senior",
+    "pillar": "mejores-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "areneros automaticos gatos mayores artrosis",
+    "path": "/mejores-areneros/mejores-areneros-entrada-baja-gatos-mayores-senior/"
+  },
+  {
+    "slug": "mejores-arenas-aglomerantes-para-arenero-automatico",
+    "pillar": "mejores-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores arenas para arenero automatico",
+    "path": "/mejores-areneros/mejores-arenas-aglomerantes-para-arenero-automatico/"
+  },
+  {
+    "slug": "mejores-bolsas-recambio-compatibles-arenero-inteligente",
+    "pillar": "mejores-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "bolsas recambio arenero inteligente",
+    "path": "/mejores-areneros/mejores-bolsas-recambio-compatibles-arenero-inteligente/"
+  },
+  {
+    "slug": "mejores-desodorizadores-y-filtros-carbon-arenero",
+    "pillar": "mejores-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "desodorizador arenero inteligente carbon",
+    "path": "/mejores-areneros/mejores-desodorizadores-y-filtros-carbon-arenero/"
+  },
+  {
+    "slug": "mejores-alfombrillas-y-rampas-antidesperdicio-arena",
+    "pillar": "mejores-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejor alfombrilla arenero gatos panal",
+    "path": "/mejores-areneros/mejores-alfombrillas-y-rampas-antidesperdicio-arena/"
+  },
+  {
+    "slug": "mejores-muebles-para-ocultar-arenero-inteligente",
+    "pillar": "mejores-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mueble para ocultar arenero automatico",
+    "path": "/mejores-areneros/mejores-muebles-para-ocultar-arenero-inteligente/"
+  },
+  {
+    "slug": "kit-completo-accesorios-imprescindibles-arenero-inteligente",
+    "pillar": "mejores-areneros",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "accesorios arenero inteligente amazon",
+    "path": "/mejores-areneros/kit-completo-accesorios-imprescindibles-arenero-inteligente/"
+  },
+  {
+    "slug": "granulometria-ideal-arena-arenero-automatico",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "tamaño grano arena arenero automatico",
+    "path": "/arenas-y-consumibles/granulometria-ideal-arena-arenero-automatico/"
+  },
+  {
+    "slug": "por-que-arena-aglomerante-se-pega-al-tambor",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arena se pega al arenero automatico",
+    "path": "/arenas-y-consumibles/por-que-arena-aglomerante-se-pega-al-tambor/"
+  },
+  {
+    "slug": "como-usar-arena-de-tofu-en-petkit-y-catlink",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arena de tofu en arenero petkit",
+    "path": "/arenas-y-consumibles/como-usar-arena-de-tofu-en-petkit-y-catlink/"
+  },
+  {
+    "slug": "se-puede-usar-arena-de-silice-en-arenero-tambor",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arena de silice en arenero autolimpiable",
+    "path": "/arenas-y-consumibles/se-puede-usar-arena-de-silice-en-arenero-tambor/"
+  },
+  {
+    "slug": "peligro-polvo-arena-en-sensores-laser-infrarrojos",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arena sin polvo para sensores arenero",
+    "path": "/arenas-y-consumibles/peligro-polvo-arena-en-sensores-laser-infrarrojos/"
+  },
+  {
+    "slug": "cuantos-kilos-de-arena-gasta-un-arenero-inteligente-al-mes",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cuanta arena gasta un arenero automatico",
+    "path": "/arenas-y-consumibles/cuantos-kilos-de-arena-gasta-un-arenero-inteligente-al-mes/"
+  },
+  {
+    "slug": "arena-de-maiz-y-mandioca-en-areneros-autolimpiables",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arena de maiz yuca arenero automatico",
+    "path": "/arenas-y-consumibles/arena-de-maiz-y-mandioca-en-areneros-autolimpiables/"
+  },
+  {
+    "slug": "como-mezclar-bentonita-y-tofu-proporcion-70-30",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "mezclar arena tofu y bentonita arenero",
+    "path": "/arenas-y-consumibles/como-mezclar-bentonita-y-tofu-proporcion-70-30/"
+  },
+  {
+    "slug": "por-que-nunca-usar-pellets-de-madera-pino-en-tambor",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "pellets de madera en arenero automatico",
+    "path": "/arenas-y-consumibles/por-que-nunca-usar-pellets-de-madera-pino-en-tambor/"
+  },
+  {
+    "slug": "linea-max-de-llenado-de-arena-que-pasa-si-pones-demasiada",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "nivel maximo arena arenero inteligente",
+    "path": "/arenas-y-consumibles/linea-max-de-llenado-de-arena-que-pasa-si-pones-demasiada/"
+  },
+  {
+    "slug": "tiempo-de-espera-aglomeracion-3-5-7-o-15-minutos",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "tiempo de espera limpieza arenero inteligente",
+    "path": "/arenas-y-consumibles/tiempo-de-espera-aglomeracion-3-5-7-o-15-minutos/"
+  },
+  {
+    "slug": "como-colocar-bolsa-cajon-arenero-sin-bloquear-sensor-lleno",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "error cajon lleno bolsa arenero inteligente",
+    "path": "/arenas-y-consumibles/como-colocar-bolsa-cajon-arenero-sin-bloquear-sensor-lleno/"
+  },
+  {
+    "slug": "se-pueden-usar-bolsas-de-basura-normales-en-arenero-automatico",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "usar bolsas normales en arenero automatico",
+    "path": "/arenas-y-consumibles/se-pueden-usar-bolsas-de-basura-normales-en-arenero-automatico/"
+  },
+  {
+    "slug": "cada-cuanto-cambiar-toda-la-arena-del-tambor-vaciado-total",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cada cuanto vaciar toda la arena arenero automatico",
+    "path": "/arenas-y-consumibles/cada-cuanto-cambiar-toda-la-arena-del-tambor-vaciado-total/"
+  },
+  {
+    "slug": "arena-perfumada-vs-arena-sin-aroma-en-areneros-cerrados",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arena con olor o sin olor arenero cerrado",
+    "path": "/arenas-y-consumibles/arena-perfumada-vs-arena-sin-aroma-en-areneros-cerrados/"
+  },
+  {
+    "slug": "como-evitar-que-la-arena-salga-disparada-al-saltar-el-gato",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "evitar que el gato saque arena del arenero",
+    "path": "/arenas-y-consumibles/como-evitar-que-la-arena-salga-disparada-al-saltar-el-gato/"
+  },
+  {
+    "slug": "spray-antiadherente-silicona-alimentaria-para-lona-tambor",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "evitar que la arena se pegue al fondo del arenero",
+    "path": "/arenas-y-consumibles/spray-antiadherente-silicona-alimentaria-para-lona-tambor/"
+  },
+  {
+    "slug": "que-hacer-con-los-grumos-de-arena-de-tofu-inodoro-o-basura",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "tirar arena de tofu al inodoro arenero",
+    "path": "/arenas-y-consumibles/que-hacer-con-los-grumos-de-arena-de-tofu-inodoro-o-basura/"
+  },
+  {
+    "slug": "como-conservar-sacos-de-arena-aglomerante-sin-que-cojan-humedad",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "conservar arena aglomerante humedad",
+    "path": "/arenas-y-consumibles/como-conservar-sacos-de-arena-aglomerante-sin-que-cojan-humedad/"
+  },
+  {
+    "slug": "cuanto-dura-un-recambio-desodorizante-n50-y-como-saber-si-caduco",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cuanto dura recambio petkit n50",
+    "path": "/arenas-y-consumibles/cuanto-dura-un-recambio-desodorizante-n50-y-como-saber-si-caduco/"
+  },
+  {
+    "slug": "como-elegir-tamiz-rejilla-fina-o-gruesa-en-arenero-inteligente",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cambiar rejilla tamiz arenero inteligente",
+    "path": "/arenas-y-consumibles/como-elegir-tamiz-rejilla-fina-o-gruesa-en-arenero-inteligente/"
+  },
+  {
+    "slug": "arena-con-indicador-de-ph-cambio-de-color-en-areneros-automaticos",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arena cambio de color ph arenero automatico",
+    "path": "/arenas-y-consumibles/arena-con-indicador-de-ph-cambio-de-color-en-areneros-automaticos/"
+  },
+  {
+    "slug": "por-que-la-arena-de-bentonita-barata-forma-barro-gris",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "diferencia bentonita sodica y calcica gatos",
+    "path": "/arenas-y-consumibles/por-que-la-arena-de-bentonita-barata-forma-barro-gris/"
+  },
+  {
+    "slug": "bicarbonato-o-carbon-activado-en-arena-de-arenero-automatico",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "echar carbon activado o bicarbonato arenero automatico",
+    "path": "/arenas-y-consumibles/bicarbonato-o-carbon-activado-en-arena-de-arenero-automatico/"
+  },
+  {
+    "slug": "como-reciclar-y-desechar-las-bolsas-del-arenero-inteligente",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "donde tirar bolsas arena de gato contenedor",
+    "path": "/arenas-y-consumibles/como-reciclar-y-desechar-las-bolsas-del-arenero-inteligente/"
+  },
+  {
+    "slug": "peso-especifico-de-la-arena-por-que-4-litros-no-son-4-kilos",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cuantos kilos son 5 litros de arena para gatos",
+    "path": "/arenas-y-consumibles/peso-especifico-de-la-arena-por-que-4-litros-no-son-4-kilos/"
+  },
+  {
+    "slug": "arenas-hipoalergenicas-para-gatos-con-asma-en-arenero-automatico",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arena para gatos con asma arenero automatico",
+    "path": "/arenas-y-consumibles/arenas-hipoalergenicas-para-gatos-con-asma-en-arenero-automatico/"
+  },
+  {
+    "slug": "como-saber-cuando-falta-arena-en-el-arenero-notificacion-app",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "alerta poca arena app arenero inteligente",
+    "path": "/arenas-y-consumibles/como-saber-cuando-falta-arena-en-el-arenero-notificacion-app/"
+  },
+  {
+    "slug": "comparativa-costo-anual-consumibles-petkit-vs-litter-robot-vs-neakasa",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "gasto anual bolsas y arena arenero inteligente",
+    "path": "/arenas-y-consumibles/comparativa-costo-anual-consumibles-petkit-vs-litter-robot-vs-neakasa/"
+  },
+  {
+    "slug": "guia-de-transicion-para-cambiar-de-marca-de-arena-en-arenero-inteligente",
+    "pillar": "arenas-y-consumibles",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cambiar tipo de arena gato arenero automatico",
+    "path": "/arenas-y-consumibles/guia-de-transicion-para-cambiar-de-marca-de-arena-en-arenero-inteligente/"
+  },
+  {
+    "slug": "como-acostumbrar-gato-miedoso-arenero-inteligente",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "acostumbrar gato miedoso arenero automatico",
+    "path": "/adaptacion-y-comportamiento/como-acostumbrar-gato-miedoso-arenero-inteligente/"
+  },
+  {
+    "slug": "peso-minimo-gatitos-arenero-automatico-modo-manual",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "peso minimo gatito arenero automatico",
+    "path": "/adaptacion-y-comportamiento/peso-minimo-gatitos-arenero-automatico-modo-manual/"
+  },
+  {
+    "slug": "por-que-mi-gato-se-queda-mirando-girar-el-arenero-inteligente",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "gato mira girar arenero automatico y lo para",
+    "path": "/adaptacion-y-comportamiento/por-que-mi-gato-se-queda-mirando-girar-el-arenero-inteligente/"
+  },
+  {
+    "slug": "donde-poner-el-arenero-viejo-durante-la-transicion-al-automatico",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "quitar arenero viejo al poner arenero automatico",
+    "path": "/adaptacion-y-comportamiento/donde-poner-el-arenero-viejo-durante-la-transicion-al-automatico/"
+  },
+  {
+    "slug": "adaptacion-gatos-senior-mayores-con-artrosis-al-arenero-automatico",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arenero automatico para gato mayor con artrosis",
+    "path": "/adaptacion-y-comportamiento/adaptacion-gatos-senior-mayores-con-artrosis-al-arenero-automatico/"
+  },
+  {
+    "slug": "cuantos-areneros-inteligentes-necesito-para-2-3-o-4-gatos",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cuantos areneros automaticos para 2 o 3 gatos",
+    "path": "/adaptacion-y-comportamiento/cuantos-areneros-inteligentes-necesito-para-2-3-o-4-gatos/"
+  },
+  {
+    "slug": "mi-gato-orina-de-pie-contra-la-pared-del-arenero-solucion",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "gato orina de pie en arenero automatico",
+    "path": "/adaptacion-y-comportamiento/mi-gato-orina-de-pie-contra-la-pared-del-arenero-solucion/"
+  },
+  {
+    "slug": "mi-gato-entra-al-arenero-con-la-cabeza-hacia-adentro-y-orina-fuera",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "gato no se gira en el arenero y orina fuera",
+    "path": "/adaptacion-y-comportamiento/mi-gato-entra-al-arenero-con-la-cabeza-hacia-adentro-y-orina-fuera/"
+  },
+  {
+    "slug": "feromonas-feliway-y-catnip-para-aceptar-el-arenero-automatico",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "usar feliway o catnip para arenero nuevo",
+    "path": "/adaptacion-y-comportamiento/feromonas-feliway-y-catnip-para-aceptar-el-arenero-automatico/"
+  },
+  {
+    "slug": "mi-gato-duerme-o-juega-dentro-del-arenero-inteligente",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "gato duerme dentro del arenero automatico",
+    "path": "/adaptacion-y-comportamiento/mi-gato-duerme-o-juega-dentro-del-arenero-inteligente/"
+  },
+  {
+    "slug": "adaptar-gato-ciego-o-sordo-a-un-arenero-autolimpiable",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arenero automatico para gato ciego o sordo",
+    "path": "/adaptacion-y-comportamiento/adaptar-gato-ciego-o-sordo-a-un-arenero-autolimpiable/"
+  },
+  {
+    "slug": "como-evitar-que-un-gato-bloquee-a-otro-en-el-arenero-multicat",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "un gato no deja entrar a otro al arenero",
+    "path": "/adaptacion-y-comportamiento/como-evitar-que-un-gato-bloquee-a-otro-en-el-arenero-multicat/"
+  },
+  {
+    "slug": "mi-gato-hace-pipi-en-el-arenero-inteligente-pero-caca-fuera",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "gato hace pipi en arenero pero caca fuera",
+    "path": "/adaptacion-y-comportamiento/mi-gato-hace-pipi-en-el-arenero-inteligente-pero-caca-fuera/"
+  },
+  {
+    "slug": "escarbar-en-las-paredes-de-plastico-del-arenero-sin-tapar",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "gato rasca paredes del arenero y no tapa",
+    "path": "/adaptacion-y-comportamiento/escarbar-en-las-paredes-de-plastico-del-arenero-sin-tapar/"
+  },
+  {
+    "slug": "como-acostumbrar-a-un-gato-rescatado-o-feral-al-arenero-automatico",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "acostumbrar gato adulto rescatado arenero automatico",
+    "path": "/adaptacion-y-comportamiento/como-acostumbrar-a-un-gato-rescatado-o-feral-al-arenero-automatico/"
+  },
+  {
+    "slug": "que-hacer-si-el-arenero-giro-y-asusto-a-mi-gato",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "mi gato se asusto con el arenero automatico",
+    "path": "/adaptacion-y-comportamiento/que-hacer-si-el-arenero-giro-y-asusto-a-mi-gato/"
+  },
+  {
+    "slug": "razas-de-gatos-grandes-tabla-de-medidas-de-tambor-necesarias",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "tamano arenero automatico segun raza de gato",
+    "path": "/adaptacion-y-comportamiento/razas-de-gatos-grandes-tabla-de-medidas-de-tambor-necesarias/"
+  },
+  {
+    "slug": "gatos-braquicefalos-persas-y-exoticos-en-areneros-inteligentes",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arenero inteligente para gato persa",
+    "path": "/adaptacion-y-comportamiento/gatos-braquicefalos-persas-y-exoticos-en-areneros-inteligentes/"
+  },
+  {
+    "slug": "como-evitar-que-el-perro-coma-del-arenero-del-gato",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "evitar que el perro coma caca del arenero",
+    "path": "/adaptacion-y-comportamiento/como-evitar-que-el-perro-coma-del-arenero-del-gato/"
+  },
+  {
+    "slug": "por-que-mi-gato-entra-y-sale-del-arenero-sin-hacer-nada",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "gato entra y sale del arenero sin hacer nada",
+    "path": "/adaptacion-y-comportamiento/por-que-mi-gato-entra-y-sale-del-arenero-sin-hacer-nada/"
+  },
+  {
+    "slug": "uso-de-premios-y-refuerzo-positivo-en-el-arenero-inteligente",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "dar premios al gato por usar arenero automatico",
+    "path": "/adaptacion-y-comportamiento/uso-de-premios-y-refuerzo-positivo-en-el-arenero-inteligente/"
+  },
+  {
+    "slug": "como-afecta-una-mudanza-al-uso-del-arenero-inteligente",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "mudanza con gato y arenero inteligente",
+    "path": "/adaptacion-y-comportamiento/como-afecta-una-mudanza-al-uso-del-arenero-inteligente/"
+  },
+  {
+    "slug": "gatas-esterilizadas-o-recien-operadas-pueden-usar-arenero-automatico",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "gato recien esterilizado arenero automatico",
+    "path": "/adaptacion-y-comportamiento/gatas-esterilizadas-o-recien-operadas-pueden-usar-arenero-automatico/"
+  },
+  {
+    "slug": "por-que-mi-gato-maulla-antes-de-entrar-al-arenero",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "gato maulla al entrar al arenero",
+    "path": "/adaptacion-y-comportamiento/por-que-mi-gato-maulla-antes-de-entrar-al-arenero/"
+  },
+  {
+    "slug": "tiempo-medio-que-tarda-un-gato-en-hacer-sus-necesidades-datos-app",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cuanto tiempo pasa un gato en el arenero",
+    "path": "/adaptacion-y-comportamiento/tiempo-medio-que-tarda-un-gato-en-hacer-sus-necesidades-datos-app/"
+  },
+  {
+    "slug": "como-enseñar-a-varios-gatos-a-compartir-el-mismo-arenero-inteligente",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "dos gatos comparten un arenero inteligente",
+    "path": "/adaptacion-y-comportamiento/como-enseñar-a-varios-gatos-a-compartir-el-mismo-arenero-inteligente/"
+  },
+  {
+    "slug": "mi-gato-saca-la-arena-con-las-patas-por-juego",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "gato saca toda la arena del arenero jugando",
+    "path": "/adaptacion-y-comportamiento/mi-gato-saca-la-arena-con-las-patas-por-juego/"
+  },
+  {
+    "slug": "impacto-del-estres-felino-en-las-visitas-al-arenero",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "estres felino cambios en el uso del arenero",
+    "path": "/adaptacion-y-comportamiento/impacto-del-estres-felino-en-las-visitas-al-arenero/"
+  },
+  {
+    "slug": "gatos-de-tres-patas-o-con-movilidad-reducida-en-areneros-automaticos",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arenero automatico para gato con tres patas",
+    "path": "/adaptacion-y-comportamiento/gatos-de-tres-patas-o-con-movilidad-reducida-en-areneros-automaticos/"
+  },
+  {
+    "slug": "checklist-de-los-primeros-14-dias-con-tu-arenero-inteligente",
+    "pillar": "adaptacion-y-comportamiento",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "primeros dias con arenero inteligente",
+    "path": "/adaptacion-y-comportamiento/checklist-de-los-primeros-14-dias-con-tu-arenero-inteligente/"
+  },
+  {
+    "slug": "como-eliminar-olor-amoniaco-arenero-inteligente",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "eliminar olor amoniaco arenero inteligente",
+    "path": "/limpieza-y-olores/como-eliminar-olor-amoniaco-arenero-inteligente/"
+  },
+  {
+    "slug": "carbon-activado-vs-ozono-vs-spray-en-areneros",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "carbon activado vs ozono arenero gatos",
+    "path": "/limpieza-y-olores/carbon-activado-vs-ozono-vs-spray-en-areneros/"
+  },
+  {
+    "slug": "como-desmontar-y-lavar-el-tambor-sin-mojar-la-base",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como lavar tambor arenero inteligente",
+    "path": "/limpieza-y-olores/como-desmontar-y-lavar-el-tambor-sin-mojar-la-base/"
+  },
+  {
+    "slug": "por-que-nunca-usar-lejia-ni-amoniaco-para-limpiar-el-arenero",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "por que no limpiar arenero con lejia",
+    "path": "/limpieza-y-olores/por-que-nunca-usar-lejia-ni-amoniaco-para-limpiar-el-arenero/"
+  },
+  {
+    "slug": "como-usar-limpiador-enzimatico-en-la-lona-y-juntas-del-arenero",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "limpiador enzimatico para arenero automatico",
+    "path": "/limpieza-y-olores/como-usar-limpiador-enzimatico-en-la-lona-y-juntas-del-arenero/"
+  },
+  {
+    "slug": "cada-cuanto-hacer-limpieza-profunda-del-arenero-inteligente",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cada cuanto limpiar a fondo arenero inteligente",
+    "path": "/limpieza-y-olores/cada-cuanto-hacer-limpieza-profunda-del-arenero-inteligente/"
+  },
+  {
+    "slug": "como-evitar-moscas-de-la-fruta-o-mosquitos-en-el-cajon-del-arenero",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "mosquitos en el cajon del arenero automatico",
+    "path": "/limpieza-y-olores/como-evitar-moscas-de-la-fruta-o-mosquitos-en-el-cajon-del-arenero/"
+  },
+  {
+    "slug": "filtracion-de-orina-debajo-del-tambor-causas-y-solucion",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "orina debajo del tambor arenero inteligente",
+    "path": "/limpieza-y-olores/filtracion-de-orina-debajo-del-tambor-causas-y-solucion/"
+  },
+  {
+    "slug": "como-limpiar-las-lentes-de-los-sensores-sin-rayarlas",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "limpiar sensores arenero inteligente",
+    "path": "/limpieza-y-olores/como-limpiar-las-lentes-de-los-sensores-sin-rayarlas/"
+  },
+  {
+    "slug": "olor-al-abrir-la-compuerta-durante-el-giro-como-reducirlo",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "olor cuando gira el arenero automatico",
+    "path": "/limpieza-y-olores/olor-al-abrir-la-compuerta-durante-el-giro-como-reducirlo/"
+  },
+  {
+    "slug": "como-secar-el-tambor-rapido-despues-de-lavarlo",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "secar tambor arenero automatico antes de echar arena",
+    "path": "/limpieza-y-olores/como-secar-el-tambor-rapido-despues-de-lavarlo/"
+  },
+  {
+    "slug": "mantenimiento-de-las-tiras-de-sellado-y-felpa-antifugas",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cambiar tiras sellado arenero petkit",
+    "path": "/limpieza-y-olores/mantenimiento-de-las-tiras-de-sellado-y-felpa-antifugas/"
+  },
+  {
+    "slug": "que-toallitas-usar-para-la-limpieza-rapida-semanal-del-arenero",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "toallitas para limpiar arenero inteligente",
+    "path": "/limpieza-y-olores/que-toallitas-usar-para-la-limpieza-rapida-semanal-del-arenero/"
+  },
+  {
+    "slug": "como-eliminar-manchas-blancas-de-cal-o-polvo-en-el-interior-negro",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "limpiar lona interior arenero automatico",
+    "path": "/limpieza-y-olores/como-eliminar-manchas-blancas-de-cal-o-polvo-en-el-interior-negro/"
+  },
+  {
+    "slug": "purificador-de-aire-hepa-junto-al-arenero-inteligente-funciona",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "purificador de aire para arenero de gatos",
+    "path": "/limpieza-y-olores/purificador-de-aire-hepa-junto-al-arenero-inteligente-funciona/"
+  },
+  {
+    "slug": "como-limpiar-la-alfombrilla-panal-de-doble-capa-paso-a-paso",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como lavar alfombrilla panal arenero gatos",
+    "path": "/limpieza-y-olores/como-limpiar-la-alfombrilla-panal-de-doble-capa-paso-a-paso/"
+  },
+  {
+    "slug": "humedad-y-condensacion-dentro-del-cajon-de-residuos-solucion",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "humedad en cajon de arenero automatico",
+    "path": "/limpieza-y-olores/humedad-y-condensacion-dentro-del-cajon-de-residuos-solucion/"
+  },
+  {
+    "slug": "como-quitar-el-olor-a-plastico-nuevo-al-desembalar-el-arenero",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "quitar olor a nuevo arenero automatico",
+    "path": "/limpieza-y-olores/como-quitar-el-olor-a-plastico-nuevo-al-desembalar-el-arenero/"
+  },
+  {
+    "slug": "desinfeccion-del-arenero-inteligente-si-tu-gato-tuvo-giardia-o-paralisis",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "desinfectar arenero automatico giardia parasitos",
+    "path": "/limpieza-y-olores/desinfeccion-del-arenero-inteligente-si-tu-gato-tuvo-giardia-o-paralisis/"
+  },
+  {
+    "slug": "como-limpiar-los-engranajes-y-rodillos-de-apoyo-del-tambor",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "limpiar rodillos y engranajes arenero automatico",
+    "path": "/limpieza-y-olores/como-limpiar-los-engranajes-y-rodillos-de-apoyo-del-tambor/"
+  },
+  {
+    "slug": "aceites-esenciales-peligrosos-para-gatos-nunca-en-el-arenero",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "aceites esenciales toxicos para gatos arenero",
+    "path": "/limpieza-y-olores/aceites-esenciales-peligrosos-para-gatos-nunca-en-el-arenero/"
+  },
+  {
+    "slug": "como-limpiar-un-arenero-abierto-neakasa-m1-paso-a-paso",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como limpiar arenero neakasa m1",
+    "path": "/limpieza-y-olores/como-limpiar-un-arenero-abierto-neakasa-m1-paso-a-paso/"
+  },
+  {
+    "slug": "como-limpiar-el-litter-robot-4-y-su-globo-interior",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como limpiar litter robot 4 paso a paso",
+    "path": "/limpieza-y-olores/como-limpiar-el-litter-robot-4-y-su-globo-interior/"
+  },
+  {
+    "slug": "como-limpiar-el-petkit-pura-max-2-y-su-tamiz-magnetico",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como limpiar petkit pura max 2",
+    "path": "/limpieza-y-olores/como-limpiar-el-petkit-pura-max-2-y-su-tamiz-magnetico/"
+  },
+  {
+    "slug": "olor-a-heces-blandas-o-diarrea-en-arenero-automatico-que-hacer",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "gato con diarrea en arenero automatico",
+    "path": "/limpieza-y-olores/olor-a-heces-blandas-o-diarrea-en-arenero-automatico-que-hacer/"
+  },
+  {
+    "slug": "bolsas-perfumadas-vs-bolsas-sin-olor-para-el-cajon-del-arenero",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "bolsas con olor o sin olor cajon arenero",
+    "path": "/limpieza-y-olores/bolsas-perfumadas-vs-bolsas-sin-olor-para-el-cajon-del-arenero/"
+  },
+  {
+    "slug": "como-evitar-que-la-compuerta-del-cajon-se-atasque-con-arena",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "compuerta cajon arenero no cierra bien",
+    "path": "/limpieza-y-olores/como-evitar-que-la-compuerta-del-cajon-se-atasque-con-arena/"
+  },
+  {
+    "slug": "que-es-el-liquido-purificador-de-petkit-y-es-seguro-para-gatos",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "es seguro el liquido purificador petkit gatos",
+    "path": "/limpieza-y-olores/que-es-el-liquido-purificador-de-petkit-y-es-seguro-para-gatos/"
+  },
+  {
+    "slug": "comparativa-facilidad-de-limpieza-que-arenero-se-lava-mas-rapido",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "que arenero inteligente es mas facil de limpiar",
+    "path": "/limpieza-y-olores/comparativa-facilidad-de-limpieza-que-arenero-se-lava-mas-rapido/"
+  },
+  {
+    "slug": "kit-de-limpieza-mensual-para-tu-arenero-inteligente",
+    "pillar": "limpieza-y-olores",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "mantenimiento mensual arenero inteligente",
+    "path": "/limpieza-y-olores/kit-de-limpieza-mensual-para-tu-arenero-inteligente/"
+  },
+  {
+    "slug": "como-calibrar-bascula-sensor-peso-arenero",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "calibrar sensor de peso arenero inteligente",
+    "path": "/configuracion-y-problemas/como-calibrar-bascula-sensor-peso-arenero/"
+  },
+  {
+    "slug": "por-que-el-arenero-inteligente-no-se-conecta-al-wifi-2-4-ghz",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arenero inteligente no conecta al wifi",
+    "path": "/configuracion-y-problemas/por-que-el-arenero-inteligente-no-se-conecta-al-wifi-2-4-ghz/"
+  },
+  {
+    "slug": "error-sensor-antipellizco-o-hall-en-arenero-automatico",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "error sensor antipellizco sensor hall arenero",
+    "path": "/configuracion-y-problemas/error-sensor-antipellizco-o-hall-en-arenero-automatico/"
+  },
+  {
+    "slug": "tambor-del-arenero-detenido-a-mitad-de-giro-que-hacer",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "tambor arenero automatico parado a mitad",
+    "path": "/configuracion-y-problemas/tambor-del-arenero-detenido-a-mitad-de-giro-que-hacer/"
+  },
+  {
+    "slug": "por-que-el-arenero-marca-peso-incorrecto-del-gato",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arenero inteligente marca mal el peso del gato",
+    "path": "/configuracion-y-problemas/por-que-el-arenero-marca-peso-incorrecto-del-gato/"
+  },
+  {
+    "slug": "error-cajon-de-residuos-lleno-cuando-esta-vacio",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arenero marca cajon lleno pero esta vacio",
+    "path": "/configuracion-y-problemas/error-cajon-de-residuos-lleno-cuando-esta-vacio/"
+  },
+  {
+    "slug": "error-tapa-o-cilindro-no-instalado-sensor-magnetico",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "error cubierta o tambor no instalado arenero",
+    "path": "/configuracion-y-problemas/error-tapa-o-cilindro-no-instalado-sensor-magnetico/"
+  },
+  {
+    "slug": "como-configurar-el-modo-no-molestar-y-horario-nocturno",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "configurar modo noche arenero inteligente",
+    "path": "/configuracion-y-problemas/como-configurar-el-modo-no-molestar-y-horario-nocturno/"
+  },
+  {
+    "slug": "como-activar-el-modo-proteccion-de-gatitos-en-la-app",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "activar modo gatito arenero inteligente",
+    "path": "/configuracion-y-problemas/como-activar-el-modo-proteccion-de-gatitos-en-la-app/"
+  },
+  {
+    "slug": "luz-roja-azul-o-amarilla-parpadeante-en-arenero-significado",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "significado luz roja parpadeante arenero automatico",
+    "path": "/configuracion-y-problemas/luz-roja-azul-o-amarilla-parpadeante-en-arenero-significado/"
+  },
+  {
+    "slug": "como-compartir-el-arenero-inteligente-con-otro-movil-de-la-familia",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "compartir arenero inteligente en dos moviles",
+    "path": "/configuracion-y-problemas/como-compartir-el-arenero-inteligente-con-otro-movil-de-la-familia/"
+  },
+  {
+    "slug": "como-actualizar-el-firmware-ota-del-arenero-sin-errores",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "actualizar firmware arenero inteligente",
+    "path": "/configuracion-y-problemas/como-actualizar-el-firmware-ota-del-arenero-sin-errores/"
+  },
+  {
+    "slug": "que-pasa-si-se-corta-la-luz-con-el-arenero-inteligente",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "corte de luz arenero inteligente",
+    "path": "/configuracion-y-problemas/que-pasa-si-se-corta-la-luz-con-el-arenero-inteligente/"
+  },
+  {
+    "slug": "el-arenero-hace-ruido-de-clic-o-chirrido-al-girar-solucion",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arenero automatico hace ruido al girar",
+    "path": "/configuracion-y-problemas/el-arenero-hace-ruido-de-clic-o-chirrido-al-girar-solucion/"
+  },
+  {
+    "slug": "como-resetear-de-fabrica-un-arenero-inteligente",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "resetear de fabrica arenero inteligente",
+    "path": "/configuracion-y-problemas/como-resetear-de-fabrica-un-arenero-inteligente/"
+  },
+  {
+    "slug": "por-que-el-arenero-gira-solo-sin-que-el-gato-haya-entrado",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arenero automatico gira solo sin gato",
+    "path": "/configuracion-y-problemas/por-que-el-arenero-gira-solo-sin-que-el-gato-haya-entrado/"
+  },
+  {
+    "slug": "como-distingue-la-app-a-dos-gatos-que-pesan-casi-lo-mismo",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "dos gatos mismo peso arenero inteligente",
+    "path": "/configuracion-y-problemas/como-distingue-la-app-a-dos-gatos-que-pesan-casi-lo-mismo/"
+  },
+  {
+    "slug": "como-bloquear-los-botones-fisicos-del-arenero-bloqueo-infantil",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "bloquear botones arenero inteligente",
+    "path": "/configuracion-y-problemas/como-bloquear-los-botones-fisicos-del-arenero-bloqueo-infantil/"
+  },
+  {
+    "slug": "consumo-de-datos-wifi-y-privacidad-de-la-camara-del-arenero",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "privacidad camara arenero inteligente",
+    "path": "/configuracion-y-problemas/consumo-de-datos-wifi-y-privacidad-de-la-camara-del-arenero/"
+  },
+  {
+    "slug": "como-integrar-tu-arenero-inteligente-con-alexa-o-google-home",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "conectar arenero inteligente con alexa",
+    "path": "/configuracion-y-problemas/como-integrar-tu-arenero-inteligente-con-alexa-o-google-home/"
+  },
+  {
+    "slug": "fallo-de-sobrecarga-del-motor-overcurrent-en-arenero-automatico",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "error motor arenero automatico sobrecarga",
+    "path": "/configuracion-y-problemas/fallo-de-sobrecarga-del-motor-overcurrent-en-arenero-automatico/"
+  },
+  {
+    "slug": "por-que-la-arena-limpia-cae-al-cajon-de-basura-al-girar",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arenero automatico tira la arena limpia al cajon",
+    "path": "/configuracion-y-problemas/por-que-la-arena-limpia-cae-al-cajon-de-basura-al-girar/"
+  },
+  {
+    "slug": "como-regular-el-brillo-de-la-pantalla-oled-y-luces-del-arenero",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "apagar luces pantalla arenero inteligente",
+    "path": "/configuracion-y-problemas/como-regular-el-brillo-de-la-pantalla-oled-y-luces-del-arenero/"
+  },
+  {
+    "slug": "error-de-radar-o-cortina-laser-bloqueada-por-pelo-de-gato",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "error sensor entrada arenero inteligente pelo",
+    "path": "/configuracion-y-problemas/error-de-radar-o-cortina-laser-bloqueada-por-pelo-de-gato/"
+  },
+  {
+    "slug": "como-proteger-el-cable-electrico-del-arenero-si-tu-gato-lo-muerde",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "proteger cable arenero automatico gatos",
+    "path": "/configuracion-y-problemas/como-proteger-el-cable-electrico-del-arenero-si-tu-gato-lo-muerde/"
+  },
+  {
+    "slug": "diferencia-entre-boton-clean-y-boton-empty-cuidado-al-pulsarlo",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "diferencia boton clean y empty arenero",
+    "path": "/configuracion-y-problemas/diferencia-entre-boton-clean-y-boton-empty-cuidado-al-pulsarlo/"
+  },
+  {
+    "slug": "como-usar-un-enchufe-inteligente-wifi-como-respaldo-del-arenero",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "enchufe inteligente wifi para arenero automatico",
+    "path": "/configuracion-y-problemas/como-usar-un-enchufe-inteligente-wifi-como-respaldo-del-arenero/"
+  },
+  {
+    "slug": "calibracion-de-nivel-de-arena-en-la-app-tras-rellenar",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "nivelar arena en app arenero inteligente",
+    "path": "/configuracion-y-problemas/calibracion-de-nivel-de-arena-en-la-app-tras-rellenar/"
+  },
+  {
+    "slug": "que-hacer-si-el-desodorizador-automatico-no-pulveriza",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "spray desodorizador petkit no funciona",
+    "path": "/configuracion-y-problemas/que-hacer-si-el-desodorizador-automatico-no-pulveriza/"
+  },
+  {
+    "slug": "como-cambiar-la-lona-o-alfombrilla-interior-del-tambor",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cambiar lona interior tambor arenero petkit",
+    "path": "/configuracion-y-problemas/como-cambiar-la-lona-o-alfombrilla-interior-del-tambor/"
+  },
+  {
+    "slug": "solucion-si-la-app-no-envia-notificaciones-al-movil",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "no llegan notificaciones app arenero inteligente",
+    "path": "/configuracion-y-problemas/solucion-si-la-app-no-envia-notificaciones-al-movil/"
+  },
+  {
+    "slug": "por-que-el-arenero-tarda-en-reconocer-que-el-gato-ha-salido",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "temporizador limpieza arenero inteligente",
+    "path": "/configuracion-y-problemas/por-que-el-arenero-tarda-en-reconocer-que-el-gato-ha-salido/"
+  },
+  {
+    "slug": "compatibilidad-voltaje-110v-220v-adaptador-arenero-inteligente",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "voltaje 110v 220v arenero inteligente",
+    "path": "/configuracion-y-problemas/compatibilidad-voltaje-110v-220v-adaptador-arenero-inteligente/"
+  },
+  {
+    "slug": "como-revisar-el-historial-de-errores-en-la-app-del-arenero",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "registro historial eventos app arenero",
+    "path": "/configuracion-y-problemas/como-revisar-el-historial-de-errores-en-la-app-del-arenero/"
+  },
+  {
+    "slug": "guia-de-mantenimiento-anual-para-prolongar-la-vida-del-motor",
+    "pillar": "configuracion-y-problemas",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cuidados para que dure el arenero inteligente",
+    "path": "/configuracion-y-problemas/guia-de-mantenimiento-anual-para-prolongar-la-vida-del-motor/"
+  },
+  {
+    "slug": "como-detectar-cistitis-felina-con-arenero-inteligente",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "detectar cistitis gatos arenero inteligente",
+    "path": "/salud-e-higiene-felina/como-detectar-cistitis-felina-con-arenero-inteligente/"
+  },
+  {
+    "slug": "cuantas-veces-al-dia-orina-y-defeca-un-gato-sano-tabla",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cuantas veces al dia va al arenero un gato sano",
+    "path": "/salud-e-higiene-felina/cuantas-veces-al-dia-orina-y-defeca-un-gato-sano-tabla/"
+  },
+  {
+    "slug": "obstruccion-uretral-en-gatos-macho-la-alerta-vital-de-la-app",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "obstruccion uretral gato macho visitas arenero",
+    "path": "/salud-e-higiene-felina/obstruccion-uretral-en-gatos-macho-la-alerta-vital-de-la-app/"
+  },
+  {
+    "slug": "control-de-peso-felino-como-detectar-perdida-de-peso-silenciosa",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "control de peso gato mayor arenero inteligente",
+    "path": "/salud-e-higiene-felina/control-de-peso-felino-como-detectar-perdida-de-peso-silenciosa/"
+  },
+  {
+    "slug": "insuficiencia-renal-cronica-y-aumento-del-volumen-de-orina-poliuria",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "grumos de orina grandes gato enfermedad renal",
+    "path": "/salud-e-higiene-felina/insuficiencia-renal-cronica-y-aumento-del-volumen-de-orina-poliuria/"
+  },
+  {
+    "slug": "como-saber-si-tu-gato-tiene-estrenimiento-con-el-arenero-inteligente",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "detectar estrenimiento en gatos arenero automatico",
+    "path": "/salud-e-higiene-felina/como-saber-si-tu-gato-tiene-estrenimiento-con-el-arenero-inteligente/"
+  },
+  {
+    "slug": "reconocimiento-visual-de-heces-por-camara-ia-escala-fecal",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "camara ia analisis de heces arenero petkit",
+    "path": "/salud-e-higiene-felina/reconocimiento-visual-de-heces-por-camara-ia-escala-fecal/"
+  },
+  {
+    "slug": "por-que-los-gatos-dejan-de-usar-un-arenero-sucio-y-aguantan-la-orina",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "gato no entra al arenero si esta sucio",
+    "path": "/salud-e-higiene-felina/por-que-los-gatos-dejan-de-usar-un-arenero-sucio-y-aguantan-la-orina/"
+  },
+  {
+    "slug": "importancia-de-combinar-arenero-inteligente-y-fuente-de-agua",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arenero inteligente y fuente de agua gatos salud renal",
+    "path": "/salud-e-higiene-felina/importancia-de-combinar-arenero-inteligente-y-fuente-de-agua/"
+  },
+  {
+    "slug": "alergias-y-dermatitis-en-las-almohadillas-del-gato-por-la-arena",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cuidar almohadillas del gato arena suave",
+    "path": "/salud-e-higiene-felina/alergias-y-dermatitis-en-las-almohadillas-del-gato-por-la-arena/"
+  },
+  {
+    "slug": "que-es-el-acne-felino-y-como-influye-la-higiene-de-su-entorno",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "higiene entorno gato acne felino y arenero",
+    "path": "/salud-e-higiene-felina/que-es-el-acne-felino-y-como-influye-la-higiene-de-su-entorno/"
+  },
+  {
+    "slug": "toxoplasmosis-y-embarazo-por-que-el-arenero-inteligente-es-el-mejor-aliado",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arenero automatico embarazo toxoplasmosis",
+    "path": "/salud-e-higiene-felina/toxoplasmosis-y-embarazo-por-que-el-arenero-inteligente-es-el-mejor-aliado/"
+  },
+  {
+    "slug": "como-recoger-una-muestra-de-orina-de-tu-gato-si-usas-arenero-automatico",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "recoger muestra orina gato arenero automatico",
+    "path": "/salud-e-higiene-felina/como-recoger-una-muestra-de-orina-de-tu-gato-si-usas-arenero-automatico/"
+  },
+  {
+    "slug": "gatos-con-sobrepeso-y-obesidad-seguimiento-de-dieta-en-la-app",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "controlar dieta gato obeso con arenero inteligente",
+    "path": "/salud-e-higiene-felina/gatos-con-sobrepeso-y-obesidad-seguimiento-de-dieta-en-la-app/"
+  },
+  {
+    "slug": "diabetes-felina-y-frecuencia-de-uso-del-arenero-inteligente",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "sintomas diabetes gato en arenero automatico",
+    "path": "/salud-e-higiene-felina/diabetes-felina-y-frecuencia-de-uso-del-arenero-inteligente/"
+  },
+  {
+    "slug": "sangre-en-la-orina-del-gato-hematuria-como-detectarla-en-el-arenero",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "detectar sangre en orina de gato arenero automatico",
+    "path": "/salud-e-higiene-felina/sangre-en-la-orina-del-gato-hematuria-como-detectarla-en-el-arenero/"
+  },
+  {
+    "slug": "gatos-con-enfermedad-inflamatoria-intestinal-ibd-y-registro-en-app",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "gato digestion sensible seguimiento arenero inteligente",
+    "path": "/salud-e-higiene-felina/gatos-con-enfermedad-inflamatoria-intestinal-ibd-y-registro-en-app/"
+  },
+  {
+    "slug": "higiene-en-gatos-de-pelo-largo-como-evitar-que-se-manche-al-salir",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "higiene gato pelo largo arenero automatico",
+    "path": "/salud-e-higiene-felina/higiene-en-gatos-de-pelo-largo-como-evitar-que-se-manche-al-salir/"
+  },
+  {
+    "slug": "horario-biologico-del-gato-a-que-horas-usan-mas-el-arenero",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "a que hora usan mas el arenero los gatos",
+    "path": "/salud-e-higiene-felina/horario-biologico-del-gato-a-que-horas-usan-mas-el-arenero/"
+  },
+  {
+    "slug": "como-afecta-el-cambio-de-pienso-seco-a-comida-humeda-en-el-arenero",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "dieta humeda gatos cuantas veces orinan",
+    "path": "/salud-e-higiene-felina/como-afecta-el-cambio-de-pienso-seco-a-comida-humeda-en-el-arenero/"
+  },
+  {
+    "slug": "parasitos-intestinales-en-gatos-de-interior-calendario-y-limpieza",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "parasitos gatos de interior limpieza arenero",
+    "path": "/salud-e-higiene-felina/parasitos-intestinales-en-gatos-de-interior-calendario-y-limpieza/"
+  },
+  {
+    "slug": "postura-correcta-del-gato-al-orinar-y-defecar-ergonomia-del-tambor",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "ergonomia postura del gato en el arenero",
+    "path": "/salud-e-higiene-felina/postura-correcta-del-gato-al-orinar-y-defecar-ergonomia-del-tambor/"
+  },
+  {
+    "slug": "impacto-del-polvo-de-silice-cristalina-en-los-pulmones-del-gato",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "polvo de arena y pulmones del gato",
+    "path": "/salud-e-higiene-felina/impacto-del-polvo-de-silice-cristalina-en-los-pulmones-del-gato/"
+  },
+  {
+    "slug": "como-exportar-o-ensenar-los-graficos-de-la-app-a-tu-veterinario",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "llevar datos app arenero al veterinario",
+    "path": "/salud-e-higiene-felina/como-exportar-o-ensenar-los-graficos-de-la-app-a-tu-veterinario/"
+  },
+  {
+    "slug": "que-significa-que-un-gato-pase-mas-de-3-minutos-dentro-del-arenero",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "gato tarda mucho dentro del arenero",
+    "path": "/salud-e-higiene-felina/que-significa-que-un-gato-pase-mas-de-3-minutos-dentro-del-arenero/"
+  },
+  {
+    "slug": "diferencia-entre-marcaje-con-orina-y-eliminacion-inadecuada",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "diferencia marcaje orina y rechazo al arenero",
+    "path": "/salud-e-higiene-felina/diferencia-entre-marcaje-con-orina-y-eliminacion-inadecuada/"
+  },
+  {
+    "slug": "cuidado-de-gatas-gestantes-con-un-arenero-inteligente",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "gata embarazada gestante arenero automatico",
+    "path": "/salud-e-higiene-felina/cuidado-de-gatas-gestantes-con-un-arenero-inteligente/"
+  },
+  {
+    "slug": "beneficios-higienicos-del-arenero-inteligente-para-personas-alergicas",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arenero autolimpiable para personas con alergia a gatos",
+    "path": "/salud-e-higiene-felina/beneficios-higienicos-del-arenero-inteligente-para-personas-alergicas/"
+  },
+  {
+    "slug": "por-que-la-hidratacion-en-invierno-baja-y-como-vigilarla-en-la-app",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "gatos beben menos agua en invierno cistitis",
+    "path": "/salud-e-higiene-felina/por-que-la-hidratacion-en-invierno-baja-y-como-vigilarla-en-la-app/"
+  },
+  {
+    "slug": "guia-de-signos-de-emergencia-urinaria-felina-cuando-ir-a-urgencias",
+    "pillar": "salud-e-higiene-felina",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "urgencia urinaria gatos sintomas arenero",
+    "path": "/salud-e-higiene-felina/guia-de-signos-de-emergencia-urinaria-felina-cuando-ir-a-urgencias/"
+  },
+  {
+    "slug": "donde-colocar-el-arenero-inteligente-en-casa-reglas-de-oro",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "donde colocar arenero inteligente en casa",
+    "path": "/hogar-y-ubicacion/donde-colocar-el-arenero-inteligente-en-casa-reglas-de-oro/"
+  },
+  {
+    "slug": "como-preparar-arenero-inteligente-vacaciones-fin-de-semana",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "dejar arenero inteligente en vacaciones",
+    "path": "/hogar-y-ubicacion/como-preparar-arenero-inteligente-vacaciones-fin-de-semana/"
+  },
+  {
+    "slug": "se-puede-poner-un-arenero-inteligente-sobre-alfombra-o-moqueta",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "poner arenero automatico sobre alfombra",
+    "path": "/hogar-y-ubicacion/se-puede-poner-un-arenero-inteligente-sobre-alfombra-o-moqueta/"
+  },
+  {
+    "slug": "cuanto-consume-de-luz-un-arenero-inteligente-al-mes-kwh",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cuanto gasta de luz un arenero automatico",
+    "path": "/hogar-y-ubicacion/cuanto-consume-de-luz-un-arenero-inteligente-al-mes-kwh/"
+  },
+  {
+    "slug": "nivel-de-ruido-real-en-decibelios-se-puede-dormir-con-el-arenero",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "ruido decibelios arenero inteligente dormitorio",
+    "path": "/hogar-y-ubicacion/nivel-de-ruido-real-en-decibelios-se-puede-dormir-con-el-arenero/"
+  },
+  {
+    "slug": "distancia-minima-a-la-pared-para-que-el-arenero-no-falle",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "distancia a la pared arenero inteligente",
+    "path": "/hogar-y-ubicacion/distancia-minima-a-la-pared-para-que-el-arenero-no-falle/"
+  },
+  {
+    "slug": "poner-el-arenero-inteligente-en-el-bano-humedad-del-vapor",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "poner arenero inteligente en el bano humedad",
+    "path": "/hogar-y-ubicacion/poner-el-arenero-inteligente-en-el-bano-humedad-del-vapor/"
+  },
+  {
+    "slug": "se-puede-poner-el-arenero-inteligente-en-balcon-cerrado-o-terraza",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "poner arenero automatico en balcon o terraza",
+    "path": "/hogar-y-ubicacion/se-puede-poner-el-arenero-inteligente-en-balcon-cerrado-o-terraza/"
+  },
+  {
+    "slug": "por-que-no-poner-el-arenero-junto-a-la-lavadora-o-secadora",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arenero automatico junto a la lavadora",
+    "path": "/hogar-y-ubicacion/por-que-no-poner-el-arenero-junto-a-la-lavadora-o-secadora/"
+  },
+  {
+    "slug": "distancia-entre-el-arenero-inteligente-y-el-comedero-del-gato",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "distancia entre comedero y arenero de gato",
+    "path": "/hogar-y-ubicacion/distancia-entre-el-arenero-inteligente-y-el-comedero-del-gato/"
+  },
+  {
+    "slug": "medidas-y-altura-libre-para-meter-un-arenero-inteligente-en-un-mueble",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "medidas mueble para arenero automatico",
+    "path": "/hogar-y-ubicacion/medidas-y-altura-libre-para-meter-un-arenero-inteligente-en-un-mueble/"
+  },
+  {
+    "slug": "como-decorar-e-integrar-un-arenero-inteligente-en-el-salon",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "integrar arenero inteligente en el salon",
+    "path": "/hogar-y-ubicacion/como-decorar-e-integrar-un-arenero-inteligente-en-el-salon/"
+  },
+  {
+    "slug": "pisos-de-dos-plantas-donde-ubicar-el-arenero-inteligente",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "donde poner arenero inteligente casa dos pisos",
+    "path": "/hogar-y-ubicacion/pisos-de-dos-plantas-donde-ubicar-el-arenero-inteligente/"
+  },
+  {
+    "slug": "suelo-radiante-y-areneros-inteligentes-afecta-el-calor-al-cajon",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arenero inteligente sobre suelo radiante",
+    "path": "/hogar-y-ubicacion/suelo-radiante-y-areneros-inteligentes-afecta-el-calor-al-cajon/"
+  },
+  {
+    "slug": "iluminacion-nocturna-para-que-tu-gato-encuentre-el-arenero",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "luz nocturna para arenero de gatos",
+    "path": "/hogar-y-ubicacion/iluminacion-nocturna-para-que-tu-gato-encuentre-el-arenero/"
+  },
+  {
+    "slug": "como-organizar-los-recambios-bolsas-y-pala-junto-al-arenero",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "organizar accesorios arenero inteligente",
+    "path": "/hogar-y-ubicacion/como-organizar-los-recambios-bolsas-y-pala-junto-al-arenero/"
+  },
+  {
+    "slug": "ventilacion-en-armarios-y-lavaderos-cerrados-con-arenero-automatico",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "ventilacion armario para arenero inteligente",
+    "path": "/hogar-y-ubicacion/ventilacion-en-armarios-y-lavaderos-cerrados-con-arenero-automatico/"
+  },
+  {
+    "slug": "mudarse-a-un-estudio-pequeno-convivir-con-un-arenero-en-35-m2",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arenero inteligente para estudio o piso pequeno",
+    "path": "/hogar-y-ubicacion/mudarse-a-un-estudio-pequeno-convivir-con-un-arenero-en-35-m2/"
+  },
+  {
+    "slug": "seguridad-electrica-en-casa-con-mascotas-enchufes-y-regletas",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "proteger enchufe arenero y fuente de agua gatos",
+    "path": "/hogar-y-ubicacion/seguridad-electrica-en-casa-con-mascotas-enchufes-y-regletas/"
+  },
+  {
+    "slug": "como-transportar-el-arenero-inteligente-en-el-maletero-del-coche",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "llevar arenero automatico en el coche vacaciones",
+    "path": "/hogar-y-ubicacion/como-transportar-el-arenero-inteligente-en-el-maletero-del-coche/"
+  },
+  {
+    "slug": "que-plantas-no-toxicas-para-gatos-poner-cerca-del-arenero",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "plantas seguras para gatos cerca del arenero",
+    "path": "/hogar-y-ubicacion/que-plantas-no-toxicas-para-gatos-poner-cerca-del-arenero/"
+  },
+  {
+    "slug": "como-proteger-el-parquet-o-tarima-flotante-bajo-el-arenero",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "proteger suelo parquet debajo del arenero",
+    "path": "/hogar-y-ubicacion/como-proteger-el-parquet-o-tarima-flotante-bajo-el-arenero/"
+  },
+  {
+    "slug": "cuanto-espacio-libre-delante-del-arenero-necesita-el-gato-para-salir",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "espacio libre delante del arenero inteligente",
+    "path": "/hogar-y-ubicacion/cuanto-espacio-libre-delante-del-arenero-necesita-el-gato-para-salir/"
+  },
+  {
+    "slug": "instalacion-del-catgenie-en-el-bano- o-lavadero-toma-de-agua",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como instalar catgenie toma de agua y desague",
+    "path": "/hogar-y-ubicacion/instalacion-del-catgenie-en-el-bano- o-lavadero-toma-de-agua/"
+  },
+  {
+    "slug": "checklist-de-autonomia-cuantos-dias-puede-funcionar-solo-el-arenero",
+    "pillar": "hogar-y-ubicacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cuantos dias dura el cajon del arenero inteligente",
+    "path": "/hogar-y-ubicacion/checklist-de-autonomia-cuantos-dias-puede-funcionar-solo-el-arenero/"
+  },
+  {
+    "slug": "como-funcionan-sensores-radar-mmwave-areneros",
+    "pillar": "tecnologia-smart-pet",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "sensor radar mmwave arenero inteligente",
+    "path": "/tecnologia-smart-pet/como-funcionan-sensores-radar-mmwave-areneros/"
+  },
+  {
+    "slug": "son-seguros-areneros-inteligentes-sensores-antiatrapamiento",
+    "pillar": "tecnologia-smart-pet",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "son seguros los areneros automaticos para gatos",
+    "path": "/tecnologia-smart-pet/son-seguros-areneros-inteligentes-sensores-antiatrapamiento/"
+  },
+  {
+    "slug": "sensores-laser-tof-time-of-flight-vs-infrarrojos-ir-en-areneros",
+    "pillar": "tecnologia-smart-pet",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "sensor laser tof vs infrarrojo arenero inteligente",
+    "path": "/tecnologia-smart-pet/sensores-laser-tof-time-of-flight-vs-infrarrojos-ir-en-areneros/"
+  },
+  {
+    "slug": "como-funcionan-las-4-celulas-de-carga-strain-gauge-de-la-bascula",
+    "pillar": "tecnologia-smart-pet",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como funciona la bascula del arenero inteligente",
+    "path": "/tecnologia-smart-pet/como-funcionan-las-4-celulas-de-carga-strain-gauge-de-la-bascula/"
+  },
+  {
+    "slug": "reconocimiento-facial-felino-por-inteligencia-artificial-como-funciona",
+    "pillar": "tecnologia-smart-pet",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "reconocimiento facial gatos arenero inteligente",
+    "path": "/tecnologia-smart-pet/reconocimiento-facial-felino-por-inteligencia-artificial-como-funciona/"
+  },
+  {
+    "slug": "motores-brushless-dc-y-control-de-corriente-antipellizco",
+    "pillar": "tecnologia-smart-pet",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "motor antipellizco arenero inteligente",
+    "path": "/tecnologia-smart-pet/motores-brushless-dc-y-control-de-corriente-antipellizco/"
+  },
+  {
+    "slug": "sensores-hall-magneticos-como-sabe-el-arenero-la-posicion-del-tambor",
+    "pillar": "tecnologia-smart-pet",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "sensor hall posicion tambor arenero automatico",
+    "path": "/tecnologia-smart-pet/sensores-hall-magneticos-como-sabe-el-arenero-la-posicion-del-tambor/"
+  },
+  {
+    "slug": "ecosistema-smart-pet-sincronizar-arenero-comedero-y-fuente-en-una-app",
+    "pillar": "tecnologia-smart-pet",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "ecosistema smart pet petkit catlink app",
+    "path": "/tecnologia-smart-pet/ecosistema-smart-pet-sincronizar-arenero-comedero-y-fuente-en-una-app/"
+  },
+  {
+    "slug": "tecnologia-shieldbase-y-lonas-hidrofobicas-en-tambores-rotatorios",
+    "pillar": "tecnologia-smart-pet",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "material lona shieldbase arenero petkit",
+    "path": "/tecnologia-smart-pet/tecnologia-shieldbase-y-lonas-hidrofobicas-en-tambores-rotatorios/"
+  },
+  {
+    "slug": "como-funciona-el-sistema-auto-packing-de-sellado-termico-de-bolsas",
+    "pillar": "tecnologia-smart-pet",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "sellado automatico de bolsas arenero inteligente",
+    "path": "/tecnologia-smart-pet/como-funciona-el-sistema-auto-packing-de-sellado-termico-de-bolsas/"
+  },
+  {
+    "slug": "sensores-de-amoníaco-y-cov-calidad-del-aire-en-areneros-inteligentes",
+    "pillar": "tecnologia-smart-pet",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "sensor de olor amoniaco arenero inteligente",
+    "path": "/tecnologia-smart-pet/sensores-de-amoníaco-y-cov-calidad-del-aire-en-areneros-inteligentes/"
+  },
+  {
+    "slug": "luz-uv-c-germicida-en-el-cajon-del-arenero-como-actua",
+    "pillar": "tecnologia-smart-pet",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "luz uvc esterilizacion arenero inteligente",
+    "path": "/tecnologia-smart-pet/luz-uv-c-germicida-en-el-cajon-del-arenero-como-actua/"
+  },
+  {
+    "slug": "arquitectura-open-top-vs-rotacion-axial-vs-rotacion-vertical",
+    "pillar": "tecnologia-smart-pet",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "tipos de mecanismo areneros autolimpiables",
+    "path": "/tecnologia-smart-pet/arquitectura-open-top-vs-rotacion-axial-vs-rotacion-vertical/"
+  },
+  {
+    "slug": "collares-rfid-y-microchip-para-identificar-gatos-en-areneros-y-comederos",
+    "pillar": "tecnologia-smart-pet",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "identificacion microchip rfid vs bascula arenero",
+    "path": "/tecnologia-smart-pet/collares-rfid-y-microchip-para-identificar-gatos-en-areneros-y-comederos/"
+  },
+  {
+    "slug": "protocolos-wifi-y-bluetooth-ble-en-el-emparejamiento-del-arenero",
+    "pillar": "tecnologia-smart-pet",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "emparejar por bluetooth y wifi arenero inteligente",
+    "path": "/tecnologia-smart-pet/protocolos-wifi-y-bluetooth-ble-en-el-emparejamiento-del-arenero/"
+  },
+  {
+    "slug": "vision-nocturna-infrarroja-ir-940nm-en-camaras-de-areneros",
+    "pillar": "tecnologia-smart-pet",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "vision nocturna camara arenero sin deslumbrar al gato",
+    "path": "/tecnologia-smart-pet/vision-nocturna-infrarroja-ir-940nm-en-camaras-de-areneros/"
+  },
+  {
+    "slug": "historia-y-evolucion-de-los-areneros-autolimpiables-de-1999-a-2026",
+    "pillar": "tecnologia-smart-pet",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "historia evolucion areneros autolimpiables",
+    "path": "/tecnologia-smart-pet/historia-y-evolucion-de-los-areneros-autolimpiables-de-1999-a-2026/"
+  },
+  {
+    "slug": "baterias-de-respaldo-y-powerstations-para-areneros-inteligentes",
+    "pillar": "tecnologia-smart-pet",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "bateria de respaldo ups para arenero automatico",
+    "path": "/tecnologia-smart-pet/baterias-de-respaldo-y-powerstations-para-areneros-inteligentes/"
+  },
+  {
+    "slug": "futuro-de-los-areneros-inteligentes-biomarcadores-en-orina-e-ia",
+    "pillar": "tecnologia-smart-pet",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "futuro areneros inteligentes biosensores orina",
+    "path": "/tecnologia-smart-pet/futuro-de-los-areneros-inteligentes-biomarcadores-en-orina-e-ia/"
+  },
+  {
+    "slug": "glosario-tecnico-de-areneros-inteligentes-30-terminos-explicados",
+    "pillar": "tecnologia-smart-pet",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "glosario terminos areneros inteligentes",
+    "path": "/tecnologia-smart-pet/glosario-tecnico-de-areneros-inteligentes-30-terminos-explicados/"
+  }
+]

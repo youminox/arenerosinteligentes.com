@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "resenas-areneros",
+    "name": "Reseñas de Areneros Inteligentes",
+    "short": "Reseñas",
+    "isTransactional": true,
+    "primaryKeyword": "reseñas de areneros inteligentes",
+    "description": "Análisis técnicos y pruebas de uso de los areneros autolimpiables más vendidos en Amazon: Petkit, Litter-Robot, Neakasa, Catlink, MeoWant, PetSafe y más.",
+    "icon": "robot"
+  },
+  {
+    "slug": "comparativas",
+    "name": "Comparativas Modelo vs Modelo",
+    "short": "Comparativas VS",
+    "isTransactional": true,
+    "primaryKeyword": "comparativa areneros autolimpiables",
+    "description": "Duelos directos entre los mejores areneros inteligentes del mercado: sensores, litros de tambor, nivel de ruido en dB, sellado de olores y precio en Amazon.",
+    "icon": "scale"
+  },
+  {
+    "slug": "mejores-areneros",
+    "name": "Rankings y Guías de Compra",
+    "short": "Guías de Compra",
+    "isTransactional": true,
+    "primaryKeyword": "mejores areneros inteligentes autolimpiables",
+    "description": "Los mejores areneros automáticos según tu presupuesto y tipo de gato: calidad-precio, gatos grandes Maine Coon, varios gatos, silenciosos y accesorios.",
+    "icon": "trophy"
+  },
+  {
+    "slug": "arenas-y-consumibles",
+    "name": "Arenas, Bolsas y Consumibles",
+    "short": "Arenas",
+    "isTransactional": false,
+    "primaryKeyword": "arena para arenero inteligente",
+    "description": "Qué arena usar en cada arenero autolimpiable: bentonita sódica, tofu, maíz o sílice, tamaño de grano en mm, velocidad de aglomeración y bolsas compatibles.",
+    "icon": "sparkles"
+  },
+  {
+    "slug": "adaptacion-y-comportamiento",
+    "name": "Adaptación y Comportamiento Felino",
+    "short": "Adaptación",
+    "isTransactional": false,
+    "primaryKeyword": "cómo acostumbrar a un gato al arenero automático",
+    "description": "Protocolos de etología felina para adaptar gatos miedosos, gatitos de menos de 1.5 kg, gatos mayores con artrosis y hogares con varios gatos sin estrés.",
+    "icon": "cat"
+  },
+  {
+    "slug": "limpieza-y-olores",
+    "name": "Limpieza, Desinfección y Olores",
+    "short": "Limpieza y Olores",
+    "isTransactional": false,
+    "primaryKeyword": "cómo limpiar un arenero inteligente y eliminar olores",
+    "description": "Cómo lavar el tambor sin dañar la base electrónica, neutralizar el amoníaco, usar carbón activado, ozono y limpiadores enzimáticos paso a paso.",
+    "icon": "shield"
+  },
+  {
+    "slug": "configuracion-y-problemas",
+    "name": "Configuración, Sensores y Fallos",
+    "short": "Configuración y Fallos",
+    "isTransactional": false,
+    "primaryKeyword": "problemas y errores de areneros inteligentes",
+    "description": "Guía técnica de calibración de báscula, errores de sensores infrarrojos y Hall, conexión WiFi 2.4 GHz, tambor bloqueado y mantenimiento preventivo.",
+    "icon": "wrench"
+  },
+  {
+    "slug": "salud-e-higiene-felina",
+    "name": "Salud Urinaria y Monitoreo en App",
+    "short": "Salud Felina",
+    "isTransactional": false,
+    "primaryKeyword": "monitoreo de salud urinaria en arenero inteligente",
+    "description": "Cómo interpretar el peso y la frecuencia de visitas en la App para detectar a tiempo señales de cistitis, cristales, problemas renales o digestivos.",
+    "icon": "heart"
+  },
+  {
+    "slug": "hogar-y-ubicacion",
+    "name": "Ubicación, Ruido y Hogar",
+    "short": "Hogar y Ubicación",
+    "isTransactional": false,
+    "primaryKeyword": "dónde colocar el arenero inteligente en casa",
+    "description": "Decibelios reales de noche, consumo eléctrico mensual, muebles para ocultar el robot, nivelación sobre alfombras y autonomía en vacaciones.",
+    "icon": "home"
+  },
+  {
+    "slug": "tecnologia-smart-pet",
+    "name": "Tecnología Smart Pet e IA",
+    "short": "Smart Pet Tech",
+    "isTransactional": false,
+    "primaryKeyword": "tecnología de sensores en areneros inteligentes",
+    "description": "Cómo funcionan los radares mmWave, sensores TOF, células de carga, cámaras IA con reconocimiento facial felino, Alexa y ecosistema Smart Pet.",
+    "icon": "cpu"
+  }
+]
