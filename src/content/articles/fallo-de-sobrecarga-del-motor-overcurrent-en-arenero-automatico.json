@@ -4,161 +4,132 @@
   "path": "/configuracion-y-problemas/fallo-de-sobrecarga-del-motor-overcurrent-en-arenero-automatico/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "error motor arenero automatico sobrecarga",
   "title": "Cómo Solucionar el Error de Sobrecarga del Motor (Motor Fault / Overcurrent)",
-  "seoTitle": "Cómo Solucionar el Error de Sobrecarga del Motor (Motor Fault / Overcurrent) | Guía Técnica Areneros",
-  "metaDescription": "Cómo Solucionar el Error de Sobrecarga del Motor (Motor Fault / Overcurrent): Ocurre casi siempre por superar los 5-6 kg de arena pesada en el tambor: vacía 1 kg y reinicia el ciclo. Guía paso a paso, tabla de ajustes y productos recomendados en Amazon.",
-  "excerpt": "Ocurre casi siempre por superar los 5-6 kg de arena pesada en el tambor: vacía 1 kg y reinicia el ciclo.",
-  "quickAnswer": "Respecto a error motor arenero automatico sobrecarga: Ocurre casi siempre por superar los 5-6 kg de arena pesada en el tambor: vacía 1 kg y reinicia el ciclo. Para un funcionamiento óptimo, mantén el arenero sobre suelo firme a 5 cm de la pared, usa arena aglomerante fina libre de polvo y configura un tiempo de espera de 5 a 7 minutos en la App.",
+  "seoTitle": "Cómo Solucionar el Error de Sobrecarga del Motor (Motor Fault / Overcurrent) | arenerosinteligentes.com",
+  "metaDescription": "Soluciona el error de sobrecarga del motor (Overcurrent o Motor Fault) en tu arenero automático revisando el peso de la arena, piñones y carriles de giro.",
+  "excerpt": "Descubre por qué salta la protección de sobrecorriente en los motores paso a paso de 12V, cómo liberar atascos de bentonita en la corona dentada y qué revisar antes de cambiar la caja reductora.",
+  "quickAnswer": "El error **Motor Fault** u **Overcurrent** ocurre cuando la placa base detecta un consumo eléctrico superior al umbral de seguridad (generalmente entre **1.5 A y 2.2 A** a **12V DC**) debido a una resistencia mecánica excesiva. Las tres causas principales son superar el peso máximo de arena (**más de 4.5 kg a 5 kg** de bentonita), gravilla incrustada en la corona dentada del cilindro o usar un adaptador de corriente con amperaje insuficiente.",
   "readingMinutes": 7,
   "image": {
-    "prompt": "Editorial lifestyle photography in a bright modern apartment: Ocurre casi siempre por superar los 5-6 kg de arena pesada en el tambor: vacía 1 kg y reinicia el ciclo., featuring a sleek white automatic self-cleaning cat litter box and a calm domestic cat, warm natural daylight",
+    "prompt": "Corner-framed architectural interior shot with warm ambient daylight: realistic scene illustrating 'Cómo Solucionar el Error de Sobrecarga del Motor (Motor Fault / Overcurrent)' (error motor arenero automatico sobrecarga) for arenerosinteligentes.com, featuring equipment in deep navy blue with satin metallic trim, on a matte dark-gray technical mat with measuring tools nearby, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Solucionar el Error de Sobrecarga del Motor (Motor Fault / Overcurrent)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando convives con un arenero inteligente autolimpiable, dominar **error motor arenero automatico sobrecarga** es fundamental para que tanto tu gato como el sistema de sensores y tamizado funcionen en perfecta armonía. Ocurre casi siempre por superar los 5-6 kg de arena pesada en el tambor: vacía 1 kg y reinicia el ciclo."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía especializada del silo de **[Configuracion Y Problemas](/configuracion-y-problemas/)** desglosamos paso a paso las causas técnicas y etológicas, las cifras que debes vigilar y las soluciones verificadas en modelos como **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**, **[Litter-Robot 4](/resenas-areneros/litter-robot-4-whisker/)**, **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)**, **[Catlink](/resenas-areneros/catlink-scooper-pro-ultra/)** y **[MeoWant](/resenas-areneros/meowant-mw-sc01-autolimpiable/)**."
+      "text": "Escuchar cómo el cilindro del arenero inicia la rotación con un zumbido más grave de lo habitual, avanza apenas unos centímetros a tirones, retrocede bruscamente y se queda bloqueado mientras tu móvil recibe la alerta **Motor Fault**, **Overcurrent** o **Sobrecarga del Motor** es una de las averías que más alarma a los propietarios. Lejos de significar que el motor eléctrico se ha quemado, este código indica que el circuito de protección de la placa base ha cortado la alimentación a tiempo al detectar un pico de amperaje anormal. Si tu equipo se ha quedado inclinado con la abertura bloqueada, lo primero es consultar nuestra guía sobre [qué hacer si el tambor del arenero se queda parado a mitad de giro](/configuracion-y-problemas/tambor-del-arenero-detenido-a-mitad-de-giro-que-hacer/) para devolverlo a su posición horizontal sin forzar los piñones."
     },
     {
       "type": "h2",
-      "text": "Por qué ocurre y cómo funciona: error motor arenero automatico sobrecarga"
+      "text": "Física del fallo por sobrecorriente en motores reductores de 12V"
     },
     {
       "type": "p",
-      "text": "A diferencia de una bandeja de plástico tradicional, una estación sanitaria robotizada integra células de carga en sus patas, sensores ópticos (infrarrojos o láser TOF) en la boca de entrada y un tambor con rejilla calibrada. Por eso, cualquier detalle relacionado con **error motor arenero automatico sobrecarga** impacta directamente en la precisión del pesaje, en la firmeza del grumo o en la tranquilidad con la que tu gato entra a hacer sus necesidades."
+      "text": "Los areneros automáticos rotatorios como el **PETKIT Pura Max 2**, el **Litter-Robot 4**, el **Neakasa M1** o el **MeoWant MW-SC01** emplean un motor de corriente continua de **12V DC** acoplado a una caja reductora de alto par que gira a muy bajas revoluciones. En un ciclo normal, mover el tambor con una carga estándar de arena demanda entre **0.6 A y 1.1 A**. Sin embargo, la placa controladora monitoriza en milisegundos la resistencia de sensado (*shunt resistor*): si el consumo supera el umbral crítico —situado entre **1.6 A y 2.2 A** durante más de **2 segundos**—, el firmware aborta el movimiento para evitar que los dientes de nylon de la caja reductora se barran o que se funda un MOSFET de potencia. En el **80 % de los casos**, este exceso de par se produce por haber vertido más de **4.5 kg a 5 kg** de bentonita sódica de alta densidad. Puedes comprobar la hora exacta y la repetición de estos picos aprendiendo [cómo revisar el historial de errores en la app del arenero](/configuracion-y-problemas/como-revisar-el-historial-de-errores-en-la-app-del-arenero/)."
     },
     {
       "type": "table",
-      "caption": "Parámetros de referencia y diagnóstico rápido para: error motor arenero automatico sobrecarga",
       "headers": [
-        "Aspecto Clave",
-        "Valor / Configuración Óptima",
-        "Impacto en tu Arenero y tu Gato"
+        "Síntoma al iniciar el giro",
+        "Causa mecánica o eléctrica probable",
+        "Amperaje detectado",
+        "Solución directa"
       ],
       "rows": [
         [
-          "Principio técnico / etológico",
-          "Ocurre casi siempre por superar los 5-6 kg de arena pesada en el tambor: vacía 1 kg y reinicia el ciclo.",
-          "Evita errores de ciclo y mejora la aceptación felina"
+          "Avanza 15°-30° con sonido forzado y se detiene",
+          "Exceso de peso de arena (más de 5 kg de bentonita densa)",
+          "Pico progresivo > 1.8 A",
+          "Retirar entre 800 g y 1 kg de arena hasta quedar bajo la línea MAX"
         ],
         [
-          "Tiempo de espera recomendado",
-          "5 a 7 minutos tras la salida del gato",
-          "Permite que la bentonita o el tofu formen un grumo compacto"
+          "Chasquido seco y parada inmediata en el mismo punto del giro",
+          "Piedra de arena o grumo seco incrustado en la corona dentada exterior",
+          "Pico instantáneo > 2.2 A",
+          "Desmontar el tambor y cepillar los dientes de la cremallera y el piñón"
         ],
         [
-          "Sustrato recomendado",
-          "Bentonita sódica grano fino (1–2 mm) o tofu 1.5 mm",
-          "99.9% libre de polvo para no empañar sensores ópticos"
+          "El motor intenta arrancar, la pantalla parpadea y se reinicia",
+          "Adaptador de corriente defectuoso o no original (caída de tensión)",
+          "Caída por debajo de 9V DC",
+          "Sustituir por un transformador estabilizado de 12V DC y mínimo 2A (24W)"
         ],
         [
-          "Superficie y ubicación",
-          "Suelo firme nivelado, separado 5 cm de la pared",
-          "Garantiza lecturas exactas en las 4 células de peso"
-        ],
-        [
-          "Umbral de seguridad gatitos",
-          "Mínimo 1.5 kg para modo automático",
-          "Debajo de 1.5 kg activar siempre el Modo Gatito / Manual"
+          "Roce continuo y sacudidas al girar el cilindro vacío",
+          "Rodillos de soporte inferiores trabados por pelo o cilindro desencajado",
+          "Oscilación irregular 1.4 A - 1.9 A",
+          "Limpiar ejes de los rodillos de apoyo y reencajar el tambor en su carril"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Clave práctica sobre error motor arenero automatico sobrecarga",
-      "text": "Ocurre casi siempre por superar los 5-6 kg de arena pesada en el tambor: vacía 1 kg y reinicia el ciclo. Aplicar este ajuste junto con una arena aglomerante libre de polvo multiplica la vida útil de los sensores y mantiene el tambor impecable."
+      ],
+      "caption": "Diagnóstico técnico del error de sobrecarga del motor según el síntoma observado"
     },
     {
       "type": "h2",
-      "text": "Protocolo paso a paso para optimizar error motor arenero automatico sobrecarga"
+      "text": "Limpieza de la cremallera dentada, rodillos de apoyo y ejes de tracción"
     },
     {
       "type": "p",
-      "text": "Sigue estos 4 pasos verificados para implementarlo hoy mismo en casa sin estrés para tu gato y sin descalibrar tu equipo:"
+      "text": "Si el nivel de arena es correcto y aun así persiste el aviso de **Overcurrent**, debes retirar el globo o cilindro para inspeccionar la transmisión. Tanto la gran corona dentada que rodea el perímetro exterior del tambor como el pequeño **piñón motriz** que asoma desde el chasis acumulan con los meses polvo fino de sílice o gránulos de bentonita que, al mezclarse con la humedad ambiental, se endurecen como cemento en el fondo de las muescas. Asimismo, revisa los **cuatro rodillos de apoyo** sobre los que descansa el peso del cilindro: si se han enrollado pelos largos en sus ejes metálicos, los rodillos dejan de girar libremente y obligan al motor a arrastrar el tambor por fricción pura. Al volver a montar el globo tras limpiar los carriles, asegúrate de que el cierre superior encaje al milímetro para no provocar un [error de tapa o cilindro no instalado en el sensor magnético](/configuracion-y-problemas/error-tapa-o-cilindro-no-instalado-sensor-magnetico/)."
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "Jamás apliques aceite multiusos tipo WD-40, vaselina ni grasa de litio sobre la corona dentada de plástico del tambor. En un entorno con polvo de arena para gatos, cualquier lubricante húmedo atrapa partículas abrasivas en minutos y forma una pasta esmeril que destruye los engranajes. Si necesitas reducir la fricción en los ejes de los rodillos, usa exclusivamente spray de PTFE (teflón seco) que no deja película pegajosa.",
+      "title": "Prohibido usar grasas húmedas o aceites multiusos en la corona dentada"
+    },
+    {
+      "type": "h2",
+      "text": "Procedimiento paso a paso para destrabar y recalibrar el par de giro"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Verifica el nivel de arena y la nivelación de las 4 patas",
-          "text": "Asegúrate de que el lecho de arena no supere la línea MAX grabada en la lona interior y de que las cuatro patas del robot apoyen sobre suelo rígido sin pisar el cable ni el borde de la alfombrilla."
+          "name": "Aligerar la carga de sustrato y desconectar de la red",
+          "text": "Con una pala manual, retira arena hasta dejar el nivel 1 cm por debajo de la marca MAX grabada en la lona interior y desenchufa el cable de 12V de la parte trasera durante 30 segundos."
         },
         {
-          "name": "Paso 2: Ajusta el temporizador y el modo en la App móvil",
-          "text": "Entra en los ajustes de tu aplicación (PETKIT, Whisker, Neakasa, CATLINK o AIRPET), configura un retardo de aglomeración de 5 a 7 minutos y pulsa 'Nivelar / Calibrar peso' si acabas de rellenar arena."
+          "name": "Desmontar el cilindro y cepillar la transmisión",
+          "text": "Libera el pestillo de sujeción, extrae el tambor y pasa un cepillo de cerdas duras en seco por todos los dientes de la cremallera perimetral, el piñón del motor y las pistas de rodadura."
         },
         {
-          "name": "Paso 3: Revisa la limpieza de sensores y rejilla tamizadora",
-          "text": "Pasa una gamuza de microfibra seca por la ventana de los sensores láser/infrarrojos de la entrada para retirar cualquier mota de polvo estático."
+          "name": "Comprobar la holgura del piñón y el transformador",
+          "text": "Intenta mover el piñón del motor con los dedos: debe estar firme en su eje (si gira loco sin resistencia, el pasador interno de la reductora se ha soltado). Verifica que la etiqueta del enchufe indique 12V 2.0A."
         },
         {
-          "name": "Paso 4: Observa la curva de visitas en las siguientes 48 horas",
-          "text": "Comprueba en el historial de la App que la duración de la visita (30–90 s) y el peso registrado de tu gato se mantienen estables."
+          "name": "Ejecutar un ciclo en vacío antes de rellenar",
+          "text": "Coloca el tambor vacío en su sitio, enchufa el equipo y lanza un ciclo de prueba; si completa los 360° con suavidad y sin ruidos, vuelve a introducir la arena medida y nivela desde la app."
         }
       ]
     },
     {
       "type": "cta",
-      "text": "¿Necesitas ayuda personalizada con error motor arenero automatico sobrecarga en tu modelo concreto? Pregúntale ahora mismo a nuestro Asesor Felino IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar en casa"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Usar arenas no aglomerantes o con mucho polvo:** ensucian las lentes ópticas, forman barro húmedo en la goma del tambor y disparan el gasto mensual.",
-        "**Limpiar el cilindro con lejía o amoníaco:** deteriora las juntas de silicona y deja un rastro químico que confunde el olfato del gato.",
-        "**No respetar los 5 cm de separación con la pared:** cualquier roce trasero falsea la lectura de las células de carga.",
-        "**Ignorar cambios bruscos en el número de visitas diarias:** si la App pasa de 3 visitas normales a 8–10 visitas cortas, consulta siempre con tu veterinario."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Qué equipamiento o consumible de Amazon te ayuda a resolverlo"
-    },
-    {
-      "type": "p",
-      "text": "Contar con los consumibles adecuados —como una **[arena aglomerante 99.9% libre de polvo](/mejores-areneros/mejores-arenas-aglomerantes-para-arenero-automatico/)**, una **[alfombrilla panal XXL de doble capa](/mejores-areneros/mejores-alfombrillas-y-rampas-antidesperdicio-arena/)** o un modelo de diseño abierto como el **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)** y cerrado anti-fugas como el **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**— soluciona de raíz el 95% de las incidencias. Revisa nuestras tarjetas comparativas con ofertas en Amazon justo debajo."
+      "text": "¿Necesitas comparar qué areneros inteligentes cuentan con motores de mayor par para arenas pesadas o repuestos modulares fáciles de cambiar? Pregunta a nuestro Asesor IA o revisa las opciones disponibles en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante respecto a error motor arenero automatico sobrecarga?",
-      "a": "Ocurre casi siempre por superar los 5-6 kg de arena pesada en el tambor: vacía 1 kg y reinicia el ciclo. Además, asegúrate siempre de mantener el arenero sobre una superficie firme, usar arena aglomerante fina sin polvo y configurar entre 5 y 7 minutos de espera antes del giro."
+      "q": "¿Por qué salta el error de sobrecarga del motor cuando uso mucha arena de bentonita?",
+      "a": "No es nada recomendable. La arena de bentonita mojada duplica su peso específico y puede superar los 7 u 8 kg dentro del cilindro, forzando la caja reductora hasta romper los dientes internos del engranaje primario. Cuando quieras vaciar el tambor por completo, usa siempre el botón 'Empty' o una pala manual."
     },
     {
-      "q": "¿Este consejo aplica a todas las marcas de areneros inteligentes?",
-      "a": "Sí, los principios de células de carga (báscula en las 4 patas), sensores ópticos infrarrojos/láser y cribado por gravedad son compartidos por Petkit, Litter-Robot, Neakasa, Catlink, MeoWant, Popur y AirRobo."
+      "q": "¿Puede un adaptador de corriente equivocado causar el fallo Motor Fault?",
+      "a": "Un enchufe genérico que entregue 12V pero solo 0.5A o 1A (en lugar de los 2A originales) provoca una caída de voltaje en el momento en que el tambor levanta el peso de la arena. Al bajar la tensión, el controlador intenta compensar pidiendo más corriente y dispara la alarma de fallo de motor."
     },
     {
-      "q": "¿Cuándo debo consultar con el veterinario o soporte técnico?",
-      "a": "Si observas cualquier cambio en el hábito urinario de tu gato (visitas muy frecuentes, esfuerzo al orinar o sangre), acude de inmediato a tu veterinario. Si es un fallo mecánico persistente tras limpiar sensores y recalibrar, contacta con la garantía de Amazon."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ISFM / International Cat Care – Feline Health & Behaviour",
-      "url": "https://icatcare.org/"
-    },
-    {
-      "label": "Cornell Feline Health Center – Cat Owners Guides",
-      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center"
+      "q": "¿Es difícil cambiar el motor de un arenero automático si la caja reductora se rompe?",
+      "a": "En modelos modulares como el PETKIT Pura Max 2, el Litter-Robot 4 o el Neakasa M1, el conjunto de motor y caja reductora va atornillado en un compartimento accesible bajo la cubierta lateral o trasera y se conecta mediante un único conector JST, permitiendo sustituirlo en 15 minutos con un destornillador Phillips."
     }
   ],
   "related": [
-    "/configuracion-y-problemas/",
-    "/configuracion-y-problemas/por-que-la-arena-limpia-cae-al-cajon-de-basura-al-girar/",
-    "/configuracion-y-problemas/como-integrar-tu-arenero-inteligente-con-alexa-o-google-home/",
-    "/mejores-areneros/mejores-areneros-inteligentes-calidad-precio/"
+    "/configuracion-y-problemas/como-revisar-el-historial-de-errores-en-la-app-del-arenero/",
+    "/configuracion-y-problemas/como-calibrar-bascula-sensor-peso-arenero/",
+    "/configuracion-y-problemas/tambor-del-arenero-detenido-a-mitad-de-giro-que-hacer/",
+    "/configuracion-y-problemas/error-tapa-o-cilindro-no-instalado-sensor-magnetico/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-25",
+  "imageUrl": "/img/articulos/fallo-de-sobrecarga-del-motor-overcurrent-en-arenero-automatico.webp"
 }

@@ -17,8 +17,6 @@ export interface AmazonProductRecommendation {
   title: string;
   subtitle: string;
   features: string[];
-  rating: string;
-  reviewsCount: string;
   categoryType: AmazonCategoryType;
   specs?: {
     capacity: string;
@@ -100,8 +98,6 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Sistema xSecure de 11 sensores (peso, infrarrojos y antipellizco) que se detiene al instante",
       "Compatible con bentonita, tofu y arenas mixtas + monitoreo de peso y frecuencia en App PETKIT",
     ],
-    rating: "4.6",
-    reviewsCount: "+6.400",
     categoryType: "litter-robot",
     specs: {
       capacity: "Tambor 76 L / Cajón 7 L (15 días)",
@@ -125,8 +121,6 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "5 pares de sensores infrarrojos + 4 sensores de peso con pausa instantánea de seguridad",
       "Cajón inferior de 11.2 litros (hasta 14 días sin vaciar) con sellado sin tocar residuos",
     ],
-    rating: "4.6",
-    reviewsCount: "+3.900",
     categoryType: "open-top",
     specs: {
       capacity: "Bandeja abierta XXL / Cajón 11.2 L",
@@ -150,8 +144,6 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Medición en tiempo real del nivel exacto de arena limpia y porcentaje de llenado del cajón",
       "Tamizado patentado sin atascos con sellado hermético de carbono contra el amoníaco",
     ],
-    rating: "4.7",
-    reviewsCount: "+8.200",
     categoryType: "litter-robot",
     specs: {
       capacity: "Tambor 75 L / Cajón 10 L",
@@ -175,8 +167,6 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Reconocimiento facial felino + báscula para distinguir gatos que pesan exactamente lo mismo",
       "Sistema Auto-Packing que sella y recambia la bolsa del cajón de 10 L automáticamente",
     ],
-    rating: "4.7",
-    reviewsCount: "+1.450",
     categoryType: "litter-robot",
     specs: {
       capacity: "Tambor 70 L / Cajón 10 L (20 días)",
@@ -200,8 +190,6 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Sensores térmicos, infrarrojos y de peso xSecure + pantalla OLED frontal",
       "Parte superior plana resistente para aprovechar el espacio en baños o salones modernos",
     ],
-    rating: "4.5",
-    reviewsCount: "+4.800",
     categoryType: "litter-robot",
     specs: {
       capacity: "Tambor 60 L / Cajón 7 L",
@@ -225,8 +213,6 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Doble protección por radar biométrico y sensores de gravedad + filtro de gel desodorizante",
       "Desmontaje en 3 segundos sin herramientas para lavar el tambor directamente bajo la ducha",
     ],
-    rating: "4.5",
-    reviewsCount: "+4.200",
     categoryType: "litter-robot",
     specs: {
       capacity: "Tambor 60 L / Cajón 6 L",
@@ -250,8 +236,6 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Algoritmo multi-gato que genera informes de salud urinaria de 24 horas, 7 días y 12 meses",
       "Sensores de radar de microondas, infrarrojos, gravedad y protección de motor anti-pellizco",
     ],
-    rating: "4.5",
-    reviewsCount: "+3.100",
     categoryType: "litter-robot",
     specs: {
       capacity: "Tambor 57 L / Cajón 13 L",
@@ -275,8 +259,6 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Incluye 2 tamices intercambiables (uno para arena de bentonita y otro para pellets de tofu)",
       "Puerta antipellizco 100% abierta y 8 capas de sensores de seguridad para gatitos de +1.5 kg",
     ],
-    rating: "4.5",
-    reviewsCount: "+2.400",
     categoryType: "litter-robot",
     specs: {
       capacity: "Tambor 65 L / Cajón 7 L",
@@ -300,8 +282,6 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Contador digital de visitas en pantalla o App MyPetSafe para vigilar la frecuencia urinaria",
       "Bandejas de recambio con tapa: cuando toca cambiarla tras 3-4 semanas, se tapa y se desecha en 10 segundos",
     ],
-    rating: "4.4",
-    reviewsCount: "+19.500",
     categoryType: "litter-robot",
     specs: {
       capacity: "Bandeja de sílice 43×36 cm",
@@ -325,8 +305,6 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Lava los gránulos con solución SaniSolution y los deja 100% secos con turbina de aire caliente",
       "Ideal para quienes buscan cero bolsas de basura y cero compra mensual de sacos de arena",
     ],
-    rating: "4.3",
-    reviewsCount: "+2.800",
     categoryType: "litter-robot",
     specs: {
       capacity: "Bandeja abierta con gránulos lavables",
@@ -350,8 +328,6 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Cajón trasero hermético de 10 litros con tapa motorizada que solo se abre 3 segundos al depositar",
       "100% libre de riesgo de atrapamiento porque no existe cilindro cerrado donde el gato quede dentro",
     ],
-    rating: "4.5",
-    reviewsCount: "+1.750",
     categoryType: "open-top",
     specs: {
       capacity: "Bandeja 51×41 cm / Cajón 10 L",
@@ -375,8 +351,6 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "4 sensores de peso + radar de proximidad y ciclo ultra silencioso de 35.4 dB",
       "Compatible con arenas de bentonita, tofu y mixtas de grano inferior a 12 mm",
     ],
-    rating: "4.4",
-    reviewsCount: "+2.100",
     categoryType: "litter-robot",
     specs: {
       capacity: "Tambor 65 L / Cajón 9 L",
@@ -394,14 +368,12 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
     badge: "🔄 Mejor Semiautomático Económico (Sin Cables)",
     title: "Omega Paw Roll 'n Clean — Arenero Semiautomático por Giro Manual sin Electricidad",
     subtitle:
-      "La opción por menos de 70 €/$ que tamiza la arena en 10 segundos al girarlo hacia un lado sin motores ni enchufes.",
+      "La opción precio variable en Amazon/$ que tamiza la arena en 10 segundos al girarlo hacia un lado sin motores ni enchufes.",
     features: [
       "Rejilla interna patentada que separa los grumos al inclinar el arenero y los deposita en la bandeja extraíble",
       "Funciona sin electricidad, ideal para gatitos pequeños (<1.5 kg), balcones o segundas residencias",
       "Reduce el consumo de arena aglomerante hasta un 40% respecto a la pala tradicional",
     ],
-    rating: "4.4",
-    reviewsCount: "+31.200",
     categoryType: "litter-robot",
     specs: {
       capacity: "Tamaño Regular y Grande (Large)",
@@ -425,8 +397,6 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "99.9% libre de polvo en suspensión para proteger los sensores ópticos y las vías respiratorias del gato",
       "Con carbón activado natural que bloquea el amoníaco dentro del cajón de residuos hasta 15 días",
     ],
-    rating: "4.7",
-    reviewsCount: "+24.600",
     categoryType: "litter",
     queryES: "arena aglomerante gatos bentonita sin polvo carbon activado",
     queryUS: "Dr Elseys Ultra Boxiecat Pro Clumping Clay Cat Litter Dust Free",
@@ -444,8 +414,6 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "100% biodegradable, ligera, soluble en agua y cero polvo de sílice",
       "Absorción rápida en esponja que no deja huellas blancas en suelos oscuros ni sofás",
     ],
-    rating: "4.6",
-    reviewsCount: "+9.400",
     categoryType: "litter",
     queryES: "arena tofu gatos aglomerante pellets finos arenero automatico",
     queryUS: "PIDAN PETKIT Tofu Cat Litter Clumping Flushable Automatic Litter Box",
@@ -463,8 +431,6 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Bloques desodorizantes N50 / filtros de carbón activado que duran 30 días cada uno",
       "Disponibles en medidas compatibles con Petkit Pura Max/X, Neakasa M1, Litter-Robot y Catlink",
     ],
-    rating: "4.8",
-    reviewsCount: "+11.800",
     categoryType: "bags-deodorizer",
     queryES: "bolsas recambio arenero autolimpiable PETKIT N50 desodorizante carbon",
     queryUS: "Automatic Cat Litter Box Liner Bags Drawstring PETKIT N50 Deodorizer",
@@ -482,8 +448,6 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Base 100% impermeable a la orina y antideslizante para mantener nivelada la báscula del arenero",
       "Suave para las almohadillas del gato y lavable en segundos con aspirador o agua",
     ],
-    rating: "4.7",
-    reviewsCount: "+34.500",
     categoryType: "mat-ramp",
     queryES: "alfombrilla arenero gatos doble capa panal impermeable XXL",
     queryUS: "Double Layer Honeycomb Cat Litter Trapping Mat Waterproof XXL",
@@ -501,8 +465,6 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Purificador inteligente recargable por USB con iones negativos y sensor de presencia felina",
       "Elimina el 99% del olor del cajón de residuos incluso en verano y baños sin ventana",
     ],
-    rating: "4.7",
-    reviewsCount: "+28.900",
     categoryType: "bags-deodorizer",
     queryES: "limpiador enzimatico orina gatos desodorizador inteligente arenero USB",
     queryUS: "Rocco Roxie Enzymatic Cat Urine Destroyer Smart Odor Eliminator Litter Box",
@@ -520,8 +482,6 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Escalón colector de arena de 15 cm de altura que reduce el impacto articular al entrar y salir",
       "Recomendado por etólogos felinos para hogares multi-gato y transiciones de arenero clásico a robot",
     ],
-    rating: "4.6",
-    reviewsCount: "+41.200",
     categoryType: "mat-ramp",
     queryES: "Feliway Classic difusor feromonas gatos rampa escalon arenero automatico",
     queryUS: "FELIWAY Classic Cat Calming Pheromone Diffuser Litter Box Ramp Step",
@@ -539,8 +499,6 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Bomba inalámbrica ultra-silenciosa (<25 dB) con alerta de nivel de agua y cambio de filtro en la App",
       "Sincroniza alimentación e hidratación con el monitoreo de visitas al arenero inteligente",
     ],
-    rating: "4.7",
-    reviewsCount: "+17.300",
     categoryType: "smart-pet",
     queryES: "fuente agua gatos acero inoxidable inteligente PETKIT comedero automatico WiFi",
     queryUS: "PETKIT Eversweet Smart Cat Water Fountain Stainless Steel Automatic Feeder",
@@ -558,8 +516,6 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Mueble auxiliar con entrada lateral laberinto que frena la salida de arena y decora el salón",
       "Base rígida niveladora indispensable si colocas el arenero inteligente sobre alfombra o moqueta",
     ],
-    rating: "4.6",
-    reviewsCount: "+8.900",
     categoryType: "smart-pet",
     queryES: "mueble arenero gatos grande armario enchufe inteligente WiFi medidor consumo",
     queryUS: "Large Cat Litter Box Enclosure Furniture Smart WiFi Plug Energy Monitor",

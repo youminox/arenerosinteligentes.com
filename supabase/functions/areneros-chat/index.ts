@@ -60,8 +60,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "PETKIT Pura Max 2 — Arenero Autolimpiable Inteligente 76L con Sensores xSecure",
     subtitle:
       "Cilindro impermeable ShieldBase 360° sin juntas, 11 sensores de seguridad, control total por App WiFi y triple desodorización.",
-    rating: "4.6",
-    reviewsCount: "+6.400",
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("PETKIT Pura Max 2 arenero autolimpiable inteligente gatos automatico")}&tag=${AMAZON_TAG_ES}`,
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("PETKIT PuraMax 2 Self Cleaning Cat Litter Box Automatic")}&tag=${AMAZON_TAG_US}`,
   },
@@ -71,8 +69,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "Neakasa M1 Open-Top — Arenero Automático Abierto para Gatos Grandes y Miedosos",
     subtitle:
       "Diseño abierto sin techo que elimina la claustrofobia felina, ideal para Maine Coon y gatos grandes, con cajón de 11.2 L.",
-    rating: "4.6",
-    reviewsCount: "+3.900",
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Neakasa M1 arenero autolimpiable abierto gatos automatico")}&tag=${AMAZON_TAG_ES}`,
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Neakasa M1 Open Top Self Cleaning Cat Litter Box")}&tag=${AMAZON_TAG_US}`,
   },
@@ -82,8 +78,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "Litter-Robot 4 Whisker — Arenero Rotatorio Premium con Sensores Láser y Radar",
     subtitle:
       "Tecnología de cortina láser y sensores de peso de alta precisión, apertura frontal extra amplia y 34 dB WhisperQuiet.",
-    rating: "4.7",
-    reviewsCount: "+8.200",
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Litter Robot 4 Whisker arenero autolimpiable automatico gatos premium")}&tag=${AMAZON_TAG_ES}`,
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Litter-Robot 4 Whisker Automatic Self Cleaning Cat Litter Box")}&tag=${AMAZON_TAG_US}`,
   },
@@ -93,8 +87,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "PETKIT Purobot Ultra — Arenero Inteligente con Cámara IA y Sellado Automático",
     subtitle:
       "Reconocimiento facial multi-gato mediante cámara 1080p, análisis visual de heces/orina y sellado de bolsa sin contacto.",
-    rating: "4.7",
-    reviewsCount: "+1.450",
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("PETKIT Purobot Ultra camara IA arenero autolimpiable gatos")}&tag=${AMAZON_TAG_ES}`,
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("PETKIT Purobot Ultra AI Camera Self Cleaning Cat Litter Box")}&tag=${AMAZON_TAG_US}`,
   },
@@ -104,8 +96,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "MeoWant MW-SC01 / MW-SC02 — Arenero Autolimpiable Silencioso con Entrada Baja",
     subtitle:
       "El superventas compacto de entrada baja (13.5 cm) ideal para pisos pequeños, gatitos mayores de 1.5 kg y gatos senior.",
-    rating: "4.5",
-    reviewsCount: "+4.200",
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("MeoWant arenero autolimpiable gatos automatico WiFi")}&tag=${AMAZON_TAG_ES}`,
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("MeoWant Self Cleaning Cat Litter Box Automatic WiFi")}&tag=${AMAZON_TAG_US}`,
   },
@@ -115,8 +105,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "CATLINK Scooper Pro Ultra / BayMax — Arenero Automático con Cajón Gigante de 13 L",
     subtitle:
       "Cajón inferior de 13 litros (hasta 21 días), filtro de carbón + UV y gráficos clínicos por gato en la App CATLINK.",
-    rating: "4.5",
-    reviewsCount: "+3.100",
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("CATLINK Scooper Pro arenero autolimpiable automatico gatos")}&tag=${AMAZON_TAG_ES}`,
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("CATLINK Self Cleaning Cat Litter Box Scooper Pro Luxury")}&tag=${AMAZON_TAG_US}`,
   },
@@ -126,8 +114,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "Arena de Bentonita Sódica Ultra-Aglomerante 99.9% Libre de Polvo (Grano Fino 1-2 mm)",
     subtitle:
       "Forma bolas compactas en 3 segundos que no se rompen al girar el tambor ni ensucian los sensores láser.",
-    rating: "4.7",
-    reviewsCount: "+24.600",
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("arena aglomerante gatos bentonita sin polvo carbon activado")}&tag=${AMAZON_TAG_ES}`,
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Dr Elseys Ultra Boxiecat Pro Clumping Clay Cat Litter Dust Free")}&tag=${AMAZON_TAG_US}`,
   },
@@ -137,8 +123,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "Arena Vegetal de Tofu en Micro-Pellets (1.5 mm) para Areneros Inteligentes",
     subtitle:
       "Micro-pellets cortos diseñados para pasar por las rejillas de Petkit, Neakasa, Catlink y Litter-Robot sin desperdicio.",
-    rating: "4.6",
-    reviewsCount: "+9.400",
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("arena tofu gatos aglomerante pellets finos arenero automatico")}&tag=${AMAZON_TAG_ES}`,
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("PIDAN PETKIT Tofu Cat Litter Clumping Flushable Automatic Litter Box")}&tag=${AMAZON_TAG_US}`,
   },
@@ -148,8 +132,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "Pack de Bolsas de Recambio Ultra-Gruesas con Cordón + Recambios Desodorizantes N50",
     subtitle:
       "Bolsas de polietileno reforzado anti-desgarros y bloques neutralizadores de amoníaco para el cajón de residuos.",
-    rating: "4.8",
-    reviewsCount: "+11.800",
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("bolsas recambio arenero autolimpiable PETKIT N50 desodorizante carbon")}&tag=${AMAZON_TAG_ES}`,
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Automatic Cat Litter Box Liner Bags Drawstring PETKIT N50 Deodorizer")}&tag=${AMAZON_TAG_US}`,
   },
@@ -159,8 +141,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "Alfombrilla Panal EVA Doble Capa Impermeable XXL (90×60 cm) + Rampa Escalón",
     subtitle:
       "Atrapa el 95% de los granos que salen en las patas del gato al saltar del arenero inteligente.",
-    rating: "4.7",
-    reviewsCount: "+34.500",
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("alfombrilla arenero gatos doble capa panal impermeable XXL")}&tag=${AMAZON_TAG_ES}`,
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Double Layer Honeycomb Cat Litter Trapping Mat Waterproof XXL")}&tag=${AMAZON_TAG_US}`,
   },

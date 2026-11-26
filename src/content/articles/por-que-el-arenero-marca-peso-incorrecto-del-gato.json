@@ -4,161 +4,120 @@
   "path": "/configuracion-y-problemas/por-que-el-arenero-marca-peso-incorrecto-del-gato/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "arenero inteligente marca mal el peso del gato",
   "title": "Por Qué la App del Arenero Marca un Peso Incorrecto de tu Gato y Cómo Corregirlo",
-  "seoTitle": "Por Qué la App del Arenero Marca un Peso Incorrecto de tu Gato y Cómo Corregirlo | Guía Técnica Areneros",
-  "metaDescription": "Por Qué la App del Arenero Marca un Peso Incorrecto de tu Gato y Cómo Corregirlo: Efecto de las alfombras blandas, juntas de baldosas o cable de alimentación pisado por una de las 4 patas. Guía paso a paso, tabla de ajustes y productos recomendados en Amazon.",
-  "excerpt": "Efecto de las alfombras blandas, juntas de baldosas o cable de alimentación pisado por una de las 4 patas.",
-  "quickAnswer": "Respecto a arenero inteligente marca mal el peso del gato: Efecto de las alfombras blandas, juntas de baldosas o cable de alimentación pisado por una de las 4 patas. Para un funcionamiento óptimo, mantén el arenero sobre suelo firme a 5 cm de la pared, usa arena aglomerante fina libre de polvo y configura un tiempo de espera de 5 a 7 minutos en la App.",
-  "readingMinutes": 7,
+  "seoTitle": "Por Qué la App del Arenero Marca un Peso Incorrecto de tu Gato y Cómo Corregirlo | arenerosinteligentes.com",
+  "metaDescription": "Descubre por qué la app de tu arenero inteligente marca mal el peso de tu gato y cómo corregir errores causados por alfombrillas, paredes o peldaños.",
+  "excerpt": "Analizamos las cinco interferencias físicas que restan o suman kilos falsos en el historial clínico de la app de tu arenero automático y los ajustes exactos para recuperar lecturas de alta precisión.",
+  "quickAnswer": "Si tu arenero inteligente marca un peso incorrecto de tu gato, comprueba primero que las **cuatro patas inferiores** apoyen sobre **suelo rígido y plano** sin pisar el borde de la alfombrilla recogedora de arena y que la carcasa trasera esté separada **5 cm de la pared**. Verifica además que el gato no deje dos patas apoyadas sobre un escalón externo independiente y ejecuta siempre el comando **Nivelar arena / Reset** en la app tras rellenar bentonita para actualizar la tara.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Editorial lifestyle photography in a bright modern apartment: Efecto de las alfombras blandas, juntas de baldosas o cable de alimentación pisado por una de las 4 patas., featuring a sleek white automatic self-cleaning cat litter box and a calm domestic cat, warm natural daylight",
+    "prompt": "Close-up ergonomic grip and control panel perspective in crisp daylight: realistic scene illustrating 'Por Qué la App del Arenero Marca un Peso Incorrecto de tu Gato y Cómo Corregirlo' (arenero inteligente marca mal el peso del gato) for arenerosinteligentes.com, featuring equipment in matte charcoal black with brushed aluminum accents, on a light terrazzo surface in a contemporary living space, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué la App del Arenero Marca un Peso Incorrecto de tu Gato y Cómo Corregirlo"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando convives con un arenero inteligente autolimpiable, dominar **arenero inteligente marca mal el peso del gato** es fundamental para que tanto tu gato como el sistema de sensores y tamizado funcionen en perfecta armonía. Efecto de las alfombras blandas, juntas de baldosas o cable de alimentación pisado por una de las 4 patas."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía especializada del silo de **[Configuracion Y Problemas](/configuracion-y-problemas/)** desglosamos paso a paso las causas técnicas y etológicas, las cifras que debes vigilar y las soluciones verificadas en modelos como **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**, **[Litter-Robot 4](/resenas-areneros/litter-robot-4-whisker/)**, **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)**, **[Catlink](/resenas-areneros/catlink-scooper-pro-ultra/)** y **[MeoWant](/resenas-areneros/meowant-mw-sc01-autolimpiable/)**."
+      "text": "Abrir la gráfica de salud en la aplicación de **PETKIT**, **CATLINK**, **Neakasa** o **Whisker** y ver que tu gato de **4.8 kilos** aparece registrado de repente con **2.3 kilos** —o con **6.5 kilos**— suele disparar la alarma ante una posible enfermedad renal o pérdida brusca de masa muscular, cuando en más del **90 % de los casos** lo que está fallando no es la salud del felino, sino una interferencia física externa que altera la lectura de las cuatro células de carga inferiores."
     },
     {
       "type": "h2",
-      "text": "Por qué ocurre y cómo funciona: arenero inteligente marca mal el peso del gato"
+      "text": "Los 5 factores físicos que falsean la lectura de peso en un arenero inteligente"
     },
     {
       "type": "p",
-      "text": "A diferencia de una bandeja de plástico tradicional, una estación sanitaria robotizada integra células de carga en sus patas, sensores ópticos (infrarrojos o láser TOF) en la boca de entrada y un tambor con rejilla calibrada. Por eso, cualquier detalle relacionado con **arenero inteligente marca mal el peso del gato** impacta directamente en la precisión del pesaje, en la firmeza del grumo o en la tranquilidad con la que tu gato entra a hacer sus necesidades."
+      "text": "Para que la báscula integrada alcance su precisión nominal de **±50 gramos**, el **100 % de la masa corporal del gato** debe transferirse verticalmente a través de las cuatro patas de goma de la base hacia un suelo rígido. El primer factor que rompe esta regla es la **postura de apoyo parcial**: muchos gatos tímidos o de gran tamaño entran a oler o escarbar dejando las dos patas traseras (o delanteras) apoyadas sobre un escalón externo independiente que descansa en el suelo, restando entre el **35 % y el 50 %** de su peso real. El segundo factor es meter el borde de la **alfombrilla recogedora de arena de doble capa (espuma EVA)** debajo de las dos patas frontales del arenero. El tercer factor es que la parte trasera de la carcasa toque el zócalo de la pared o tenga el cable de corriente tirante. El cuarto es rellenar arena sin pulsar el botón de nivelación/tara. Y el quinto factor es una falsa activación óptica: como explicamos al analizar [cómo un pelo de gato en el marco puede activar el sensor láser](/configuracion-y-problemas/error-de-radar-o-cortina-laser-bloqueada-por-pelo-de-gato/), si la cortina óptica cree que el gato ha entrado cuando solo ha asomado la cabeza apoyando una pata en el borde, registrará una visita fantasma de **0.8 a 1.5 kg**."
+    },
+    {
+      "type": "h2",
+      "text": "Diagnóstico según el tipo de desviación registrada en el historial"
     },
     {
       "type": "table",
-      "caption": "Parámetros de referencia y diagnóstico rápido para: arenero inteligente marca mal el peso del gato",
       "headers": [
-        "Aspecto Clave",
-        "Valor / Configuración Óptima",
-        "Impacto en tu Arenero y tu Gato"
+        "Anomalía en la App móvil",
+        "Ejemplo en un gato real de 4.5 kg",
+        "Origen físico de la desviación",
+        "Solución definitiva"
       ],
       "rows": [
         [
-          "Principio técnico / etológico",
-          "Efecto de las alfombras blandas, juntas de baldosas o cable de alimentación pisado por una de las 4 patas.",
-          "Evita errores de ciclo y mejora la aceptación felina"
+          "Marca casi la mitad del peso real en algunas visitas",
+          "Registra entre 1.8 y 2.6 kg",
+          "El gato deja 2 patas en el peldaño externo o solo se asoma a escarbar",
+          "Retirar el escalón suelto o usar la rampa oficial acoplada al chasis del arenero"
         ],
         [
-          "Tiempo de espera recomendado",
-          "5 a 7 minutos tras la salida del gato",
-          "Permite que la bentonita o el tofu formen un grumo compacto"
+          "Marca siempre entre 400 g y 1.2 kg de menos",
+          "Registra de forma constante 3.4 - 3.8 kg",
+          "Patas delanteras pisando la alfombrilla EVA o parte trasera pegada a la pared",
+          "Separar la alfombrilla 2 cm de las patas y dejar 5 cm libres hasta la pared"
         ],
         [
-          "Sustrato recomendado",
-          "Bentonita sódica grano fino (1–2 mm) o tofu 1.5 mm",
-          "99.9% libre de polvo para no empañar sensores ópticos"
+          "Marca de golpe 0.8 a 1.5 kg de más en todas las visitas",
+          "Sube de golpe a 5.5 - 6.0 kg tras limpiar",
+          "Se añadió arena nueva sin ejecutar la puesta a cero (Tara / Nivelar) en la app",
+          "Pulsar 'Nivelar arena / Reset' con el arenero vacío y en posición Home"
         ],
         [
-          "Superficie y ubicación",
-          "Suelo firme nivelado, separado 5 cm de la pared",
-          "Garantiza lecturas exactas en las 4 células de peso"
-        ],
-        [
-          "Umbral de seguridad gatitos",
-          "Mínimo 1.5 kg para modo automático",
-          "Debajo de 1.5 kg activar siempre el Modo Gatito / Manual"
+          "Lecturas erráticas que cambian en cada entrada (±800 g)",
+          "Alterna entre 3.7 kg, 4.9 kg y 4.1 kg",
+          "Suelo de moqueta blanda, baldosa desnivelada o arena debajo de los tacos de goma",
+          "Limpiar los 4 tacos inferiores con alcohol y apoyar sobre suelo rígido o tabla nivelada"
         ]
+      ],
+      "caption": "Causa técnica según el tipo de error de peso que muestra la aplicación del arenero"
+    },
+    {
+      "type": "p",
+      "text": "Vigilar que el nivel de bentonita no sobrepase la marca interior **MAX** no solo evita que la tara de la báscula se sature, sino que protege la mecánica rotatoria frente a averías como las descritas en nuestra guía para [solucionar el error de sobrecarga del motor Overcurrent](/configuracion-y-problemas/fallo-de-sobrecarga-del-motor-overcurrent-en-arenero-automatico/). Además, si el firmware de tu arenero acumula una deriva de peso (`weight drift`) después de varios días sin reiniciarse y te encuentras de viaje, contar con un corte de energía remoto controlado —siguiendo las pautas sobre [por qué conectar un enchufe inteligente WiFi como respaldo del arenero](/configuracion-y-problemas/como-usar-un-enchufe-inteligente-wifi-como-respaldo-del-arenero/)— te permite reiniciar la máquina en frío cuando ningún gato esté dentro para que restablezca su punto cero de fábrica."
+    },
+    {
+      "type": "h2",
+      "text": "Ajustes prácticos para obtener pesajes con precisión clínica (±50 g)"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Separa la alfombrilla atrapa-arena 2 centímetros por delante de las patas frontales:** nunca levantes el morro del arenero para meter la alfombra debajo con la idea de que no se mueva; ese desnivel de **6 a 10 mm** arruina por completo la geometría de las células de carga.",
+        "**Limpia los 4 tacos de goma inferiores con alcohol isopropílico:** si los apoyos de silicona tienen polvo de bentonita adherido, patinan o quedan trabados al dilatarse el chasis cuando el gato salta dentro, dejando tensión residual en la galga.",
+        "**Actualiza manualmente el peso real en la ficha del perfil del gato:** pésate en una báscula doméstica con tu gato en brazos y luego solo, introduce la diferencia exacta en el perfil de la app (PETKIT, CATLINK o Whisker) y borra los registros falsos del historial para que el algoritmo reajuste su ventana de reconocimiento.",
+        "**Evita que el cajón de residuos supere el 90 % de su capacidad:** cuando la montaña de grumos del cajón inferior toca el techo de la cavidad o presiona la compuerta desde abajo, altera la distribución interna de masas entre el tambor y el chasis."
       ]
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Clave práctica sobre arenero inteligente marca mal el peso del gato",
-      "text": "Efecto de las alfombras blandas, juntas de baldosas o cable de alimentación pisado por una de las 4 patas. Aplicar este ajuste junto con una arena aglomerante libre de polvo multiplica la vida útil de los sensores y mantiene el tambor impecable."
-    },
-    {
-      "type": "h2",
-      "text": "Protocolo paso a paso para optimizar arenero inteligente marca mal el peso del gato"
-    },
-    {
-      "type": "p",
-      "text": "Sigue estos 4 pasos verificados para implementarlo hoy mismo en casa sin estrés para tu gato y sin descalibrar tu equipo:"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Paso 1: Verifica el nivel de arena y la nivelación de las 4 patas",
-          "text": "Asegúrate de que el lecho de arena no supere la línea MAX grabada en la lona interior y de que las cuatro patas del robot apoyen sobre suelo rígido sin pisar el cable ni el borde de la alfombrilla."
-        },
-        {
-          "name": "Paso 2: Ajusta el temporizador y el modo en la App móvil",
-          "text": "Entra en los ajustes de tu aplicación (PETKIT, Whisker, Neakasa, CATLINK o AIRPET), configura un retardo de aglomeración de 5 a 7 minutos y pulsa 'Nivelar / Calibrar peso' si acabas de rellenar arena."
-        },
-        {
-          "name": "Paso 3: Revisa la limpieza de sensores y rejilla tamizadora",
-          "text": "Pasa una gamuza de microfibra seca por la ventana de los sensores láser/infrarrojos de la entrada para retirar cualquier mota de polvo estático."
-        },
-        {
-          "name": "Paso 4: Observa la curva de visitas en las siguientes 48 horas",
-          "text": "Comprueba en el historial de la App que la duración de la visita (30–90 s) y el peso registrado de tu gato se mantienen estables."
-        }
-      ]
+      "text": "Si tu gato es senior o de patas cortas y necesita un peldaño para subir a un arenero de entrada alta, ten en cuenta cómo apoya ese accesorio. Los escalones que se **enganchan directamente al marco del arenero sin tocar el suelo** (o cuya base está integrada en el conjunto pesado) suman el peso del gato aunque deje una pata en el borde; en cambio, una banqueta independiente apoyada en el suelo del baño robará peso cada vez que el gato no meta las cuatro patas dentro del cilindro.",
+      "title": "Escalones acoplados al chasis frente a banquetas apoyadas en el suelo"
     },
     {
       "type": "cta",
-      "text": "¿Necesitas ayuda personalizada con arenero inteligente marca mal el peso del gato en tu modelo concreto? Pregúntale ahora mismo a nuestro Asesor Felino IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar en casa"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Usar arenas no aglomerantes o con mucho polvo:** ensucian las lentes ópticas, forman barro húmedo en la goma del tambor y disparan el gasto mensual.",
-        "**Limpiar el cilindro con lejía o amoníaco:** deteriora las juntas de silicona y deja un rastro químico que confunde el olfato del gato.",
-        "**No respetar los 5 cm de separación con la pared:** cualquier roce trasero falsea la lectura de las células de carga.",
-        "**Ignorar cambios bruscos en el número de visitas diarias:** si la App pasa de 3 visitas normales a 8–10 visitas cortas, consulta siempre con tu veterinario."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Qué equipamiento o consumible de Amazon te ayuda a resolverlo"
-    },
-    {
-      "type": "p",
-      "text": "Contar con los consumibles adecuados —como una **[arena aglomerante 99.9% libre de polvo](/mejores-areneros/mejores-arenas-aglomerantes-para-arenero-automatico/)**, una **[alfombrilla panal XXL de doble capa](/mejores-areneros/mejores-alfombrillas-y-rampas-antidesperdicio-arena/)** o un modelo de diseño abierto como el **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)** y cerrado anti-fugas como el **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**— soluciona de raíz el 95% de las incidencias. Revisa nuestras tarjetas comparativas con ofertas en Amazon justo debajo."
+      "text": "¿Quieres saber cómo eliminar lecturas falsas del historial de tu app o buscas un arenero con doble identificación por báscula y cámara IA? Consulta a nuestro Asesor IA o revisa los modelos disponibles en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante respecto a arenero inteligente marca mal el peso del gato?",
-      "a": "Efecto de las alfombras blandas, juntas de baldosas o cable de alimentación pisado por una de las 4 patas. Además, asegúrate siempre de mantener el arenero sobre una superficie firme, usar arena aglomerante fina sin polvo y configurar entre 5 y 7 minutos de espera antes del giro."
+      "q": "¿Por qué el arenero inteligente marca siempre medio kilo o un kilo menos de lo que pesa mi gato en el veterinario?",
+      "a": "Porque casi con total seguridad una de las cuatro patas inferiores del arenero está pisando la alfombrilla recogedora de arena, cayendo sobre la junta de una baldosa o la carcasa trasera está apoyada contra la pared. También sucede si el gato apoya una o dos patas en el escalón exterior mientras orina."
     },
     {
-      "q": "¿Este consejo aplica a todas las marcas de areneros inteligentes?",
-      "a": "Sí, los principios de células de carga (báscula en las 4 patas), sensores ópticos infrarrojos/láser y cribado por gravedad son compartidos por Petkit, Litter-Robot, Neakasa, Catlink, MeoWant, Popur y AirRobo."
+      "q": "¿Se pueden borrar los pesos incorrectos de la gráfica de la app para que no distorsionen el historial?",
+      "a": "En aplicaciones como PETKIT y CATLINK puedes pulsar sobre el registro erróneo en la línea de tiempo diaria y elegir 'Eliminar registro' o 'Reasignar a otro gato'. Además, debes entrar en la ficha del perfil de tu mascota y actualizar su peso manual de referencia para corregir el algoritmo de asignación."
     },
     {
-      "q": "¿Cuándo debo consultar con el veterinario o soporte técnico?",
-      "a": "Si observas cualquier cambio en el hábito urinario de tu gato (visitas muy frecuentes, esfuerzo al orinar o sangre), acude de inmediato a tu veterinario. Si es un fallo mecánico persistente tras limpiar sensores y recalibrar, contacta con la garantía de Amazon."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ISFM / International Cat Care – Feline Health & Behaviour",
-      "url": "https://icatcare.org/"
-    },
-    {
-      "label": "Cornell Feline Health Center – Cat Owners Guides",
-      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center"
+      "q": "¿Cuánta variación de peso entre una visita por la mañana y otra por la noche se considera normal?",
+      "a": "Es totalmente normal una fluctuación diaria de entre 50 y 150 gramos en un mismo gato, ya que la báscula refleja si el animal acaba de comer y beber agua o si entra con la vejiga llena antes de evacuar. Solo las variaciones sostenidas superiores a 250-300 gramos o las lecturas bruscas de más de medio kilo indican error o cambio clínico."
     }
   ],
   "related": [
-    "/configuracion-y-problemas/",
-    "/configuracion-y-problemas/error-cajon-de-residuos-lleno-cuando-esta-vacio/",
-    "/configuracion-y-problemas/tambor-del-arenero-detenido-a-mitad-de-giro-que-hacer/",
-    "/mejores-areneros/mejores-areneros-inteligentes-calidad-precio/"
+    "/configuracion-y-problemas/como-bloquear-los-botones-fisicos-del-arenero-bloqueo-infantil/",
+    "/configuracion-y-problemas/fallo-de-sobrecarga-del-motor-overcurrent-en-arenero-automatico/",
+    "/configuracion-y-problemas/error-de-radar-o-cortina-laser-bloqueada-por-pelo-de-gato/",
+    "/configuracion-y-problemas/como-usar-un-enchufe-inteligente-wifi-como-respaldo-del-arenero/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-25",
+  "imageUrl": "/img/articulos/por-que-el-arenero-marca-peso-incorrecto-del-gato.webp"
 }

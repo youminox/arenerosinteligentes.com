@@ -4,161 +4,136 @@
   "path": "/configuracion-y-problemas/como-compartir-el-arenero-inteligente-con-otro-movil-de-la-familia/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "compartir arenero inteligente en dos moviles",
   "title": "Cómo Compartir el Control del Arenero en la App con Otros Miembros de la Familia",
-  "seoTitle": "Cómo Compartir el Control del Arenero en la App con Otros Miembros de la Familia | Guía Técnica Areneros",
-  "metaDescription": "Cómo Compartir el Control del Arenero en la App con Otros Miembros de la Familia: Función de Hogar Compartido en las Apps de PETKIT, Whisker, CATLINK y Neakasa sin desconectar la cuenta principal. Guía paso a paso, tabla de ajustes y productos recomendados en Amazon.",
-  "excerpt": "Función de Hogar Compartido en las Apps de PETKIT, Whisker, CATLINK y Neakasa sin desconectar la cuenta principal.",
-  "quickAnswer": "Respecto a compartir arenero inteligente en dos moviles: Función de Hogar Compartido en las Apps de PETKIT, Whisker, CATLINK y Neakasa sin desconectar la cuenta principal. Para un funcionamiento óptimo, mantén el arenero sobre suelo firme a 5 cm de la pared, usa arena aglomerante fina libre de polvo y configura un tiempo de espera de 5 a 7 minutos en la App.",
-  "readingMinutes": 7,
+  "seoTitle": "Cómo Compartir el Control del Arenero en la App con Otros Miembros de la Familia | arenerosinteligentes.com",
+  "metaDescription": "Aprende a compartir tu arenero inteligente en dos o más móviles sin desvincular la cuenta principal ni perder las notificaciones push en iOS y Android.",
+  "excerpt": "Evita el error de emparejar el robot dos veces o cerrar la sesión familiar: guía para crear cuentas secundarias e invitar a otros usuarios en las apps de Petkit, Catlink, AIRPET y Whisker.",
+  "quickAnswer": "Para usar el arenero inteligente en dos o más móviles sin perder la vinculación ni las notificaciones, nunca debes emparejar el WiFi por segunda vez. El segundo usuario debe crear su propia cuenta en la app seleccionando el mismo país que el propietario principal, y el administrador debe enviarle una invitación desde el menú 'Compartir dispositivo' (Device Sharing) o 'Gestión del Hogar'.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Editorial lifestyle photography in a bright modern apartment: Función de Hogar Compartido en las Apps de PETKIT, Whisker, CATLINK y Neakasa sin desconectar la cuenta principal., featuring a sleek white automatic self-cleaning cat litter box and a calm domestic cat, warm natural daylight",
+    "prompt": "Wide environmental domestic interior shot on 24mm lens: realistic scene illustrating 'Cómo Compartir el Control del Arenero en la App con Otros Miembros de la Familia' (compartir arenero inteligente en dos moviles) for arenerosinteligentes.com, featuring equipment in arctic white with warm stone-gray details, on a light terrazzo surface in a contemporary living space, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Compartir el Control del Arenero en la App con Otros Miembros de la Familia"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando convives con un arenero inteligente autolimpiable, dominar **compartir arenero inteligente en dos moviles** es fundamental para que tanto tu gato como el sistema de sensores y tamizado funcionen en perfecta armonía. Función de Hogar Compartido en las Apps de PETKIT, Whisker, CATLINK y Neakasa sin desconectar la cuenta principal."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía especializada del silo de **[Configuracion Y Problemas](/configuracion-y-problemas/)** desglosamos paso a paso las causas técnicas y etológicas, las cifras que debes vigilar y las soluciones verificadas en modelos como **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**, **[Litter-Robot 4](/resenas-areneros/litter-robot-4-whisker/)**, **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)**, **[Catlink](/resenas-areneros/catlink-scooper-pro-ultra/)** y **[MeoWant](/resenas-areneros/meowant-mw-sc01-autolimpiable/)**."
+      "text": "Cuando un arenero inteligente llega a casa, lo habitual es que una sola persona descargue la aplicación, escanee el código QR o busque la señal Bluetooth y vincule el robot al WiFi. El problema surge al día siguiente, cuando tu pareja o algún familiar intenta tener también el control en su propio teléfono: si comete el error de poner el arenero en modo emparejamiento de nuevo, **desvinculará automáticamente al propietario original**; y si ambos inician sesión con el mismo correo y contraseña en dos móviles distintos, los servidores de seguridad suelen **invalidar el token del primer teléfono**, haciendo que dejen de llegar las alertas de salud o de cajón lleno."
     },
     {
       "type": "h2",
-      "text": "Por qué ocurre y cómo funciona: compartir arenero inteligente en dos moviles"
+      "text": "Por qué debes usar la función Familia u Hogar en lugar de clonar la cuenta"
     },
     {
       "type": "p",
-      "text": "A diferencia de una bandeja de plástico tradicional, una estación sanitaria robotizada integra células de carga en sus patas, sensores ópticos (infrarrojos o láser TOF) en la boca de entrada y un tambor con rejilla calibrada. Por eso, cualquier detalle relacionado con **compartir arenero inteligente en dos moviles** impacta directamente en la precisión del pesaje, en la firmeza del grumo o en la tranquilidad con la que tu gato entra a hacer sus necesidades."
+      "text": "Las plataformas IoT modernas sobre las que operan los ecosistemas de **PETKIT**, **CATLINK**, **Whisker (Litter-Robot)**, **Neakasa** y **AIRPET (MeoWant)** están diseñadas bajo una arquitectura de **Administrador Principal (Owner)** y **Miembros Invitados (Family Members)**. Cada dispositivo físico posee una dirección **MAC única** que solo puede pertenecer a un identificador de usuario raíz en la nube. Cuando utilizas la herramienta oficial de **\"Compartir dispositivo\" (Device Sharing)** o **\"Gestión del Hogar\" (Home Management)**, cada miembro de la familia conserva su propia cuenta independiente en su smartphone iOS o Android, recibiendo notificaciones push simultáneas sin expulsar a los demás."
+    },
+    {
+      "type": "p",
+      "text": "Además, esta estructura protege la estabilidad de la configuración: mientras que cualquier miembro autorizado puede consultar las curvas de peso de los gatos, activar una limpieza remota o comprobar si hay un aviso de mantenimiento —como cuando es necesario revisar un [error de radar o cortina láser bloqueada por pelo de gato](/configuracion-y-problemas/error-de-radar-o-cortina-laser-bloqueada-por-pelo-de-gato/)—, únicamente el administrador principal tiene permisos para borrar el dispositivo de la nube o ejecutar cambios críticos de red."
     },
     {
       "type": "table",
-      "caption": "Parámetros de referencia y diagnóstico rápido para: compartir arenero inteligente en dos moviles",
       "headers": [
-        "Aspecto Clave",
-        "Valor / Configuración Óptima",
-        "Impacto en tu Arenero y tu Gato"
+        "Aplicación Oficial",
+        "Modelos Principales",
+        "Ruta en el Menú para Compartir",
+        "Requisito Técnico Clave"
       ],
       "rows": [
         [
-          "Principio técnico / etológico",
-          "Función de Hogar Compartido en las Apps de PETKIT, Whisker, CATLINK y Neakasa sin desconectar la cuenta principal.",
-          "Evita errores de ciclo y mejora la aceptación felina"
+          "App PETKIT",
+          "Pura Max 2, Purobot Ultra, Pura X",
+          "Ajustes del equipo > Compartir dispositivo (Share Device) o Gestión Familiar",
+          "Ambas cuentas deben estar registradas en exactamente el mismo país/región"
         ],
         [
-          "Tiempo de espera recomendado",
-          "5 a 7 minutos tras la salida del gato",
-          "Permite que la bentonita o el tofu formen un grumo compacto"
+          "App CATLINK",
+          "Scooper Pro, Luxury, Young",
+          "Ajustes (esquina superior derecha) > Device Sharing > Invitar por ID o correo",
+          "El invitado debe crear su cuenta CATLINK antes de enviarle la invitación"
         ],
         [
-          "Sustrato recomendado",
-          "Bentonita sódica grano fino (1–2 mm) o tofu 1.5 mm",
-          "99.9% libre de polvo para no empañar sensores ópticos"
+          "App AIRPET / Smart Life",
+          "MeoWant MW-SC01 / MW-SC02",
+          "Perfil (Yo) > Gestión del Hogar (Home Management) > Añadir miembro",
+          "Permite compartir todos los dispositivos de la casa con un solo código de invitación"
         ],
         [
-          "Superficie y ubicación",
-          "Suelo firme nivelado, separado 5 cm de la pared",
-          "Garantiza lecturas exactas en las 4 células de peso"
-        ],
-        [
-          "Umbral de seguridad gatitos",
-          "Mínimo 1.5 kg para modo automático",
-          "Debajo de 1.5 kg activar siempre el Modo Gatito / Manual"
+          "App Whisker",
+          "Litter-Robot 4",
+          "Permite inicio de sesión simultáneo multidispositivo con la misma cuenta Whisker",
+          "Activar permisos de notificaciones push por separado en cada teléfono móvil"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Clave práctica sobre compartir arenero inteligente en dos moviles",
-      "text": "Función de Hogar Compartido en las Apps de PETKIT, Whisker, CATLINK y Neakasa sin desconectar la cuenta principal. Aplicar este ajuste junto con una arena aglomerante libre de polvo multiplica la vida útil de los sensores y mantiene el tambor impecable."
+      ],
+      "caption": "Método para compartir el arenero y límites de usuarios por aplicación"
     },
     {
       "type": "h2",
-      "text": "Protocolo paso a paso para optimizar compartir arenero inteligente en dos moviles"
-    },
-    {
-      "type": "p",
-      "text": "Sigue estos 4 pasos verificados para implementarlo hoy mismo en casa sin estrés para tu gato y sin descalibrar tu equipo:"
+      "text": "Pasos para invitar a otro móvil de la familia sin errores de servidor"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Verifica el nivel de arena y la nivelación de las 4 patas",
-          "text": "Asegúrate de que el lecho de arena no supere la línea MAX grabada en la lona interior y de que las cuatro patas del robot apoyen sobre suelo rígido sin pisar el cable ni el borde de la alfombrilla."
+          "name": "Registro de una cuenta nueva en el segundo teléfono",
+          "text": "Instala la app oficial en el móvil del familiar y crea una cuenta nueva con su propio correo electrónico. Es obligatorio seleccionar exactamente el mismo país o región que eligió el administrador principal al registrarse."
         },
         {
-          "name": "Paso 2: Ajusta el temporizador y el modo en la App móvil",
-          "text": "Entra en los ajustes de tu aplicación (PETKIT, Whisker, Neakasa, CATLINK o AIRPET), configura un retardo de aglomeración de 5 a 7 minutos y pulsa 'Nivelar / Calibrar peso' si acabas de rellenar arena."
+          "name": "Envío de la invitación desde el móvil administrador",
+          "text": "En el teléfono principal, entra en el panel del arenero, toca el icono de configuración (arriba a la derecha), selecciona Compartir Dispositivo (Share Device) e introduce el correo electrónico o número de cuenta del segundo usuario."
         },
         {
-          "name": "Paso 3: Revisa la limpieza de sensores y rejilla tamizadora",
-          "text": "Pasa una gamuza de microfibra seca por la ventana de los sensores láser/infrarrojos de la entrada para retirar cualquier mota de polvo estático."
+          "name": "Aceptación de la solicitud en la bandeja de mensajes",
+          "text": "En el móvil del familiar, abre la pestaña de Perfil > Centro de Mensajes o Notificaciones del Sistema y pulsa Aceptar en la invitación recibida; el arenero aparecerá al instante en su pantalla de inicio."
         },
         {
-          "name": "Paso 4: Observa la curva de visitas en las siguientes 48 horas",
-          "text": "Comprueba en el historial de la App que la duración de la visita (30–90 s) y el peso registrado de tu gato se mantienen estables."
+          "name": "Sincronización de perfiles felinos en el hogar compartido",
+          "text": "Si al compartir el aparato individualmente no aparecen los nombres y fotos de los gatos en el segundo móvil, crea un grupo dentro de Gestión del Hogar (Home/Family) en la app para que se compartan tanto el arenero como las fichas clínicas de las mascotas."
         }
       ]
     },
     {
-      "type": "cta",
-      "text": "¿Necesitas ayuda personalizada con compartir arenero inteligente en dos moviles en tu modelo concreto? Pregúntale ahora mismo a nuestro Asesor Felino IA."
-    },
-    {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar en casa"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Usar arenas no aglomerantes o con mucho polvo:** ensucian las lentes ópticas, forman barro húmedo en la goma del tambor y disparan el gasto mensual.",
-        "**Limpiar el cilindro con lejía o amoníaco:** deteriora las juntas de silicona y deja un rastro químico que confunde el olfato del gato.",
-        "**No respetar los 5 cm de separación con la pared:** cualquier roce trasero falsea la lectura de las células de carga.",
-        "**Ignorar cambios bruscos en el número de visitas diarias:** si la App pasa de 3 visitas normales a 8–10 visitas cortas, consulta siempre con tu veterinario."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Qué equipamiento o consumible de Amazon te ayuda a resolverlo"
+      "text": "Qué permisos tiene un usuario invitado y cuáles son exclusivos del administrador"
     },
     {
       "type": "p",
-      "text": "Contar con los consumibles adecuados —como una **[arena aglomerante 99.9% libre de polvo](/mejores-areneros/mejores-arenas-aglomerantes-para-arenero-automatico/)**, una **[alfombrilla panal XXL de doble capa](/mejores-areneros/mejores-alfombrillas-y-rampas-antidesperdicio-arena/)** o un modelo de diseño abierto como el **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)** y cerrado anti-fugas como el **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**— soluciona de raíz el 95% de las incidencias. Revisa nuestras tarjetas comparativas con ofertas en Amazon justo debajo."
+      "text": "Una vez aceptada la invitación, el segundo teléfono tendrá acceso en tiempo real al estado del tambor, porcentaje de llenado del cajón de residuos, activación del **Modo No Molestar**, bloqueo infantil y botón de limpieza remota. Sin embargo, si el miembro invitado intenta lanzar una **actualización de firmware OTA**, cambiar la contraseña del WiFi o restaurar el aparato de fábrica, la aplicación mostrará un aviso de permisos insuficientes. Si quieres complementar este control familiar remoto con una capa extra de seguridad eléctrica cuando todos salís de vacaciones, te recomendamos ver [por qué todo dueño de arenero inteligente debería conectar un enchufe Smart WiFi](/configuracion-y-problemas/como-usar-un-enchufe-inteligente-wifi-como-respaldo-del-arenero/) compartido también en la app domótica de casa, o visitar nuestro [hub de configuración y problemas](/configuracion-y-problemas/) para más trucos avanzados."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "El 95 % de los fallos en los que la app dice 'El usuario no existe' al intentar compartir un arenero Petkit o Catlink se debe a que el propietario registró su cuenta en el servidor de un país (por ejemplo, España o México) y el familiar seleccionó por defecto Estados Unidos o Reino Unido al instalar la app. Los servidores regionales están aislados por normativas de privacidad de datos y no pueden cruzar invitaciones entre sí.",
+      "title": "Por qué aparece el error 'Cuenta no encontrada' al enviar la invitación"
+    },
+    {
+      "type": "cta",
+      "text": "¿Quieres comparar qué aplicaciones móviles ofrecen el mejor control multiusuario y seguimiento veterinario? Pregunta a nuestro Asesor IA o revisa las fichas de los areneros en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante respecto a compartir arenero inteligente en dos moviles?",
-      "a": "Función de Hogar Compartido en las Apps de PETKIT, Whisker, CATLINK y Neakasa sin desconectar la cuenta principal. Además, asegúrate siempre de mantener el arenero sobre una superficie firme, usar arena aglomerante fina sin polvo y configurar entre 5 y 7 minutos de espera antes del giro."
+      "q": "¿Con cuántos teléfonos móviles se puede compartir un mismo arenero inteligente?",
+      "a": "La mayoría de aplicaciones como PETKIT, CATLINK y AIRPET permiten compartir un mismo arenero con entre 5 y 20 miembros de la familia simultáneamente, siempre que cada uno se registre con su propio correo electrónico dentro de la misma región geográfica."
     },
     {
-      "q": "¿Este consejo aplica a todas las marcas de areneros inteligentes?",
-      "a": "Sí, los principios de células de carga (báscula en las 4 patas), sensores ópticos infrarrojos/láser y cribado por gravedad son compartidos por Petkit, Litter-Robot, Neakasa, Catlink, MeoWant, Popur y AirRobo."
+      "q": "¿Por qué en el móvil de mi pareja sí aparece el arenero pero no salen los perfiles de los gatos?",
+      "a": "Porque compartiste únicamente el dispositivo suelto en lugar de compartir el Hogar (Family/Home). Entra en el apartado de Gestión Familiar de la app e invita al usuario al grupo del hogar completo para que se sincronicen automáticamente las fichas y gráficas de todos los gatos."
     },
     {
-      "q": "¿Cuándo debo consultar con el veterinario o soporte técnico?",
-      "a": "Si observas cualquier cambio en el hábito urinario de tu gato (visitas muy frecuentes, esfuerzo al orinar o sangre), acude de inmediato a tu veterinario. Si es un fallo mecánico persistente tras limpiar sensores y recalibrar, contacta con la garantía de Amazon."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ISFM / International Cat Care – Feline Health & Behaviour",
-      "url": "https://icatcare.org/"
-    },
-    {
-      "label": "Cornell Feline Health Center – Cat Owners Guides",
-      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center"
+      "q": "¿Si un familiar invitado borra el arenero de su app se desconfigura para todos?",
+      "a": "Sí. Si el usuario invitado pulsa 'Eliminar dispositivo' o 'Salir del uso compartido' en su teléfono, solo borrará el acceso de su propia cuenta sin afectar la conexión WiFi ni el historial guardado en el móvil del administrador principal."
     }
   ],
   "related": [
-    "/configuracion-y-problemas/",
-    "/configuracion-y-problemas/como-actualizar-el-firmware-ota-del-arenero-sin-errores/",
-    "/configuracion-y-problemas/luz-roja-azul-o-amarilla-parpadeante-en-arenero-significado/",
-    "/mejores-areneros/mejores-areneros-inteligentes-calidad-precio/"
+    "/configuracion-y-problemas/error-de-radar-o-cortina-laser-bloqueada-por-pelo-de-gato/",
+    "/configuracion-y-problemas/como-usar-un-enchufe-inteligente-wifi-como-respaldo-del-arenero/",
+    "/configuracion-y-problemas/como-cambiar-la-lona-o-alfombrilla-interior-del-tambor/",
+    "/configuracion-y-problemas/compatibilidad-voltaje-110v-220v-adaptador-arenero-inteligente/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-25",
+  "imageUrl": "/img/articulos/como-compartir-el-arenero-inteligente-con-otro-movil-de-la-familia.webp"
 }

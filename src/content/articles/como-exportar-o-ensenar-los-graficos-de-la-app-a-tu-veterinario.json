@@ -4,161 +4,132 @@
   "path": "/salud-e-higiene-felina/como-exportar-o-ensenar-los-graficos-de-la-app-a-tu-veterinario/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "llevar datos app arenero al veterinario",
   "title": "Cómo Mostrar el Historial de Peso y Micciones de la App en la Consulta Veterinaria",
-  "seoTitle": "Cómo Mostrar el Historial de Peso y Micciones de la App en la Consulta Veterinaria | Guía Técnica Areneros",
-  "metaDescription": "Cómo Mostrar el Historial de Peso y Micciones de la App en la Consulta Veterinaria: Qué pantallas semanales y mensuales aportan datos objetivos valiosos durante el chequeo anual. Guía paso a paso, tabla de ajustes y productos recomendados en Amazon.",
-  "excerpt": "Qué pantallas semanales y mensuales aportan datos objetivos valiosos durante el chequeo anual.",
-  "quickAnswer": "Respecto a llevar datos app arenero al veterinario: Qué pantallas semanales y mensuales aportan datos objetivos valiosos durante el chequeo anual. Para un funcionamiento óptimo, mantén el arenero sobre suelo firme a 5 cm de la pared, usa arena aglomerante fina libre de polvo y configura un tiempo de espera de 5 a 7 minutos en la App.",
-  "readingMinutes": 7,
+  "seoTitle": "Cómo Mostrar el Historial de Peso y Micciones de la App en la Consulta Veterinaria | arenerosinteligentes.com",
+  "metaDescription": "Aprende a interpretar y presentar las gráficas de peso, frecuencia y duración de micciones de la app de tu arenero inteligente al veterinario.",
+  "excerpt": "Manual paso a paso para filtrar las métricas clínicas de la aplicación móvil de tu arenero automático y aprovecharlas en la consulta veterinaria para diagnósticos tempranos.",
+  "quickAnswer": "Para aprovechar los datos de tu arenero inteligente en la consulta veterinaria, presenta cuatro métricas clave de la app (**PETKIT**, **Whisker** o **AIRPET**): la comparativa de **frecuencia diaria de visitas (7 vs 30 días)**, la **duración en segundos por estancia** (alerta si supera **180 s**), la **curva mensual de peso corporal** y las capturas de la **cámara IA 1080p**. Lleva capturas de pantalla o el PDF exportado listo en tu móvil.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Editorial lifestyle photography in a bright modern apartment: Qué pantallas semanales y mensuales aportan datos objetivos valiosos durante el chequeo anual., featuring a sleek white automatic self-cleaning cat litter box and a calm domestic cat, warm natural daylight",
+    "prompt": "Low-angle dramatic hero perspective with soft background bokeh on 35mm lens: realistic scene illustrating 'Cómo Mostrar el Historial de Peso y Micciones de la App en la Consulta Veterinaria' (llevar datos app arenero al veterinario) for arenerosinteligentes.com, featuring equipment in sleek titanium silver with carbon-gray texture, beside a neat storage shelf in a sunlit modern room, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Mostrar el Historial de Peso y Micciones de la App en la Consulta Veterinaria"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando convives con un arenero inteligente autolimpiable, dominar **llevar datos app arenero al veterinario** es fundamental para que tanto tu gato como el sistema de sensores y tamizado funcionen en perfecta armonía. Qué pantallas semanales y mensuales aportan datos objetivos valiosos durante el chequeo anual."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía especializada del silo de **[Salud E Higiene Felina](/salud-e-higiene-felina/)** desglosamos paso a paso las causas técnicas y etológicas, las cifras que debes vigilar y las soluciones verificadas en modelos como **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**, **[Litter-Robot 4](/resenas-areneros/litter-robot-4-whisker/)**, **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)**, **[Catlink](/resenas-areneros/catlink-scooper-pro-ultra/)** y **[MeoWant](/resenas-areneros/meowant-mw-sc01-autolimpiable/)**."
+      "text": "En una consulta veterinaria tradicional, cuando el clínico pregunta cuántas veces ha orinado el gato en la última semana o desde cuándo empezó a perder peso, la mayoría de los tutores solo pueden ofrecer estimaciones vagas basadas en lo que vieron al llegar del trabajo. Sin embargo, cuando acudes a la clínica con la telemetría longitudinal registrada por las celdas de carga y sensores ópticos de tu arenero inteligente, entregas una anamnesis objetiva segundo a segundo. Transformar los registros de tu aplicación móvil en información clínica útil es una de las mayores ventajas preventivas dentro de nuestro portal de [salud e higiene felina](/salud-e-higiene-felina/)."
     },
     {
       "type": "h2",
-      "text": "Por qué ocurre y cómo funciona: llevar datos app arenero al veterinario"
+      "text": "Las 4 métricas de la app que realmente necesita ver tu veterinario en consulta"
     },
     {
       "type": "p",
-      "text": "A diferencia de una bandeja de plástico tradicional, una estación sanitaria robotizada integra células de carga en sus patas, sensores ópticos (infrarrojos o láser TOF) en la boca de entrada y un tambor con rejilla calibrada. Por eso, cualquier detalle relacionado con **llevar datos app arenero al veterinario** impacta directamente en la precisión del pesaje, en la firmeza del grumo o en la tranquilidad con la que tu gato entra a hacer sus necesidades."
+      "text": "El tiempo medio de una consulta veterinaria ronda los **15 a 20 minutos**, por lo que enseñar una lista interminable de notificaciones sueltas resulta poco práctico. Lo que aporta valor diagnóstico inmediato son las tendencias comparadas. En ecosistemas como la app **PETKIT** (para el **Pura Max 2** y **Purobot Ultra**), **Whisker** (del **Litter-Robot 4**) o **AIRPET** (del **MeoWant MW-SC01**), debes localizar cuatro indicadores concretos: la **frecuencia diaria de entradas** (comparando la media de los últimos **7 días** frente al promedio mensual de **30 días**), la **duración media por visita en segundos**, la **curva de peso corporal** y, si dispones del **PETKIT Purobot Ultra**, el historial fotográfico clasificado mediante [reconocimiento visual de heces por cámara IA y escala fecal](/salud-e-higiene-felina/reconocimiento-visual-de-heces-por-camara-ia-escala-fecal/). Con estos cuatro pantallazos, el veterinario puede distinguir en **60 segundos** si se enfrenta a un cuadro agudo o a un proceso metabólico lento."
     },
     {
       "type": "table",
-      "caption": "Parámetros de referencia y diagnóstico rápido para: llevar datos app arenero al veterinario",
       "headers": [
-        "Aspecto Clave",
-        "Valor / Configuración Óptima",
-        "Impacto en tu Arenero y tu Gato"
+        "Gráfica en la aplicación móvil",
+        "Variación anómala detectada",
+        "Tiempo de evolución en la gráfica",
+        "Sospecha clínica principal a evaluar en consulta"
       ],
       "rows": [
         [
-          "Principio técnico / etológico",
-          "Qué pantallas semanales y mensuales aportan datos objetivos valiosos durante el chequeo anual.",
-          "Evita errores de ciclo y mejora la aceptación felina"
+          "Frecuencia diaria de visitas",
+          "Sube de 3–4 a 8–12 entradas/día",
+          "Agudo (24 a 72 horas)",
+          "Cistitis idiopática felina (CIF), infección urinaria o tapón uretral"
         ],
         [
-          "Tiempo de espera recomendado",
-          "5 a 7 minutos tras la salida del gato",
-          "Permite que la bentonita o el tofu formen un grumo compacto"
+          "Duración media de la estancia",
+          "Pasa de 55 s a más de 180–240 s",
+          "Agudo o subagudo (1 a 7 días)",
+          "Estranguria (dolor al orinar) o tenesmo fecal por estreñimiento/megacolon"
         ],
         [
-          "Sustrato recomendado",
-          "Bentonita sódica grano fino (1–2 mm) o tofu 1.5 mm",
-          "99.9% libre de polvo para no empañar sensores ópticos"
+          "Curva de peso corporal (báscula)",
+          "Descenso progresivo del 5% al 10% (200–450 g)",
+          "Crónico (30 a 90 días)",
+          "Enfermedad renal crónica, hipertiroidismo, diabetes o linfoma digestivo"
         ],
         [
-          "Superficie y ubicación",
-          "Suelo firme nivelado, separado 5 cm de la pared",
-          "Garantiza lecturas exactas en las 4 células de peso"
-        ],
-        [
-          "Umbral de seguridad gatitos",
-          "Mínimo 1.5 kg para modo automático",
-          "Debajo de 1.5 kg activar siempre el Modo Gatito / Manual"
+          "Índice visual IA de heces (1080p)",
+          "Puntuación constante en nivel 6–7 o trazas rojas",
+          "Subagudo (>4 días seguidos)",
+          "Enteropatía inflamatoria, parasitosis por Giardia o colitis hemorrágica"
         ]
-      ]
+      ],
+      "caption": "Traducción clínica de los gráficos de la App del arenero inteligente para el veterinario"
+    },
+    {
+      "type": "h2",
+      "text": "Cómo interpretar la curva de peso y los picos de frecuencia antes de entrar a consulta"
+    },
+    {
+      "type": "p",
+      "text": "Un descenso de **250 gramos** en un gato de **4.5 kg** a lo largo de dos meses es imperceptible a simple vista bajo el pelaje, pero representa una pérdida crítica del **5.5% de su masa corporal**. Al mostrar la gráfica semestral o mensual de la app, el clínico puede correlacionar exactamente en qué semana comenzó el adelgazamiento, un dato vital que explicamos a fondo en nuestra guía sobre el [control de peso felino para detectar pérdidas silenciosas en gatos mayores](/salud-e-higiene-felina/control-de-peso-felino-como-detectar-perdida-de-peso-silenciosa/). De igual manera, si la gráfica de barras muestra que las visitas se concentran de madrugada con estancias repetidas cada **15 minutos**, estarás aportando la prueba definitiva para [detectar a tiempo la cistitis idiopática felina con el arenero inteligente](/salud-e-higiene-felina/como-detectar-cistitis-felina-con-arenero-inteligente/), incluso si el gato deja de mostrar síntomas en la mesa de exploración por el efecto de la adrenalina del viaje en transportín."
     },
     {
       "type": "callout",
       "variant": "aviso",
-      "title": "Importante: Telemetría orientativa y consulta veterinaria",
-      "text": "Qué pantallas semanales y mensuales aportan datos objetivos valiosos durante el chequeo anual. Recuerda que los registros de peso y frecuencia en la App son una ayuda de detección temprana y no sustituyen el examen clínico ni el análisis de orina de tu médico veterinario."
+      "text": "Si tienes dos gatos con un peso muy similar (con menos de 200 gramos de diferencia entre ambos) y tu modelo no tiene lector de microchip RFID ni cámara de reconocimiento facial 1080p como el PETKIT Purobot Ultra, avisa al veterinario de que algunos registros de peso podrían cruzarse entre ambos perfiles.",
+      "title": "Precisión de perfiles en hogares multi-gato"
     },
     {
       "type": "h2",
-      "text": "Protocolo paso a paso para optimizar llevar datos app arenero al veterinario"
-    },
-    {
-      "type": "p",
-      "text": "Sigue estos 4 pasos verificados para implementarlo hoy mismo en casa sin estrés para tu gato y sin descalibrar tu equipo:"
+      "text": "Pasos para preparar el informe de tu arenero inteligente antes de ir a la clínica"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Verifica el nivel de arena y la nivelación de las 4 patas",
-          "text": "Asegúrate de que el lecho de arena no supere la línea MAX grabada en la lona interior y de que las cuatro patas del robot apoyen sobre suelo rígido sin pisar el cable ni el borde de la alfombrilla."
+          "name": "Haz 3 capturas de pantalla clave en casa con buena conexión WiFi",
+          "text": "No dependas de la cobertura móvil dentro de la clínica veterinaria. Antes de salir, guarda en la galería de tu teléfono la vista semanal de visitas, la vista mensual de evolución de peso y el registro detallado de las últimas 24 horas con sus duraciones en segundos."
         },
         {
-          "name": "Paso 2: Ajusta el temporizador y el modo en la App móvil",
-          "text": "Entra en los ajustes de tu aplicación (PETKIT, Whisker, Neakasa, CATLINK o AIRPET), configura un retardo de aglomeración de 5 a 7 minutos y pulsa 'Nivelar / Calibrar peso' si acabas de rellenar arena."
+          "name": "Usa la función de exportación o informe mensual si tu app la incluye",
+          "text": "Aplicaciones como Whisker (Litter-Robot 4) permiten descargar el historial de actividad en formato PDF o CSV, mientras que PETKIT genera tarjetas resumen de salud urinary/fecal listas para compartir por correo con la clínica."
         },
         {
-          "name": "Paso 3: Revisa la limpieza de sensores y rejilla tamizadora",
-          "text": "Pasa una gamuza de microfibra seca por la ventana de los sensores láser/infrarrojos de la entrada para retirar cualquier mota de polvo estático."
+          "name": "Guarda los clips de vídeo o fotos de la cámara IA si hay síntomas digestivos o sangre",
+          "text": "Si utilizas un modelo con cámara integrada como el PETKIT Purobot Ultra, marca como favoritas las capturas del bolo fecal o del grumo de orina con coloración anómala y la grabación donde se observe la postura de esfuerzo del gato."
         },
         {
-          "name": "Paso 4: Observa la curva de visitas en las siguientes 48 horas",
-          "text": "Comprueba en el historial de la App que la duración de la visita (30–90 s) y el peso registrado de tu gato se mantienen estables."
+          "name": "Anota cualquier cambio doméstico ocurrido en la fecha de inflexión de la gráfica",
+          "text": "Revisa qué día exacto empezó a cambiar la curva en la app y apunta si coincidió con un cambio de marca de arena, una transición de pienso o una obra en el edificio para que el veterinario valore factores de estrés ambiental."
         }
       ]
     },
     {
       "type": "cta",
-      "text": "¿Necesitas ayuda personalizada con llevar datos app arenero al veterinario en tu modelo concreto? Pregúntale ahora mismo a nuestro Asesor Felino IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar en casa"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Usar arenas no aglomerantes o con mucho polvo:** ensucian las lentes ópticas, forman barro húmedo en la goma del tambor y disparan el gasto mensual.",
-        "**Limpiar el cilindro con lejía o amoníaco:** deteriora las juntas de silicona y deja un rastro químico que confunde el olfato del gato.",
-        "**No respetar los 5 cm de separación con la pared:** cualquier roce trasero falsea la lectura de las células de carga.",
-        "**Ignorar cambios bruscos en el número de visitas diarias:** si la App pasa de 3 visitas normales a 8–10 visitas cortas, consulta siempre con tu veterinario."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Qué equipamiento o consumible de Amazon te ayuda a resolverlo"
-    },
-    {
-      "type": "p",
-      "text": "Contar con los consumibles adecuados —como una **[arena aglomerante 99.9% libre de polvo](/mejores-areneros/mejores-arenas-aglomerantes-para-arenero-automatico/)**, una **[alfombrilla panal XXL de doble capa](/mejores-areneros/mejores-alfombrillas-y-rampas-antidesperdicio-arena/)** o un modelo de diseño abierto como el **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)** y cerrado anti-fugas como el **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**— soluciona de raíz el 95% de las incidencias. Revisa nuestras tarjetas comparativas con ofertas en Amazon justo debajo."
+      "text": "¿Quieres comparar qué areneros inteligentes ofrecen los gráficos clínicos más completos, báscula de alta precisión o cámara con inteligencia artificial? Consulta ahora a nuestro Asesor IA o revisa la disponibilidad de cada modelo en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante respecto a llevar datos app arenero al veterinario?",
-      "a": "Qué pantallas semanales y mensuales aportan datos objetivos valiosos durante el chequeo anual. Además, asegúrate siempre de mantener el arenero sobre una superficie firme, usar arena aglomerante fina sin polvo y configurar entre 5 y 7 minutos de espera antes del giro."
+      "q": "¿Los veterinarios consideran fiable el peso que marca la báscula de un arenero inteligente?",
+      "a": "Los sensores gravimétricos de modelos como PETKIT Pura Max 2, Litter-Robot 4 o Neakasa M1 tienen una tolerancia de ±10 a 30 gramos sobre suelo rígido. Aunque el valor absoluto pueda variar ligeramente respecto a la báscula de la clínica, la curva de tendencia (subida o bajada a lo largo de semanas) es totalmente fiable para el veterinario."
     },
     {
-      "q": "¿Este consejo aplica a todas las marcas de areneros inteligentes?",
-      "a": "Sí, los principios de células de carga (báscula en las 4 patas), sensores ópticos infrarrojos/láser y cribado por gravedad son compartidos por Petkit, Litter-Robot, Neakasa, Catlink, MeoWant, Popur y AirRobo."
+      "q": "¿Qué pantalla de la app debo mostrar primero al veterinario para no hacerle perder tiempo?",
+      "a": "Enséñale primero la gráfica comparativa de 30 días de peso y frecuencia de visitas, y después el desglose de las últimas 48 horas donde aparece la duración exacta en segundos de cada entrada. Con esas dos pantallas tendrá toda la información funcional sin perder tiempo."
     },
     {
-      "q": "¿Cuándo debo consultar con el veterinario o soporte técnico?",
-      "a": "Si observas cualquier cambio en el hábito urinario de tu gato (visitas muy frecuentes, esfuerzo al orinar o sangre), acude de inmediato a tu veterinario. Si es un fallo mecánico persistente tras limpiar sensores y recalibrar, contacta con la garantía de Amazon."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ISFM / International Cat Care – Feline Health & Behaviour",
-      "url": "https://icatcare.org/"
-    },
-    {
-      "label": "Cornell Feline Health Center – Cat Owners Guides",
-      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center"
+      "q": "¿Cómo distingue la app qué gato ha entrado si tengo dos gatos que pesan casi igual?",
+      "a": "Si dos gatos pesan casi lo mismo, los areneros que solo identifican por báscula pueden asignar la visita al perfil equivocado. Para hogares con gatos de peso idéntico, modelos con reconocimiento facial mediante cámara IA como el PETKIT Purobot Ultra separan los perfiles visuales sin margen de confusión."
     }
   ],
   "related": [
-    "/salud-e-higiene-felina/",
-    "/salud-e-higiene-felina/que-significa-que-un-gato-pase-mas-de-3-minutos-dentro-del-arenero/",
-    "/salud-e-higiene-felina/impacto-del-polvo-de-silice-cristalina-en-los-pulmones-del-gato/",
-    "/mejores-areneros/mejores-areneros-inteligentes-calidad-precio/"
+    "/salud-e-higiene-felina/como-detectar-cistitis-felina-con-arenero-inteligente/",
+    "/salud-e-higiene-felina/control-de-peso-felino-como-detectar-perdida-de-peso-silenciosa/",
+    "/salud-e-higiene-felina/reconocimiento-visual-de-heces-por-camara-ia-escala-fecal/",
+    "/salud-e-higiene-felina/alergias-y-dermatitis-en-las-almohadillas-del-gato-por-la-arena/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-25",
+  "imageUrl": "/img/articulos/como-exportar-o-ensenar-los-graficos-de-la-app-a-tu-veterinario.webp"
 }

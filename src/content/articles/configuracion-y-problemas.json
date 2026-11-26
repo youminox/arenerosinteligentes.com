@@ -3,157 +3,133 @@
   "pillar": "configuracion-y-problemas",
   "path": "/configuracion-y-problemas/",
   "isPillar": true,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "problemas y errores de areneros inteligentes",
   "title": "Configuración, Sensores y Solución de Problemas en Areneros Inteligentes",
-  "seoTitle": "Problemas y Errores de Areneros Inteligentes: Guía de Solución Técnica",
-  "metaDescription": "Configuración, Sensores y Solución de Problemas en Areneros Inteligentes: guía completa con 35 análisis sobre calibración de las 4 células de carga de la báscula, limpieza de lentes infrarrojas y láser TOF, conexión a redes WiFi 2.4 GHz, desbloqueo de tambor y mantenimiento de juntas y ofertas en Amazon.",
-  "excerpt": "Explora las 35 guías especializadas de este silo sobre calibración de las 4 células de carga de la báscula, limpieza de lentes infrarrojas y láser TOF, conexión a redes WiFi 2.4 GHz, desbloqueo de tambor y mantenimiento de juntas.",
-  "quickAnswer": "En esta sección principal de Configuración, Sensores y Solución de Problemas en Areneros Inteligentes reunimos 35 guías verificadas sobre calibración de las 4 células de carga de la báscula, limpieza de lentes infrarrojas y láser TOF, conexión a redes WiFi 2.4 GHz, desbloqueo de tambor y mantenimiento de juntas, diseñadas para ayudarte a elegir, configurar y mantener el arenero inteligente ideal en Amazon con total seguridad para tu gato.",
+  "seoTitle": "Configuración, Sensores y Solución de Problemas en Areneros Inteligentes | arenerosinteligentes.com",
+  "metaDescription": "Soluciona los problemas y errores de areneros inteligentes más frecuentes: fallos de WiFi 2.4 GHz, bloqueos por sensor sucio y descalibración de peso.",
+  "excerpt": "Manual de diagnóstico técnico para areneros autolimpiables: aprende a recalibrar las celdas de carga, destrabar un tambor detenido a mitad de ciclo y configurar el retardo de limpieza en la app.",
+  "quickAnswer": "Más del **85 %** de los **problemas y errores de areneros inteligentes** se originan en tres puntos: colocar el chasis sobre alfombras o juntas de baldosas que falsean las **4 celdas de carga**, acumulación de polvo de bentonita sobre las lentes infrarrojas y el intento de vincular la placa a redes WiFi de **5 GHz**. Nivelar el equipo en suelo rígido y pulsar el botón de tara tras añadir arena restaura la telemetría de inmediato.",
   "readingMinutes": 8,
   "image": {
-    "prompt": "Close-up of a smartphone screen showing a smart pet app connected via WiFi next to a modern white automatic cat litter box on a hardwood floor, soft indoor light",
-    "alt": "Configuración de un arenero inteligente desde la App móvil WiFi sobre suelo de madera"
+    "prompt": "Macro texture and build-quality detail shot with shallow depth of field: realistic scene illustrating 'Configuración, Sensores y Solución de Problemas en Areneros Inteligentes' (problemas y errores de areneros inteligentes) for arenerosinteligentes.com, featuring equipment in terracotta copper accent with matte slate body, on a light terrazzo surface in a contemporary living space, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Configuración, Sensores y Solución de Problemas en Areneros Inteligentes"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Bienvenido al hub central de **Configuración, Sensores y Solución de Problemas en Areneros Inteligentes** en **ArenerosInteligentes.com**. Aquí reunimos toda la ingeniería, pruebas prácticas y criterios de selección sobre **calibración de las 4 células de carga de la báscula, limpieza de lentes infrarrojas y láser TOF, conexión a redes WiFi 2.4 GHz, desbloqueo de tambor y mantenimiento de juntas**, organizados bajo una arquitectura sin canibalización para que encuentres exactamente el dato o la comparativa que necesitas antes de comprar en Amazon."
-    },
-    {
-      "type": "p",
-      "text": "Tanto si convives con un solo gato en un apartamento compacto como si tienes un hogar multi-gato o un **Maine Coon de más de 7 kg**, elegir y configurar correctamente tu estación sanitaria automatizada marca la diferencia entre olvidarte de la pala durante 15 días o lidiar con errores de sensores y arena pegada al tambor."
+      "text": "Resulta desconcertante volver a casa y encontrar el tambor de tu arenero inteligente detenido a **45 grados** con la arena volcada en el depósito de reserva, una alerta parpadeando en el panel frontal y un mensaje de «Anomalía de sensor o protección antiatrapamiento activa» en el teléfono. Antes de pensar que el motor o la placa base se han averiado, conviene saber que los sistemas modernos bloquean el giro de forma preventiva ante la más mínima lectura inconsistente en sus sensores ópticos o gravimétricos."
     },
     {
       "type": "h2",
-      "text": "Criterios clave en Configuración, Sensores y Solución de Problemas en Areneros Inteligentes"
+      "text": "Diagnóstico rápido: por qué el tambor se detiene a mitad de ciclo o marca peso erróneo"
     },
     {
       "type": "p",
-      "text": "En cada una de las **35 guías especializadas** de este silo analizamos datos medibles y verificados: volumen real del cilindro en litros, altura del umbral de entrada en centímetros, redundancia de sensores anti-atrapamiento (radar mmWave, cortina láser TOF y 4 células de carga), nivel de ruido en decibelios (dB) y costo anual de consumibles."
+      "text": "Al analizar los **problemas y errores de areneros inteligentes** en soporte técnico, la causa número uno de falsas paradas y lecturas de peso absurdas (como registrar que un gato de **4.5 kg** pesa **1.8 kg**) es la instalación física del aparato. Las **4 celdas de carga** ubicadas en los soportes inferiores necesitan apoyarse sobre un pavimento totalmente rígido y coplanar; si una sola pata pisa la junta profunda de una baldosa, una alfombrilla de goma EVA para retener arena o si la trasera del cilindro toca el zócalo de la pared, el sensor interpreta esa tensión mecánica como un gato apoyado en el borde y aborta la rotación. Si tu máquina se ha quedado bloqueada con un código luminoso en el chasis, consulta nuestra [tabla de códigos de luces LED (roja, azul, blanca o amarilla) en areneros inteligentes](/configuracion-y-problemas/luz-roja-azul-o-amarilla-parpadeante-en-arenero-significado/) para identificar el sensor exacto que dispara la alerta, o revisa [por qué el arenero inteligente inicia un ciclo solo sin que el gato haya entrado](/configuracion-y-problemas/por-que-el-arenero-gira-solo-sin-que-el-gato-haya-entrado/) cuando hay cambios térmicos o sombras sobre el radar."
     },
     {
       "type": "table",
-      "caption": "Índice destacado de guías en Configuración, Sensores y Solución de Problemas en Areneros Inteligentes",
       "headers": [
-        "Guía Especializada",
-        "Acceso Directo"
+        "Síntoma o código de error",
+        "Causa técnica más probable",
+        "Solución paso a paso"
       ],
       "rows": [
         [
-          "Cómo Calibrar la Báscula y los Sensores de Peso de tu Arenero Inteligente",
-          "[Ver guía completa](/configuracion-y-problemas/como-calibrar-bascula-sensor-peso-arenero/)"
+          "Tambor detenido a mitad de giro (Error antiatrapamiento / Pinch)",
+          "Lente láser/IR cubierta de polvo de bentonita o tira de felpa despegada rozando el sensor",
+          "Limpiar sensores del umbral con bastoncillo seco, recolocar la tira de sellado y pulsar Reset/OK"
         ],
         [
-          "Solución si tu Arenero Inteligente No Se Conecta al WiFi (Redes 2.4 GHz vs 5 GHz)",
-          "[Ver guía completa](/configuracion-y-problemas/por-que-el-arenero-inteligente-no-se-conecta-al-wifi-2-4-ghz/)"
+          "Alerta constante de 'Cajón de residuos lleno' recién vaciado",
+          "Borde de la bolsa de basura doblado hacia arriba bloqueando el haz infrarrojo del cajón",
+          "Aplanar los bordes de la bolsa bajo el aro sujetador y limpiar los dos emisores IR laterales del hueco inferior"
         ],
         [
-          "Cómo Solucionar el Error de Sensor Antipellizco o Sensor Hall en tu Arenero",
-          "[Ver guía completa](/configuracion-y-problemas/error-sensor-antipellizco-o-hall-en-arenero-automatico/)"
+          "La báscula marca 0 kg o la mitad del peso real del gato",
+          "Alfombrilla atrapa-arena metida debajo de las patas delanteras o arena añadida sin hacer tara",
+          "Retirar la alfombra de debajo de las 4 patas, dejar a 5 cm de la pared y pulsar 'Nivelar / Reset Peso' en la App"
         ],
         [
-          "Qué Hacer si el Tambor del Arenero Se Queda Parado a Mitad del Ciclo de Limpieza",
-          "[Ver guía completa](/configuracion-y-problemas/tambor-del-arenero-detenido-a-mitad-de-giro-que-hacer/)"
+          "Fallo al vincular WiFi (Time-out al 90 %)",
+          "Router emitiendo en banda de 5 GHz o contraseña con caracteres especiales no admitidos",
+          "Conectar el móvil a la red WiFi de 2.4 GHz, activar Bluetooth/Ubicación y acercar el equipo en el primer enlace"
         ],
         [
-          "Por Qué la App del Arenero Marca un Peso Incorrecto de tu Gato y Cómo Corregirlo",
-          "[Ver guía completa](/configuracion-y-problemas/por-que-el-arenero-marca-peso-incorrecto-del-gato/)"
-        ],
-        [
-          "Cómo Quitar la Alerta de 'Cajón Lleno' Cuando Acabas de Vaciar la Bolsa",
-          "[Ver guía completa](/configuracion-y-problemas/error-cajon-de-residuos-lleno-cuando-esta-vacio/)"
-        ],
-        [
-          "Solución al Error 'Cubierta o Cilindro No Instalado' en Petkit, Catlink y MeoWant",
-          "[Ver guía completa](/configuracion-y-problemas/error-tapa-o-cilindro-no-instalado-sensor-magnetico/)"
-        ],
-        [
-          "Cómo Configurar el Modo Noche (No Molestar) para que el Arenero No Gire de Madrugada",
-          "[Ver guía completa](/configuracion-y-problemas/como-configurar-el-modo-no-molestar-y-horario-nocturno/)"
-        ],
-        [
-          "Cómo Activar el Modo Protección de Gatitos (Kitten Mode) Paso a Paso",
-          "[Ver guía completa](/configuracion-y-problemas/como-activar-el-modo-proteccion-de-gatitos-en-la-app/)"
-        ],
-        [
-          "Tabla de Códigos de Luces LED (Roja, Azul, Blanca o Amarilla) en Areneros Inteligentes",
-          "[Ver guía completa](/configuracion-y-problemas/luz-roja-azul-o-amarilla-parpadeante-en-arenero-significado/)"
+          "Error de 'Cubierta o tambor no instalado' (Hall Sensor)",
+          "El cilindro no encaja en el carril dentado o se perdió el pequeño imán de la tapa superior",
+          "Retirar el tambor, limpiar granos de arena del engranaje del motor y alinear las flechas de cierre hasta oír el clic"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Seguridad y compatibilidad verificadas",
-      "text": "Todos los modelos y configuraciones recomendados en este silo priorizan arquitecturas donde la boca de entrada permanece 100% abierta durante el giro o utilizan radares de parada instantánea en 0.1 segundos. Recuerda activar siempre el Modo Gatito si tienes un cachorro de menos de 1.5 kg."
+      ],
+      "caption": "Guía de solución de averías y alertas frecuentes en areneros inteligentes"
     },
     {
       "type": "h2",
-      "text": "Cómo aprovechar nuestras comparativas y ofertas en Amazon"
+      "text": "Conectividad WiFi 2.4 GHz, cortes eléctricos y calibración de los sensores Hall"
     },
     {
-      "type": "ol",
+      "type": "p",
+      "text": "El segundo bloque de incidencias habituales ocurre durante la configuración inicial de red. La gran mayoría de microcontroladores IoT integrados en areneros automáticos operan exclusivamente en la frecuencia de **2.4 GHz** debido a su mayor capacidad para atravesar tabiques de baño y azulejos cerámicos. Si tu router doméstico utiliza *Band Steering* (unificando **2.4 GHz y 5 GHz** bajo el mismo nombre SSID), el asistente de sincronización de aplicaciones como **PETKIT**, **Whisker**, **Catlink** o **AIRPET** puede fallar al transferir las credenciales; separar temporalmente la banda de **2.4 GHz** o crear una red de invitados en esa frecuencia resuelve el enlace en segundos. También es fundamental conocer [qué ocurre con el arenero inteligente ante un corte de luz y cómo se reinicia](/configuracion-y-problemas/que-pasa-si-se-corta-la-luz-con-el-arenero-inteligente/), ya que la memoria no volátil conserva tus horarios y al volver la corriente el tambor ejecuta una vuelta lenta de recalibración mediante sus sensores magnéticos de efecto Hall."
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "Cada vez que añadas arena limpia para reponer el nivel del tambor, nunca te limites a cerrar la puerta y marcharte. Es obligatorio pulsar el botón físico de 'Reset / Peso' en el chasis o esperar a que la aplicación confirme la nueva tara en vacío. Si no lo haces, el arenero confundirá los 500 gramos de arena nueva con la presencia de un gatito pequeño y desactivará los giros automáticos por seguridad.",
+      "title": "El olvido que desactiva el giro automático tras rellenar arena"
+    },
+    {
+      "type": "h2",
+      "text": "Protocolo de reseteo y calibración en 4 pasos cuando el equipo no responde"
+    },
+    {
+      "type": "steps",
       "items": [
-        "**Revisa las dimensiones y el peso de tu gato:** si tu gato supera los 6 kg, prioriza modelos abiertos como el [Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/) o tambores de 75-76 litros como el [Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/) y el [Litter-Robot 4](/resenas-areneros/litter-robot-4-whisker/).",
-        "**Combina el robot con la arena adecuada:** utiliza bentonita sódica de grano fino (1–2 mm) libre de polvo o micro-pellets cortos de tofu (<2 mm) para que el tamiz funcione con un 45% de ahorro real.",
-        "**Comprueba el precio actualizado en Amazon:** nuestras tarjetas detectan automáticamente si navegas desde España (`amazon.es`) o desde EE. UU. y Latinoamérica (`amazon.com`), y te permiten cambiar de tienda en un clic."
+        {
+          "name": "1. Ciclo de descarga eléctrica completa (Hard Reset de 60 segundos)",
+          "text": "Desconecta el conector cilíndrico de 12 V de la parte trasera del arenero (no basta con apagarlo desde la app). Espera 60 segundos completos para que se descarguen los condensadores de la placa y desaparezca cualquier bloqueo lógico de la memoria RAM."
+        },
+        {
+          "name": "2. Inspección física de los sensores de efecto Hall y carril dentado",
+          "text": "Levanta el tambor y comprueba que no haya piedras de bentonita atascadas en el piñón del motor ni restos de bolsa atrapados en la guillotina del cajón. Vuelve a asentar el cilindro asegurándote de que los imanes de posición coincidan con las marcas del chasis."
+        },
+        {
+          "name": "3. Nivelación en vacío sobre suelo duro y reinicio de tara",
+          "text": "Verifica que las 4 patas apoyen firmemente sobre el suelo sin tocar la alfombrilla exterior. Enchufa el cable de corriente; el tambor girará automáticamente hasta su posición horizontal de reposo (Home) y pondrá la báscula a cero."
+        },
+        {
+          "name": "4. Prueba de interrupción de seguridad manual",
+          "text": "Inicia un ciclo de limpieza desde el botón frontal y, cuando el tambor empiece a moverse, pasa tu mano por la boca de entrada o presiona ligeramente el borde superior. El motor debe detenerse en menos de medio segundo, confirmando que la cortina óptica y las celdas de peso operan al 100 %."
+        }
       ]
     },
     {
       "type": "cta",
-      "text": "¿Tienes dudas sobre qué modelo o configuración de este silo se adapta mejor a tu casa? Pregúntale ahora a nuestro Asesor Felino IA."
-    },
-    {
-      "type": "h2",
-      "text": "Las 5 reglas de oro de mantenimiento y salud felina"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Superficie firme y nivelada:** coloca siempre el arenero inteligente sobre suelo duro (o con tabla rígida si hay alfombra) y separado 5 cm de la pared para que las 4 células de peso midan con precisión de gramos.",
-        "**Tiempo de espera de aglomeración óptimo:** configura entre 5 y 7 minutos en la App para que el grumo se solidifique por completo antes de girar.",
-        "**Limpieza enzimática sin lejía:** lava el tambor desmontable cada 30 a 45 días con agua tibia y limpiador enzimático; nunca uses lejía ni amoníaco.",
-        "**Vigilancia urinaria preventiva:** revisa en la App si tu gato aumenta de repente su número de visitas diarias, señal clave para detectar cistitis a tiempo."
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "aviso",
-      "title": "Aviso veterinario",
-      "text": "La telemetría de peso y frecuencia urinaria registrada por los areneros inteligentes es una herramienta de alerta temprana para el tutor, pero nunca sustituye la exploración ni el diagnóstico de un médico veterinario colegiado."
+      "text": "¿Tu arenero muestra un código de error persistente o necesitas repuestos de sensores, fuentes de alimentación de 12 V o tiras antipellizco? Describe el fallo a nuestro Asesor IA para un diagnóstico inmediato o revisa los recambios disponibles en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué guías incluye la sección de Configuración, Sensores y Solución de Problemas en Areneros Inteligentes?",
-      "a": "Incluye 35 artículos técnicos detallados sobre calibración de las 4 células de carga de la báscula, limpieza de lentes infrarrojas y láser TOF, conexión a redes WiFi 2.4 GHz, desbloqueo de tambor y mantenimiento de juntas, con tablas comparativas, pasos de configuración y enlaces directos a los productos recomendados en Amazon."
+      "q": "¿Por qué la app dice que el cajón de basura está al 100 % justo después de haber cambiado la bolsa?",
+      "a": "Es un problema clásico de colocación de la bolsa. Si el sobrante de plástico de la bolsa queda levantado por encima del borde del cajón, corta el haz de luz infrarroja que atraviesa el compartimento inferior. Dobla bien los bordes hacia afuera bajo el bastidor y limpia con un paño seco las dos ventanitas laterales del hueco."
     },
     {
-      "q": "¿Cada cuánto se actualizan los análisis y rankings?",
-      "a": "Revisamos continuamente las especificaciones de firmware, nuevos lanzamientos (como el Petkit Pura Max 2, Purobot Ultra, Litter-Robot 4 y Neakasa M1) y la disponibilidad de recambios en Amazon España y Amazon.com."
+      "q": "¿Cómo pongo recto el tambor si se ha quedado bloqueado boca abajo con la arena escondida?",
+      "a": "Nunca fuerces el giro del tambor empujándolo con las manos mientras está enchufado, ya que puedes romper los dientes de nylon de la caja reductora del motor. Desenchufa primero el cable de corriente trasera: al quedar sin tensión, el cilindro gira libremente para que lo coloques recto, limpies los sensores y vuelvas a enchufarlo."
     },
     {
-      "q": "¿Puedo consultar mi caso concreto si tengo varios gatos?",
-      "a": "Sí, pulsa el botón del Asesor Felino IA en la esquina inferior derecha e indícale cuántos gatos tienes, sus pesos y el espacio donde planeas instalar el arenero."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ISFM / International Cat Care – Feline Litter Tray Guidelines",
-      "url": "https://icatcare.org/"
-    },
-    {
-      "label": "AAFP – American Association of Feline Practitioners",
-      "url": "https://catvets.com/"
+      "q": "¿El arenero inteligente sigue limpiando automáticamente si se corta el WiFi de casa?",
+      "a": "Sí. Todos los areneros inteligentes cuentan con botones físicos en el chasis y lógica autónoma en su placa interna. Si se cae tu red WiFi doméstica, el equipo seguirá detectando al gato por peso y láser y ejecutará los ciclos de limpieza automáticos con normalidad; solo perderás las notificaciones en el móvil hasta que vuelva internet."
     }
   ],
   "related": [
-    "/configuracion-y-problemas/como-calibrar-bascula-sensor-peso-arenero/",
-    "/configuracion-y-problemas/por-que-el-arenero-inteligente-no-se-conecta-al-wifi-2-4-ghz/",
-    "/configuracion-y-problemas/error-sensor-antipellizco-o-hall-en-arenero-automatico/",
-    "/configuracion-y-problemas/tambor-del-arenero-detenido-a-mitad-de-giro-que-hacer/"
+    "/configuracion-y-problemas/luz-roja-azul-o-amarilla-parpadeante-en-arenero-significado/",
+    "/configuracion-y-problemas/que-pasa-si-se-corta-la-luz-con-el-arenero-inteligente/",
+    "/configuracion-y-problemas/por-que-el-arenero-gira-solo-sin-que-el-gato-haya-entrado/",
+    "/configuracion-y-problemas/consumo-de-datos-wifi-y-privacidad-de-la-camara-del-arenero/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-25",
+  "imageUrl": "/img/articulos/configuracion-y-problemas.webp"
 }

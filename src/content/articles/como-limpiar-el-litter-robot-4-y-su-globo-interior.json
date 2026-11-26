@@ -4,161 +4,136 @@
   "path": "/limpieza-y-olores/como-limpiar-el-litter-robot-4-y-su-globo-interior/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como limpiar litter robot 4 paso a paso",
   "title": "Cómo Desmontar y Lavar el Globo del Litter-Robot 4 sin Desajustar el Láser",
-  "seoTitle": "Cómo Desmontar y Lavar el Globo del Litter-Robot 4 sin Desajustar el Láser | Guía Técnica Areneros",
-  "metaDescription": "Cómo Desmontar y Lavar el Globo del Litter-Robot 4 sin Desajustar el Láser: Limpieza del globo giratorio y soplado en seco del marco superior donde se alojan los sensores OmniSense. Guía paso a paso, tabla de ajustes y productos recomendados en Amazon.",
-  "excerpt": "Limpieza del globo giratorio y soplado en seco del marco superior donde se alojan los sensores OmniSense.",
-  "quickAnswer": "Respecto a como limpiar litter robot 4 paso a paso: Limpieza del globo giratorio y soplado en seco del marco superior donde se alojan los sensores OmniSense. Para un funcionamiento óptimo, mantén el arenero sobre suelo firme a 5 cm de la pared, usa arena aglomerante fina libre de polvo y configura un tiempo de espera de 5 a 7 minutos en la App.",
+  "seoTitle": "Cómo Desmontar y Lavar el Globo del Litter-Robot 4 sin Desajustar el Láser | arenerosinteligentes.com",
+  "metaDescription": "Guía técnica sobre cómo limpiar el Litter-Robot 4 paso a paso: desmontaje del Bonnet y globo, lavado de la lona TPE y limpieza en seco del láser ToF.",
+  "excerpt": "Aprende a desmontar la cubierta Bonnet y el globo rotatorio del Litter-Robot 4 sin mojar el bolsillo del contrapeso ni descalibrar los sensores láser OmniSense situados en el bisel frontal superior.",
+  "quickAnswer": "Para aplicar el protocolo sobre **cómo limpiar el Litter-Robot 4 paso a paso**, pulsa el botón **Empty** para vaciar la arena, apaga el equipo, abre las pestañas laterales de la cubierta **Bonnet** y extrae el globo retirando antes su **filtro de carbón inferior**. Lava el interior de elastómero **TPE** con agua tibia y limpiador enzimático, y limpia los **3 orificios del sensor láser OmniSense** del marco superior únicamente en seco con un bastoncillo o aspirador.",
   "readingMinutes": 7,
   "image": {
-    "prompt": "Editorial lifestyle photography in a bright modern apartment: Limpieza del globo giratorio y soplado en seco del marco superior donde se alojan los sensores OmniSense., featuring a sleek white automatic self-cleaning cat litter box and a calm domestic cat, warm natural daylight",
+    "prompt": "High-angle 45-degree workbench/tabletop perspective on 28mm lens: realistic scene illustrating 'Cómo Desmontar y Lavar el Globo del Litter-Robot 4 sin Desajustar el Láser' (como limpiar litter robot 4 paso a paso) for arenerosinteligentes.com, featuring equipment in matte charcoal black with brushed aluminum accents, in a well-organized domestic utility area with natural plants nearby, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Desmontar y Lavar el Globo del Litter-Robot 4 sin Desajustar el Láser"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando convives con un arenero inteligente autolimpiable, dominar **como limpiar litter robot 4 paso a paso** es fundamental para que tanto tu gato como el sistema de sensores y tamizado funcionen en perfecta armonía. Limpieza del globo giratorio y soplado en seco del marco superior donde se alojan los sensores OmniSense."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía especializada del silo de **[Limpieza Y Olores](/limpieza-y-olores/)** desglosamos paso a paso las causas técnicas y etológicas, las cifras que debes vigilar y las soluciones verificadas en modelos como **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**, **[Litter-Robot 4](/resenas-areneros/litter-robot-4-whisker/)**, **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)**, **[Catlink](/resenas-areneros/catlink-scooper-pro-ultra/)** y **[MeoWant](/resenas-areneros/meowant-mw-sc01-autolimpiable/)**."
+      "text": "El **Litter-Robot 4** destaca en ingeniería por su amplísima boca frontal, su motor ultrasilencioso y su matriz de detección **OmniSense**, capaz de medir al milímetro tanto la entrada del gato como el nivel exacto de arena y llenado del cajón mediante haces láser **Time-of-Flight (ToF)**. Precisamente por la sensibilidad de esa óptica superior, cuando buscas **cómo limpiar el Litter-Robot 4 paso a paso** debes conocer dos reglas de oro: cómo extraer el globo sin mojar su filtro de carbón externo y cómo despejar de polvo y pelos los **3 orificios del bisel láser** sin provocar el temido código de luces rojas y amarillas en el panel, integrando este cuidado en tu rutina de [limpieza y mantenimiento de areneros inteligentes](/limpieza-y-olores/)."
     },
     {
       "type": "h2",
-      "text": "Por qué ocurre y cómo funciona: como limpiar litter robot 4 paso a paso"
+      "text": "Arquitectura del Litter-Robot 4: desmontaje sin herramientas del Bonnet, el globo y el filtro de carbón"
     },
     {
       "type": "p",
-      "text": "A diferencia de una bandeja de plástico tradicional, una estación sanitaria robotizada integra células de carga en sus patas, sensores ópticos (infrarrojos o láser TOF) en la boca de entrada y un tambor con rejilla calibrada. Por eso, cualquier detalle relacionado con **como limpiar litter robot 4 paso a paso** impacta directamente en la precisión del pesaje, en la firmeza del grumo o en la tranquilidad con la que tu gato entra a hacer sus necesidades."
+      "text": "A diferencia de otros areneros con tornillos o pestillos ocultos, el **Litter-Robot 4** se desarma en **45 segundos** liberando las dos pestañas laterales de su cubierta superior (**Bonnet**), que bascula hacia atrás y se desengancha para dejar libre el globo esférico. Dentro del globo se encuentra la gruesa lona negra de **elastómero TPE con contrapeso interno** (que se abomba al girar patas arriba para despegar los terrones adheridos) y la rejilla fija de cribado lento. En la cara exterior inferior del propio globo va alojado el soporte del **filtro de carbón activado** que queda enfrentado al cajón cuando la esfera está en posición de reposo (`Home`). Antes de llevar el globo a la ducha o con la manguera del jardín, es obligatorio extraer esa esponja de carbón y recordar [por qué nunca debes usar lejía ni amoníaco para limpiar el arenero](/limpieza-y-olores/por-que-nunca-usar-lejia-ni-amoniaco-para-limpiar-el-arenero/), ya que los vapores clorados deterioran las tiras de felpa perimetrales y el caucho **TPE**."
     },
     {
       "type": "table",
-      "caption": "Parámetros de referencia y diagnóstico rápido para: como limpiar litter robot 4 paso a paso",
       "headers": [
-        "Aspecto Clave",
-        "Valor / Configuración Óptima",
-        "Impacto en tu Arenero y tu Gato"
+        "Pieza del Litter-Robot 4",
+        "¿Admite lavado con agua?",
+        "Producto y herramienta recomendada",
+        "Precaución crítica de ingeniería"
       ],
       "rows": [
         [
-          "Principio técnico / etológico",
-          "Limpieza del globo giratorio y soplado en seco del marco superior donde se alojan los sensores OmniSense.",
-          "Evita errores de ciclo y mejora la aceptación felina"
+          "Globo rotatorio y lona interior TPE",
+          "Sí, lavado completo con ducha o manguera (< 38 °C)",
+          "Espuma enzimática + esponja suave o cepillo de cerdas blandas",
+          "Retirar antes el filtro de carbón exterior y no inundar el bolsillo tras la lona"
         ],
         [
-          "Tiempo de espera recomendado",
-          "5 a 7 minutos tras la salida del gato",
-          "Permite que la bentonita o el tofu formen un grumo compacto"
+          "Cubierta superior (Bonnet) y bisel frontal",
+          "PROHIBIDO sumergir o duchar (contiene placa LED y láser)",
+          "Paño apenas húmedo en carcasa; bastoncillo SECO en láseres",
+          "No introducir líquidos en los 3 orificios del sensor láser Curtain ToF superior"
         ],
         [
-          "Sustrato recomendado",
-          "Bentonita sódica grano fino (1–2 mm) o tofu 1.5 mm",
-          "99.9% libre de polvo para no empañar sensores ópticos"
+          "Base motorizada y tiras de sellado (Seal Strips)",
+          "PROHIBIDO mojar; limpieza en seco",
+          "Aspirador con cepillo suave para las tiras de felpa y carril",
+          "Aspirar gránulos del piñón motor y de las tiras de cepillo alrededor del puerto de caída"
         ],
         [
-          "Superficie y ubicación",
-          "Suelo firme nivelado, separado 5 cm de la pared",
-          "Garantiza lecturas exactas en las 4 células de peso"
-        ],
-        [
-          "Umbral de seguridad gatitos",
-          "Mínimo 1.5 kg para modo automático",
-          "Debajo de 1.5 kg activar siempre el Modo Gatito / Manual"
+          "Cajón de residuos inferior",
+          "Sí, 100 % sumergible y lavable con agua y jabón",
+          "Detergente enzimático + secado total con microfibra",
+          "Secar bien el fondo transparente/reflectante para que el láser mida bien el llenado"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Clave práctica sobre como limpiar litter robot 4 paso a paso",
-      "text": "Limpieza del globo giratorio y soplado en seco del marco superior donde se alojan los sensores OmniSense. Aplicar este ajuste junto con una arena aglomerante libre de polvo multiplica la vida útil de los sensores y mantiene el tambor impecable."
+      ],
+      "caption": "Guía de componentes del Litter-Robot 4, método de limpieza permitido y errores que causan fallos de sensor"
     },
     {
       "type": "h2",
-      "text": "Protocolo paso a paso para optimizar como limpiar litter robot 4 paso a paso"
-    },
-    {
-      "type": "p",
-      "text": "Sigue estos 4 pasos verificados para implementarlo hoy mismo en casa sin estrés para tu gato y sin descalibrar tu equipo:"
+      "text": "Protocolo oficial en 5 pasos para lavar el globo y limpiar los sensores láser OmniSense"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Verifica el nivel de arena y la nivelación de las 4 patas",
-          "text": "Asegúrate de que el lecho de arena no supere la línea MAX grabada en la lona interior y de que las cuatro patas del robot apoyen sobre suelo rígido sin pisar el cable ni el borde de la alfombrilla."
+          "name": "Vacía el globo con el botón Empty y apaga la unidad",
+          "text": "Pulsa el botón **Empty (Vaciar)** en el panel de control de 5 botones para que el globo gire en sentido inverso y descargue toda la arena por el puerto de residuos hacia el cajón inferior. Retira la bolsa del cajón, pulsa el botón **Power** para apagar el robot y **desenchufa el transformador**."
         },
         {
-          "name": "Paso 2: Ajusta el temporizador y el modo en la App móvil",
-          "text": "Entra en los ajustes de tu aplicación (PETKIT, Whisker, Neakasa, CATLINK o AIRPET), configura un retardo de aglomeración de 5 a 7 minutos y pulsa 'Nivelar / Calibrar peso' si acabas de rellenar arena."
+          "name": "Desmonta la cubierta Bonnet y extrae el filtro de carbón del globo",
+          "text": "Presiona hacia adentro las **dos pestañas laterales del Bonnet**, inclínalo hacia atrás y levántalo. Sujeta el globo por su **asa superior negra**, sácalo de la base y gira la esfera para retirar la rejilla plástica y la **almohadilla de carbón activado** situada en su barriga exterior."
         },
         {
-          "name": "Paso 3: Revisa la limpieza de sensores y rejilla tamizadora",
-          "text": "Pasa una gamuza de microfibra seca por la ventana de los sensores láser/infrarrojos de la entrada para retirar cualquier mota de polvo estático."
+          "name": "Lava el interior del globo y el tamiz con limpiador enzimático",
+          "text": "Rocía el interior de la lona **TPE** y el tamiz septum con agua tibia y limpiador enzimático para mascotas, déjalo actuar **5 minutos** y frota con esponja suave. Aclara bien y **seca al 100 % el exterior del globo** (especialmente la corona dentada negra) antes de devolverlo a la base."
         },
         {
-          "name": "Paso 4: Observa la curva de visitas en las siguientes 48 horas",
-          "text": "Comprueba en el historial de la App que la duración de la visita (30–90 s) y el peso registrado de tu gato se mantienen estables."
+          "name": "Aspira las tiras de felpa y limpia en seco los 3 láseres del bisel superior",
+          "text": "Pasa el cepillo del aspirador por el carril de la base, por las **tiras de sellado (`Seal Strips`)** que rodean la boca del cajón y por los **3 orificios del sensor láser** ubicados en la parte interna superior del marco de entrada. Repasa esos 3 agujeros con un **bastoncillo de algodón seco** para retirar cualquier pelusa o pelo de gato pegado."
+        },
+        {
+          "name": "Alinea la llave negra trasera, cierra el Bonnet y pulsa Reset",
+          "text": "Coloca el globo asegurándote de que el **pivote o llave negra trasera (`black key`)** encaje dentro de su ranura bolsillo en la parte posterior de la base. Cierra el **Bonnet** hasta oír el clic de ambas pestañas, enchufa, rellena arena hasta la línea de relieve y pulsa **Reset** para tarar la báscula **SmartScale**."
         }
       ]
     },
     {
-      "type": "cta",
-      "text": "¿Necesitas ayuda personalizada con como limpiar litter robot 4 paso a paso en tu modelo concreto? Pregúntale ahora mismo a nuestro Asesor Felino IA."
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "El 90 % de las alertas de barra de luz roja fija o parpadeo rojo/amarillo tras la limpieza del Litter-Robot 4 se deben a un pelo de gato o mota de polvo de bentonita alojados en uno de los 3 agujeros del sensor láser situados bajo el arco superior del marco frontal. Nunca rocíes limpiacristales ahí: un simple barrido con bastoncillo seco o aspirador con cepillo resuelve el fallo al instante.",
+      "title": "Cómo evitar el fallo de sensor láser (luz roja) tras el lavado"
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar en casa"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Usar arenas no aglomerantes o con mucho polvo:** ensucian las lentes ópticas, forman barro húmedo en la goma del tambor y disparan el gasto mensual.",
-        "**Limpiar el cilindro con lejía o amoníaco:** deteriora las juntas de silicona y deja un rastro químico que confunde el olfato del gato.",
-        "**No respetar los 5 cm de separación con la pared:** cualquier roce trasero falsea la lectura de las células de carga.",
-        "**Ignorar cambios bruscos en el número de visitas diarias:** si la App pasa de 3 visitas normales a 8–10 visitas cortas, consulta siempre con tu veterinario."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Qué equipamiento o consumible de Amazon te ayuda a resolverlo"
+      "text": "Mantenimiento del cajón de residuos y las tiras de sellado para cero olor a amoníaco"
     },
     {
       "type": "p",
-      "text": "Contar con los consumibles adecuados —como una **[arena aglomerante 99.9% libre de polvo](/mejores-areneros/mejores-arenas-aglomerantes-para-arenero-automatico/)**, una **[alfombrilla panal XXL de doble capa](/mejores-areneros/mejores-alfombrillas-y-rampas-antidesperdicio-arena/)** o un modelo de diseño abierto como el **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)** y cerrado anti-fugas como el **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**— soluciona de raíz el 95% de las incidencias. Revisa nuestras tarjetas comparativas con ofertas en Amazon justo debajo."
+      "text": "Mientras el globo se seca al aire, lava el cajón inferior con agua y espuma enzimática, y asegúrate de colocar correctamente las nuevas bolsas de recambio —puedes consultar nuestra comparativa entre [bolsas de recambio sin olor y bolsas perfumadas para el cajón del arenero](/limpieza-y-olores/bolsas-perfumadas-vs-bolsas-sin-olor-para-el-cajon-del-arenero/)— tensando bien los bordes para que el plástico de la bolsa no sobresalga hacia arriba. Si una esquina de la bolsa queda levantada, el láser **OmniSense** la interpretará por error como un cajón lleno al **95 % (`Drawer Full`)** aunque esté vacío. Por último, si tras más de un año de uso intensivo notas que el olor escapa desde la base, revisa nuestra guía sobre [cómo eliminar al 100 % el olor a amoníaco en un arenero inteligente](/limpieza-y-olores/como-eliminar-olor-amoniaco-arenero-inteligente/) y comprueba el estado de las tiras de felpa autoadhesivas."
+    },
+    {
+      "type": "cta",
+      "text": "¿Buscas filtros de carbón compatibles, tiras de sellado de recambio o bolsas a medida para tu Litter-Robot 4? Consulta a nuestro Asesor IA o revisa la disponibilidad actual en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante respecto a como limpiar litter robot 4 paso a paso?",
-      "a": "Limpieza del globo giratorio y soplado en seco del marco superior donde se alojan los sensores OmniSense. Además, asegúrate siempre de mantener el arenero sobre una superficie firme, usar arena aglomerante fina sin polvo y configurar entre 5 y 7 minutos de espera antes del giro."
+      "q": "¿Tengo que desmontar la lona negra TPE del globo del Litter-Robot 4 cada vez que lo lavo?",
+      "a": "No es necesario ni recomendable desmontar el tornillo ni el anillo de sujeción de la lona TPE en los lavados mensuales rutinarios, ya que el globo está diseñado para lavarse de una pieza con manguera o ducha. Solo debes levantar la lona si se ha roto o si algún líquido se filtró accidentalmente al bolsillo del contrapeso metálico."
     },
     {
-      "q": "¿Este consejo aplica a todas las marcas de areneros inteligentes?",
-      "a": "Sí, los principios de células de carga (báscula en las 4 patas), sensores ópticos infrarrojos/láser y cribado por gravedad son compartidos por Petkit, Litter-Robot, Neakasa, Catlink, MeoWant, Popur y AirRobo."
+      "q": "¿Por qué la App Whisker sigue marcando el cajón lleno después de vaciarlo y limpiarlo?",
+      "a": "Para que los sensores láser ToF midan con precisión el nivel del cajón de residuos tras la limpieza, usa bolsas transparentes o blancas translúcidas bien pegadas al fondo del cajón (sin bolsas de aire debajo) y ejecuta un ciclo completo pulsando Reset y luego Cycle en el panel frontal."
     },
     {
-      "q": "¿Cuándo debo consultar con el veterinario o soporte técnico?",
-      "a": "Si observas cualquier cambio en el hábito urinario de tu gato (visitas muy frecuentes, esfuerzo al orinar o sangre), acude de inmediato a tu veterinario. Si es un fallo mecánico persistente tras limpiar sensores y recalibrar, contacta con la garantía de Amazon."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ISFM / International Cat Care – Feline Health & Behaviour",
-      "url": "https://icatcare.org/"
-    },
-    {
-      "label": "Cornell Feline Health Center – Cat Owners Guides",
-      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center"
+      "q": "¿Cada cuánto tiempo hace falta lavar con agua el globo completo del Litter-Robot 4?",
+      "a": "En un hogar con uno o dos gatos, basta con pasar una toallita enzimática por el interior del globo y aspirar el bisel láser cada 2 semanas, reservando el desmontaje y lavado con agua del globo completo para una vez cada 4 a 8 semanas según el tipo de arena aglomerante utilizada."
     }
   ],
   "related": [
-    "/limpieza-y-olores/",
-    "/limpieza-y-olores/como-limpiar-el-petkit-pura-max-2-y-su-tamiz-magnetico/",
-    "/limpieza-y-olores/como-limpiar-un-arenero-abierto-neakasa-m1-paso-a-paso/",
-    "/mejores-areneros/mejores-areneros-inteligentes-calidad-precio/"
+    "/limpieza-y-olores/bolsas-perfumadas-vs-bolsas-sin-olor-para-el-cajon-del-arenero/",
+    "/limpieza-y-olores/comparativa-facilidad-de-limpieza-que-arenero-se-lava-mas-rapido/",
+    "/limpieza-y-olores/como-eliminar-olor-amoniaco-arenero-inteligente/",
+    "/limpieza-y-olores/por-que-nunca-usar-lejia-ni-amoniaco-para-limpiar-el-arenero/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-25",
+  "imageUrl": "/img/articulos/como-limpiar-el-litter-robot-4-y-su-globo-interior.webp"
 }

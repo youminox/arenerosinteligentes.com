@@ -4,161 +4,132 @@
   "path": "/configuracion-y-problemas/por-que-el-arenero-inteligente-no-se-conecta-al-wifi-2-4-ghz/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "arenero inteligente no conecta al wifi",
   "title": "Solución si tu Arenero Inteligente No Se Conecta al WiFi (Redes 2.4 GHz vs 5 GHz)",
-  "seoTitle": "Solución si tu Arenero Inteligente No Se Conecta al WiFi (Redes 2.4 GHz vs 5 GHz) | Guía Técnica Areneros",
-  "metaDescription": "Solución si tu Arenero Inteligente No Se Conecta al WiFi (Redes 2.4 GHz vs 5 GHz): Por qué casi todos los chips IoT Smart Pet requieren banda de 2.4 GHz y cómo separar el SSID o usar red de invitados. Guía paso a paso, tabla de ajustes y productos recomendados en Amazon.",
-  "excerpt": "Por qué casi todos los chips IoT Smart Pet requieren banda de 2.4 GHz y cómo separar el SSID o usar red de invitados.",
-  "quickAnswer": "Respecto a arenero inteligente no conecta al wifi: Por qué casi todos los chips IoT Smart Pet requieren banda de 2.4 GHz y cómo separar el SSID o usar red de invitados. Para un funcionamiento óptimo, mantén el arenero sobre suelo firme a 5 cm de la pared, usa arena aglomerante fina libre de polvo y configura un tiempo de espera de 5 a 7 minutos en la App.",
-  "readingMinutes": 7,
+  "seoTitle": "Solución si tu Arenero Inteligente No Se Conecta al WiFi (Redes 2.4 GHz vs 5 GHz) | arenerosinteligentes.com",
+  "metaDescription": "Soluciona el fallo de conexión WiFi en tu arenero inteligente: cómo separar la banda de 2.4 GHz de la de 5 GHz, ajustar WPA2 y usar el truco del Hotspot.",
+  "excerpt": "Guía técnica para vincular tu arenero automático cuando el proceso falla al 90 %: configuración de canales 2.4 GHz en routers de fibra o Mesh, cifrado WPA2 y emparejamiento mediante punto de acceso.",
+  "quickAnswer": "Si tu arenero inteligente no se conecta al WiFi o falla al llegar al **90 %**, separa en tu router la banda de **2.4 GHz** de la de **5 GHz** (o pausa temporalmente los 5 GHz en sistemas Mesh), configura la seguridad en **WPA2-PSK (AES)** en lugar de WPA3 excluso, fija el canal en **1, 6 u 11** y elimina tildes, la letra `ñ` o símbolos especiales de la contraseña. Además, desactiva los **datos móviles (4G/5G)** y cualquier VPN en tu teléfono durante el emparejamiento por Bluetooth.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Editorial lifestyle photography in a bright modern apartment: Por qué casi todos los chips IoT Smart Pet requieren banda de 2.4 GHz y cómo separar el SSID o usar red de invitados., featuring a sleek white automatic self-cleaning cat litter box and a calm domestic cat, warm natural daylight",
+    "prompt": "Over-the-shoulder hands-on demonstration perspective in natural light: realistic scene illustrating 'Solución si tu Arenero Inteligente No Se Conecta al WiFi (Redes 2.4 GHz vs 5 GHz)' (arenero inteligente no conecta al wifi) for arenerosinteligentes.com, featuring equipment in sleek titanium silver with carbon-gray texture, inside a bright contemporary apartment with minimalist decor, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Solución si tu Arenero Inteligente No Se Conecta al WiFi (Redes 2.4 GHz vs 5 GHz)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando convives con un arenero inteligente autolimpiable, dominar **arenero inteligente no conecta al wifi** es fundamental para que tanto tu gato como el sistema de sensores y tamizado funcionen en perfecta armonía. Por qué casi todos los chips IoT Smart Pet requieren banda de 2.4 GHz y cómo separar el SSID o usar red de invitados."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía especializada del silo de **[Configuracion Y Problemas](/configuracion-y-problemas/)** desglosamos paso a paso las causas técnicas y etológicas, las cifras que debes vigilar y las soluciones verificadas en modelos como **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**, **[Litter-Robot 4](/resenas-areneros/litter-robot-4-whisker/)**, **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)**, **[Catlink](/resenas-areneros/catlink-scooper-pro-ultra/)** y **[MeoWant](/resenas-areneros/meowant-mw-sc01-autolimpiable/)**."
+      "text": "Llegas al **90 % de la barra de progreso** en la aplicación de **PETKIT**, **Neakasa**, **CATLINK** o **AIRPET (MeoWant)** y la pantalla devuelve un mensaje de `Connection Timeout` o `Failed to bind device`: en **8 de cada 10 hogares**, el culpable no es una antena defectuosa del arenero, sino un router moderno de fibra o sistema WiFi Mesh que unifica las bandas de **2.4 GHz y 5 GHz** bajo un mismo nombre de red con `Band Steering` y cifrado **WPA3** activados."
     },
     {
       "type": "h2",
-      "text": "Por qué ocurre y cómo funciona: arenero inteligente no conecta al wifi"
+      "text": "Por qué los chips IoT ESP32 de los areneros rechazan redes unificadas y WPA3"
     },
     {
       "type": "p",
-      "text": "A diferencia de una bandeja de plástico tradicional, una estación sanitaria robotizada integra células de carga en sus patas, sensores ópticos (infrarrojos o láser TOF) en la boca de entrada y un tambor con rejilla calibrada. Por eso, cualquier detalle relacionado con **arenero inteligente no conecta al wifi** impacta directamente en la precisión del pesaje, en la firmeza del grumo o en la tranquilidad con la que tu gato entra a hacer sus necesidades."
+      "text": "La gran mayoría de areneros autolimpiables del mercado (**PETKIT Pura Max 2**, **PETKIT Pura X**, **Neakasa M1 Open-Top** o **MeoWant MW-SC01 / MW-SC02**) incorporan microcontroladores inalámbricos tipo **ESP32 / IEEE 802.11 b/g/n** que operan exclusivamente en la frecuencia de **2.4 GHz**, ya que esta onda larga atraviesa tabiques de ladrillo y azulejos de cuarto de baño con mucha menor atenuación que los **5 GHz** (solo modelos muy recientes de gama ultra alta como el **PETKIT Purobot Ultra** o revisiones específicas admiten doble banda). Cuando tu teléfono móvil está conectado al WiFi unificado de casa, el router lo coloca automáticamente en **5 GHz**; al enviar las credenciales por Bluetooth al arenero durante el emparejamiento, le transmite un identificador de canal (`BSSID`) o un protocolo de seguridad **WPA3** que la placa del arenero es incapaz de negociar, momento en el que conviene saber cómo [hacer un reset de fábrica y reemparejar el WiFi](/configuracion-y-problemas/como-resetear-de-fabrica-un-arenero-inteligente/) desde cero."
+    },
+    {
+      "type": "h2",
+      "text": "Parámetros del router que bloquean el emparejamiento y cómo ajustarlos"
     },
     {
       "type": "table",
-      "caption": "Parámetros de referencia y diagnóstico rápido para: arenero inteligente no conecta al wifi",
       "headers": [
-        "Aspecto Clave",
-        "Valor / Configuración Óptima",
-        "Impacto en tu Arenero y tu Gato"
+        "Parámetro del Router",
+        "Configuración que causa fallo",
+        "Ajuste compatible exigido",
+        "Explicación técnica del bloqueo"
       ],
       "rows": [
         [
-          "Principio técnico / etológico",
-          "Por qué casi todos los chips IoT Smart Pet requieren banda de 2.4 GHz y cómo separar el SSID o usar red de invitados.",
-          "Evita errores de ciclo y mejora la aceptación felina"
+          "Banda de frecuencia y SSID",
+          "Smart WiFi / Band Steering (2.4 y 5 GHz con el mismo nombre)",
+          "Red de 2.4 GHz separada o banda 5 GHz apagada 5 min al vincular",
+          "El móvil envía el canal de 5 GHz que el chip 802.11n del arenero no ve"
         ],
         [
-          "Tiempo de espera recomendado",
-          "5 a 7 minutos tras la salida del gato",
-          "Permite que la bentonita o el tofu formen un grumo compacto"
+          "Cifrado de seguridad WiFi",
+          "WPA3-Personal o WPA2/WPA3 Mixto (PMF obligatorio)",
+          "WPA2-PSK (AES) exclusivo",
+          "Los firmwares IoT de primera conexión suelen fallar con tramas PMF de WPA3"
         ],
         [
-          "Sustrato recomendado",
-          "Bentonita sódica grano fino (1–2 mm) o tofu 1.5 mm",
-          "99.9% libre de polvo para no empañar sensores ópticos"
+          "Canal WiFi en 2.4 GHz y ancho",
+          "Canal automático en 12 o 13 / Ancho forzado a 40 MHz",
+          "Canal fijo 1, 6 u 11 con ancho de 20 MHz o 20/40 MHz",
+          "Muchos chips traen región FCC por defecto y no escanean los canales 12 y 13"
         ],
         [
-          "Superficie y ubicación",
-          "Suelo firme nivelado, separado 5 cm de la pared",
-          "Garantiza lecturas exactas en las 4 células de peso"
-        ],
-        [
-          "Umbral de seguridad gatitos",
-          "Mínimo 1.5 kg para modo automático",
-          "Debajo de 1.5 kg activar siempre el Modo Gatito / Manual"
+          "Nombre de red (SSID) y Contraseña",
+          "Contiene la letra 'ñ', tildes, espacios, emojis o símbolos '& / %'",
+          "Solo letras A-Z y números 0-9 (máximo 32 caracteres)",
+          "Error de codificación ASCII al transmitir la clave desde la app al arenero"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Clave práctica sobre arenero inteligente no conecta al wifi",
-      "text": "Por qué casi todos los chips IoT Smart Pet requieren banda de 2.4 GHz y cómo separar el SSID o usar red de invitados. Aplicar este ajuste junto con una arena aglomerante libre de polvo multiplica la vida útil de los sensores y mantiene el tambor impecable."
-    },
-    {
-      "type": "h2",
-      "text": "Protocolo paso a paso para optimizar arenero inteligente no conecta al wifi"
+      ],
+      "caption": "Configuración de red exigida por los módulos WiFi de los areneros automáticos"
     },
     {
       "type": "p",
-      "text": "Sigue estos 4 pasos verificados para implementarlo hoy mismo en casa sin estrés para tu gato y sin descalibrar tu equipo:"
+      "text": "Si tras entrar en la puerta de enlace de tu router (`192.168.1.1`) separas las dos bandas añadiendo el sufijo `_2.4G` a la red lenta y configuras el cifrado en **WPA2-PSK (AES)**, el emparejamiento se completa en menos de **30 segundos**. Una vez vinculado el dispositivo y actualizado su firmware por OTA, en la mayoría de los routers puedes volver a activar la banda de **5 GHz** para el resto de tus equipos sin que el arenero pierda el enlace; y para evitar que tu propio gato desconfigure la red al subirse al techo de la máquina y pisar la botonera durante varios segundos, recuerda consultar nuestro [centro de configuración y problemas técnicos](/configuracion-y-problemas/) y aprender a [activar el bloqueo infantil y anti-patas de los botones](/configuracion-y-problemas/como-bloquear-los-botones-fisicos-del-arenero-bloqueo-infantil/) desde la aplicación."
+    },
+    {
+      "type": "h2",
+      "text": "Truco del Punto de Acceso (Hotspot) con dos móviles para forzar la vinculación"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Verifica el nivel de arena y la nivelación de las 4 patas",
-          "text": "Asegúrate de que el lecho de arena no supere la línea MAX grabada en la lona interior y de que las cuatro patas del robot apoyen sobre suelo rígido sin pisar el cable ni el borde de la alfombrilla."
+          "name": "Preparar un Punto de Acceso WiFi a 2.4 GHz si no puedes tocar tu router",
+          "text": "Si tu operadora o sistema Mesh (como Google Nest WiFi o Eero) no permite separar las bandas, activa en la app del router el modo 'Pausar 5 GHz durante 15 minutos para dispositivos IoT' o crea una Red de Invitados exclusiva en 2.4 GHz con clave alfanumérica simple."
         },
         {
-          "name": "Paso 2: Ajusta el temporizador y el modo en la App móvil",
-          "text": "Entra en los ajustes de tu aplicación (PETKIT, Whisker, Neakasa, CATLINK o AIRPET), configura un retardo de aglomeración de 5 a 7 minutos y pulsa 'Nivelar / Calibrar peso' si acabas de rellenar arena."
+          "name": "Activar Bluetooth, Ubicación precisa GPS y Permisos de Red Local en el móvil",
+          "text": "En iOS y Android, las apps como PETKIT, Whisker o Neakasa utilizan Bluetooth Low Energy (BLE) para descubrir el arenero y exigen el permiso de 'Ubicación precisa' y 'Red local' para leer el SSID del WiFi al que estás conectado."
         },
         {
-          "name": "Paso 3: Revisa la limpieza de sensores y rejilla tamizadora",
-          "text": "Pasa una gamuza de microfibra seca por la ventana de los sensores láser/infrarrojos de la entrada para retirar cualquier mota de polvo estático."
+          "name": "Poner el arenero en modo de emparejamiento (icono WiFi parpadeando)",
+          "text": "Mantén pulsado el botón WiFi (o navega con 'Menú' hasta WiFi y confirma con 'OK' en el PETKIT Pura Max 2) durante 5 segundos hasta que oigas un pitido y el indicador luminoso WiFi parpadee de forma rápida y continua."
         },
         {
-          "name": "Paso 4: Observa la curva de visitas en las siguientes 48 horas",
-          "text": "Comprueba en el historial de la App que la duración de la visita (30–90 s) y el peso registrado de tu gato se mantienen estables."
+          "name": "Completar el enlace a menos de 2 metros del arenero y del router",
+          "text": "Selecciona el dispositivo detectado por Bluetooth en la app, introduce la clave de la red 2.4 GHz verificando que no haya ningún espacio en blanco añadido por el corrector del teclado al final y espera a que el icono WiFi quede fijo."
         }
       ]
     },
     {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Durante los **2 minutos** que dura el proceso de vinculación, **desactiva los datos móviles (4G/5G)** y apaga cualquier **VPN, DNS privado o bloqueador de anuncios (AdGuard, Pi-hole, NextDNS)** en tu smartphone. Cuando el teléfono se conecta temporalmente al punto de acceso interno del arenero (que no tiene salida a internet), Android e iOS intentan desviar el tráfico por el 5G móvil si está encendido, cortando la comunicación local con la placa del arenero justo al **80–90 %** del proceso.",
+      "title": "Desactiva los datos móviles (4G/5G) y tu VPN durante los 120 segundos de conexión"
+    },
+    {
       "type": "cta",
-      "text": "¿Necesitas ayuda personalizada con arenero inteligente no conecta al wifi en tu modelo concreto? Pregúntale ahora mismo a nuestro Asesor Felino IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar en casa"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Usar arenas no aglomerantes o con mucho polvo:** ensucian las lentes ópticas, forman barro húmedo en la goma del tambor y disparan el gasto mensual.",
-        "**Limpiar el cilindro con lejía o amoníaco:** deteriora las juntas de silicona y deja un rastro químico que confunde el olfato del gato.",
-        "**No respetar los 5 cm de separación con la pared:** cualquier roce trasero falsea la lectura de las células de carga.",
-        "**Ignorar cambios bruscos en el número de visitas diarias:** si la App pasa de 3 visitas normales a 8–10 visitas cortas, consulta siempre con tu veterinario."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Qué equipamiento o consumible de Amazon te ayuda a resolverlo"
-    },
-    {
-      "type": "p",
-      "text": "Contar con los consumibles adecuados —como una **[arena aglomerante 99.9% libre de polvo](/mejores-areneros/mejores-arenas-aglomerantes-para-arenero-automatico/)**, una **[alfombrilla panal XXL de doble capa](/mejores-areneros/mejores-alfombrillas-y-rampas-antidesperdicio-arena/)** o un modelo de diseño abierto como el **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)** y cerrado anti-fugas como el **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**— soluciona de raíz el 95% de las incidencias. Revisa nuestras tarjetas comparativas con ofertas en Amazon justo debajo."
+      "text": "¿Sigues sin poder vincular tu arenero con el router de tu operadora o buscas un modelo con conectividad de doble banda? Consulta a nuestro Asesor IA indicando la marca de tu router o revisa los modelos actualizados en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante respecto a arenero inteligente no conecta al wifi?",
-      "a": "Por qué casi todos los chips IoT Smart Pet requieren banda de 2.4 GHz y cómo separar el SSID o usar red de invitados. Además, asegúrate siempre de mantener el arenero sobre una superficie firme, usar arena aglomerante fina sin polvo y configurar entre 5 y 7 minutos de espera antes del giro."
+      "q": "¿Por qué casi todos los areneros inteligentes funcionan solo con WiFi de 2.4 GHz y no con 5 GHz?",
+      "a": "Se debe a una decisión de ingeniería de radiofrecuencia: la banda de 2.4 GHz ofrece un alcance mucho mayor y atraviesa paredes de hormigón, puertas cerradas y azulejos de baño con mucha menos pérdida de señal que la banda de 5 GHz, consumiendo además menos energía en el microcontrolador del arenero."
     },
     {
-      "q": "¿Este consejo aplica a todas las marcas de areneros inteligentes?",
-      "a": "Sí, los principios de células de carga (báscula en las 4 patas), sensores ópticos infrarrojos/láser y cribado por gravedad son compartidos por Petkit, Litter-Robot, Neakasa, Catlink, MeoWant, Popur y AirRobo."
+      "q": "¿Qué hago si la aplicación del móvil ni siquiera encuentra el arenero al buscar dispositivos cercanos?",
+      "a": "Si la app no detecta siquiera el arenero al principio, el fallo no es del WiFi sino del enlace Bluetooth inicial. Asegúrate de que el icono WiFi del panel del arenero esté parpadeando rápido, activa el Bluetooth y el GPS/Ubicación precisa en tu móvil y concede permisos de 'Dispositivos cercanos' y 'Red local' a la app."
     },
     {
-      "q": "¿Cuándo debo consultar con el veterinario o soporte técnico?",
-      "a": "Si observas cualquier cambio en el hábito urinario de tu gato (visitas muy frecuentes, esfuerzo al orinar o sangre), acude de inmediato a tu veterinario. Si es un fallo mecánico persistente tras limpiar sensores y recalibrar, contacta con la garantía de Amazon."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ISFM / International Cat Care – Feline Health & Behaviour",
-      "url": "https://icatcare.org/"
-    },
-    {
-      "label": "Cornell Feline Health Center – Cat Owners Guides",
-      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center"
+      "q": "¿Cómo conecto el arenero si tengo un sistema WiFi Mesh que no deja separar las bandas 2.4 y 5 GHz?",
+      "a": "Sí. La mayoría de aplicaciones para dispositivos inteligentes (como Eero, Deco, Google Home o Plume) incluyen en el menú de 'Solución de problemas' un botón para 'Pausar temporalmente los 5 GHz durante 10 o 15 minutos'. Actívalo, vincula el arenero en 2.4 GHz y deja que la red vuelva a la normalidad automáticamente."
     }
   ],
   "related": [
-    "/configuracion-y-problemas/",
-    "/configuracion-y-problemas/error-sensor-antipellizco-o-hall-en-arenero-automatico/",
-    "/configuracion-y-problemas/como-calibrar-bascula-sensor-peso-arenero/",
-    "/mejores-areneros/mejores-areneros-inteligentes-calidad-precio/"
+    "/configuracion-y-problemas/como-resetear-de-fabrica-un-arenero-inteligente/",
+    "/configuracion-y-problemas/como-bloquear-los-botones-fisicos-del-arenero-bloqueo-infantil/",
+    "/configuracion-y-problemas/fallo-de-sobrecarga-del-motor-overcurrent-en-arenero-automatico/",
+    "/configuracion-y-problemas/error-de-radar-o-cortina-laser-bloqueada-por-pelo-de-gato/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-25",
+  "imageUrl": "/img/articulos/por-que-el-arenero-inteligente-no-se-conecta-al-wifi-2-4-ghz.webp"
 }

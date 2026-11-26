@@ -4,161 +4,132 @@
   "path": "/configuracion-y-problemas/calibracion-de-nivel-de-arena-en-la-app-tras-rellenar/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "nivelar arena en app arenero inteligente",
   "title": "Por Qué Debes Pulsar 'Añadir Arena' o 'Nivelar' en la App Después de Rellenar",
-  "seoTitle": "Por Qué Debes Pulsar 'Añadir Arena' o 'Nivelar' en la App Después de Rellenar | Guía Técnica Areneros",
-  "metaDescription": "Por Qué Debes Pulsar 'Añadir Arena' o 'Nivelar' en la App Después de Rellenar: Si rellenas arena a mano sin avisar a la App, el robot podría pensar que tu gato ha engordado 1.5 kg de golpe. Guía paso a paso, tabla de ajustes y productos recomendados en Amazon.",
-  "excerpt": "Si rellenas arena a mano sin avisar a la App, el robot podría pensar que tu gato ha engordado 1.5 kg de golpe.",
-  "quickAnswer": "Respecto a nivelar arena en app arenero inteligente: Si rellenas arena a mano sin avisar a la App, el robot podría pensar que tu gato ha engordado 1.5 kg de golpe. Para un funcionamiento óptimo, mantén el arenero sobre suelo firme a 5 cm de la pared, usa arena aglomerante fina libre de polvo y configura un tiempo de espera de 5 a 7 minutos en la App.",
-  "readingMinutes": 7,
+  "seoTitle": "Por Qué Debes Pulsar 'Añadir Arena' o 'Nivelar' en la App Después de Rellenar | arenerosinteligentes.com",
+  "metaDescription": "Descubre por qué debes pulsar Nivelar o Añadir Arena en la app tras rellenar el tambor para evitar que el arenero confunda el sustrato con tu gato.",
+  "excerpt": "Verter arena fresca sin ejecutar la función de nivelado o tara en la aplicación descalibra las celdas de carga, dispara ciclos fantasma y distorsiona el registro histórico de peso de tus gatos.",
+  "quickAnswer": "Cuando añades entre **500 g y 1.5 kg** de arena nueva al tambor sin avisar al sistema, las cuatro celdas de carga de la base interpretan ese incremento repentino de masa como la entrada de un gato pequeño. Pulsar **Nivelar** (*Level Litter*), **Añadir Arena** o el botón físico de **Reset/Tara** asienta horizontalmente la cama de sustrato mediante un balancín suave y establece el nuevo punto cero (**0.00 kg**) de la báscula.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Editorial lifestyle photography in a bright modern apartment: Si rellenas arena a mano sin avisar a la App, el robot podría pensar que tu gato ha engordado 1.5 kg de golpe., featuring a sleek white automatic self-cleaning cat litter box and a calm domestic cat, warm natural daylight",
+    "prompt": "Top-down flat-lay knolling arrangement with accessories: realistic scene illustrating 'Por Qué Debes Pulsar 'Añadir Arena' o 'Nivelar' en la App Después de Rellenar' (nivelar arena en app arenero inteligente) for arenerosinteligentes.com, featuring equipment in arctic white with warm stone-gray details, inside a bright contemporary apartment with minimalist decor, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué Debes Pulsar 'Añadir Arena' o 'Nivelar' en la App Después de Rellenar"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando convives con un arenero inteligente autolimpiable, dominar **nivelar arena en app arenero inteligente** es fundamental para que tanto tu gato como el sistema de sensores y tamizado funcionen en perfecta armonía. Si rellenas arena a mano sin avisar a la App, el robot podría pensar que tu gato ha engordado 1.5 kg de golpe."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía especializada del silo de **[Configuracion Y Problemas](/configuracion-y-problemas/)** desglosamos paso a paso las causas técnicas y etológicas, las cifras que debes vigilar y las soluciones verificadas en modelos como **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**, **[Litter-Robot 4](/resenas-areneros/litter-robot-4-whisker/)**, **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)**, **[Catlink](/resenas-areneros/catlink-scooper-pro-ultra/)** y **[MeoWant](/resenas-areneros/meowant-mw-sc01-autolimpiable/)**."
+      "text": "Viertes un par de cazos de bentonita fresca dentro del cilindro para reponer lo que se ha gastado durante la semana, cierras la bolsa de arena y te vas al salón. Dos minutos más tarde, escuchas cómo el motor del arenero se pone a girar solo y recibes una notificación en el móvil: *\"Tu gato de 1.2 kg ha usado el arenero durante 45 segundos\"*. Este clásico \"ciclo fantasma\" ocurre siempre por el mismo olvido: **rellenar sustrato sin pulsar la función de 'Nivelar' o 'Añadir Arena' en la aplicación** (o el botón físico de Reset/Tara en la carcasa). Comprender cómo procesa la placa base los cambios de masa te ayudará también a evitar que [la app del arenero marque un peso incorrecto del gato](/configuracion-y-problemas/por-que-el-arenero-marca-peso-incorrecto-del-gato/) en sus gráficas de salud."
     },
     {
       "type": "h2",
-      "text": "Por qué ocurre y cómo funciona: nivelar arena en app arenero inteligente"
+      "text": "Qué ocurre en las celdas de carga cuando viertes arena sin tarar el sistema"
     },
     {
       "type": "p",
-      "text": "A diferencia de una bandeja de plástico tradicional, una estación sanitaria robotizada integra células de carga en sus patas, sensores ópticos (infrarrojos o láser TOF) en la boca de entrada y un tambor con rejilla calibrada. Por eso, cualquier detalle relacionado con **nivelar arena en app arenero inteligente** impacta directamente en la precisión del pesaje, en la firmeza del grumo o en la tranquilidad con la que tu gato entra a hacer sus necesidades."
+      "text": "Un arenero inteligente no distingue visualmente entre un kilo de arcilla mineral y un gatito pequeño si no cuenta con cámara IA: sus **cuatro celdas de carga** ubicadas en los soportes inferiores solo leen fuerza gravitatoria en gramos. El microcontrolador mantiene en memoria la ecuación `Peso de Referencia (Tara) = Peso del Chasis + Peso del Tambor + Peso de la Arena Actual`. Cuando viertes de golpe **800 g o 1.400 g** de arena nueva sin haber pulsado antes el comando de reposición, el sensor detecta un incremento brusco de peso, activa el cronómetro de visita felina y, al ver que la masa ya no varía, interpreta que un animal ha entrado o que hay una anomalía de carga y lanza un ciclo de limpieza innecesario. Además, en modelos como el **PETKIT Pura Max 2** o el **Litter-Robot 4**, pulsar el comando de rellenado en la app actualiza el algoritmo que calcula el **porcentaje de arena restante** en el tambor, un ajuste esencial dentro de nuestra [guía general de configuración y solución de problemas](/configuracion-y-problemas/)."
     },
     {
       "type": "table",
-      "caption": "Parámetros de referencia y diagnóstico rápido para: nivelar arena en app arenero inteligente",
       "headers": [
-        "Aspecto Clave",
-        "Valor / Configuración Óptima",
-        "Impacto en tu Arenero y tu Gato"
+        "Marca y modelo",
+        "Comando en la Aplicación móvil",
+        "Botón físico equivalente en el arenero",
+        "Acción mecánica que ejecuta"
       ],
       "rows": [
         [
-          "Principio técnico / etológico",
-          "Si rellenas arena a mano sin avisar a la App, el robot podría pensar que tu gato ha engordado 1.5 kg de golpe.",
-          "Evita errores de ciclo y mejora la aceptación felina"
+          "PETKIT (Pura Max 2 / Pura X / Purobot Ultra)",
+          "Botón 'Nivelar' (Level Litter) o 'Mantenimiento -> Añadir Arena'",
+          "Menú en pantalla OLED -> Seleccionar 'Level' y confirmar con OK",
+          "Oscila el tambor unos 30°-45° a ambos lados para aplanar la cama y tara la báscula a cero"
         ],
         [
-          "Tiempo de espera recomendado",
-          "5 a 7 minutos tras la salida del gato",
-          "Permite que la bentonita o el tofu formen un grumo compacto"
+          "Litter-Robot 4 (Whisker)",
+          "El sensor láser OmniSense mide la altura del lecho tras un ciclo",
+          "Pulsar una vez el botón 'Reset' (y opcionalmente lanzar un 'Cycle')",
+          "Pone a cero las celdas de peso y recalcula el nivel de arena por distancia láser ToF"
         ],
         [
-          "Sustrato recomendado",
-          "Bentonita sódica grano fino (1–2 mm) o tofu 1.5 mm",
-          "99.9% libre de polvo para no empañar sensores ópticos"
+          "Neakasa M1 Open-Top",
+          "Botón 'Leveling' (Nivelado) en el panel principal de la app Neakasa",
+          "Pulsar el botón frontal de nivelado / tara de arena tras verter el sustrato",
+          "Mueve suavemente la cubeta abierta para repartir el montículo y calibra el punto cero"
         ],
         [
-          "Superficie y ubicación",
-          "Suelo firme nivelado, separado 5 cm de la pared",
-          "Garantiza lecturas exactas en las 4 células de peso"
-        ],
-        [
-          "Umbral de seguridad gatitos",
-          "Mínimo 1.5 kg para modo automático",
-          "Debajo de 1.5 kg activar siempre el Modo Gatito / Manual"
+          "MeoWant MW-SC01 / MW-SC02 (AIRPET)",
+          "Opción de calibración / reposición o ciclo corto desde AIRPET",
+          "Pulsar el botón de reinicio/tara tras añadir arena con el equipo en reposo",
+          "Establece el nuevo peso base de referencia sin registrar una visita falsa de gato"
         ]
-      ]
+      ],
+      "caption": "Comando exacto para tarar y nivelar la arena tras rellenar según el fabricante"
+    },
+    {
+      "type": "h2",
+      "text": "La función mecánica del ciclo de nivelado ('Leveling') sobre la lona flexible"
+    },
+    {
+      "type": "p",
+      "text": "Más allá de recalibrar la báscula electrónica, pulsar **Nivelar arena en la app del arenero inteligente** cumple una misión mecánica clave para cuidar la transmisión del cilindro. Cuando viertes arena desde una bolsa o con una jarra por la boca frontal, el sustrato queda acumulado formando una montaña en la mitad delantera de la lona impermeable, mientras que el fondo del tambor queda casi descubierto. Si un gato entra en ese momento, orinará directamente sobre el plástico sin apenas espesor de arena; y si el motor arranca un ciclo completo con los **4 kilos** desplazados hacia un solo lado, el centro de gravedad descentrado fuerza los rodillos de soporte delanteros y puede generar chasquidos en la corona dentada como los que analizamos al [eliminar un ruido de clic o roce cuando gira el cilindro del arenero](/configuracion-y-problemas/el-arenero-hace-ruido-de-clic-o-chirrido-al-girar-solucion/). El ciclo de **Nivelado** mece el cilindro suavemente sin llegar al ángulo del tamiz, extendiendo una capa horizontal uniforme de **5 cm a 6 cm** de espesor."
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Clave práctica sobre nivelar arena en app arenero inteligente",
-      "text": "Si rellenas arena a mano sin avisar a la App, el robot podría pensar que tu gato ha engordado 1.5 kg de golpe. Aplicar este ajuste junto con una arena aglomerante libre de polvo multiplica la vida útil de los sensores y mantiene el tambor impecable."
+      "text": "Un error muy común al rellenar arena es apoyar una mano sobre el techo del arenero o dejar descansar el saco de 10 kg contra el borde del tambor mientras viertes el sustrato. Si pulsas el botón de Reset/Tara mientras tu mano sigue apoyada haciendo 3 kg de presión hacia abajo, cuando retires la mano la báscula quedará tarada en negativo (-3.0 kg) y no detectará a tu gato en su siguiente visita.",
+      "title": "Retira las manos y el saco de arena antes de que termine la tara"
     },
     {
       "type": "h2",
-      "text": "Protocolo paso a paso para optimizar nivelar arena en app arenero inteligente"
-    },
-    {
-      "type": "p",
-      "text": "Sigue estos 4 pasos verificados para implementarlo hoy mismo en casa sin estrés para tu gato y sin descalibrar tu equipo:"
+      "text": "Secuencia correcta cada vez que repones sustrato en el cilindro"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Verifica el nivel de arena y la nivelación de las 4 patas",
-          "text": "Asegúrate de que el lecho de arena no supere la línea MAX grabada en la lona interior y de que las cuatro patas del robot apoyen sobre suelo rígido sin pisar el cable ni el borde de la alfombrilla."
+          "name": "Comprobar que el tambor está en posición Home y en reposo",
+          "text": "No viertas nunca arena mientras el cilindro esté girando o en pausa intermedia; espera siempre a que la pantalla indique estado 'Listo / Idle'."
         },
         {
-          "name": "Paso 2: Ajusta el temporizador y el modo en la App móvil",
-          "text": "Entra en los ajustes de tu aplicación (PETKIT, Whisker, Neakasa, CATLINK o AIRPET), configura un retardo de aglomeración de 5 a 7 minutos y pulsa 'Nivelar / Calibrar peso' si acabas de rellenar arena."
+          "name": "Verter el sustrato sin apoyar el peso del cuerpo en la carcasa",
+          "text": "Añade la arena aglomerante hasta acercarte a la línea MAX en relieve del forro interior, cuidando de no presionar el chasis hacia abajo con la bolsa."
         },
         {
-          "name": "Paso 3: Revisa la limpieza de sensores y rejilla tamizadora",
-          "text": "Pasa una gamuza de microfibra seca por la ventana de los sensores láser/infrarrojos de la entrada para retirar cualquier mota de polvo estático."
+          "name": "Pulsar 'Nivelar' en la app o el botón físico 'Reset'",
+          "text": "En PETKIT o Neakasa, activa la función 'Nivelar' (Leveling) para que el tambor oscile unos segundos, aplane el montículo y ajuste automáticamente la nueva tara. En Litter-Robot 4, pulsa una vez el botón físico 'Reset'."
         },
         {
-          "name": "Paso 4: Observa la curva de visitas en las siguientes 48 horas",
-          "text": "Comprueba en el historial de la App que la duración de la visita (30–90 s) y el peso registrado de tu gato se mantienen estables."
+          "name": "Esperar 15 segundos sin tocar la máquina ni dejar acercarse al gato",
+          "text": "Deja que el arenero finalice el parpadeo de confirmación sin tocarlo durante unos segundos hasta que la lectura de peso en la aplicación vuelva a marcar exactamente 0.00 kg."
         }
       ]
     },
     {
       "type": "cta",
-      "text": "¿Necesitas ayuda personalizada con nivelar arena en app arenero inteligente en tu modelo concreto? Pregúntale ahora mismo a nuestro Asesor Felino IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar en casa"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Usar arenas no aglomerantes o con mucho polvo:** ensucian las lentes ópticas, forman barro húmedo en la goma del tambor y disparan el gasto mensual.",
-        "**Limpiar el cilindro con lejía o amoníaco:** deteriora las juntas de silicona y deja un rastro químico que confunde el olfato del gato.",
-        "**No respetar los 5 cm de separación con la pared:** cualquier roce trasero falsea la lectura de las células de carga.",
-        "**Ignorar cambios bruscos en el número de visitas diarias:** si la App pasa de 3 visitas normales a 8–10 visitas cortas, consulta siempre con tu veterinario."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Qué equipamiento o consumible de Amazon te ayuda a resolverlo"
-    },
-    {
-      "type": "p",
-      "text": "Contar con los consumibles adecuados —como una **[arena aglomerante 99.9% libre de polvo](/mejores-areneros/mejores-arenas-aglomerantes-para-arenero-automatico/)**, una **[alfombrilla panal XXL de doble capa](/mejores-areneros/mejores-alfombrillas-y-rampas-antidesperdicio-arena/)** o un modelo de diseño abierto como el **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)** y cerrado anti-fugas como el **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**— soluciona de raíz el 95% de las incidencias. Revisa nuestras tarjetas comparativas con ofertas en Amazon justo debajo."
+      "text": "¿Quieres conocer qué areneros inteligentes miden el porcentaje exacto de arena restante y te avisan al móvil cuando toca rellenar? Pregunta a nuestro Asesor IA o consulta las fichas y disponibilidad actual en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante respecto a nivelar arena en app arenero inteligente?",
-      "a": "Si rellenas arena a mano sin avisar a la App, el robot podría pensar que tu gato ha engordado 1.5 kg de golpe. Además, asegúrate siempre de mantener el arenero sobre una superficie firme, usar arena aglomerante fina sin polvo y configurar entre 5 y 7 minutos de espera antes del giro."
+      "q": "¿Cada cuántos días conviene rellenar y nivelar la arena en un arenero inteligente?",
+      "a": "En hogares con uno o dos gatos, lo ideal es reponer entre 400 g y 800 g de arena fresca cada 3 o 4 días (o cuando la aplicación indique que el nivel ha bajado del 60-70 %), ejecutando siempre el comando 'Nivelar' justo después para mantener un espesor constante que evite que la orina se pegue al fondo."
     },
     {
-      "q": "¿Este consejo aplica a todas las marcas de areneros inteligentes?",
-      "a": "Sí, los principios de células de carga (báscula en las 4 patas), sensores ópticos infrarrojos/láser y cribado por gravedad son compartidos por Petkit, Litter-Robot, Neakasa, Catlink, MeoWant, Popur y AirRobo."
+      "q": "¿Por qué la app dice que mi gato pesa 0.5 kg menos justo después de añadir arena?",
+      "a": "Ocurre porque añadiste arena sin pulsar 'Reset' o 'Nivelar', o porque apoyaste la mano sobre el arenero en el momento en que el sistema estaba haciendo una tara automática. Al retirar la mano o al perderse arena en un giro, la báscula resta ese peso respecto a su referencia errónea. Pulsa Reset con el arenero vacío y sin tocarlo para corregirlo."
     },
     {
-      "q": "¿Cuándo debo consultar con el veterinario o soporte técnico?",
-      "a": "Si observas cualquier cambio en el hábito urinario de tu gato (visitas muy frecuentes, esfuerzo al orinar o sangre), acude de inmediato a tu veterinario. Si es un fallo mecánico persistente tras limpiar sensores y recalibrar, contacta con la garantía de Amazon."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ISFM / International Cat Care – Feline Health & Behaviour",
-      "url": "https://icatcare.org/"
-    },
-    {
-      "label": "Cornell Feline Health Center – Cat Owners Guides",
-      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center"
+      "q": "¿Tengo que hacer un ciclo de limpieza completo para que la app actualice el porcentaje de arena?",
+      "a": "En el Litter-Robot 4 no hace falta lanzar un ciclo completo: sus sensores láser superiores ToF (Curtain Lasers) escanean la altura de la superficie de arena continuamente, aunque sí debes pulsar una vez el botón físico 'Reset' tras añadir sustrato para poner a cero los sensores de peso de la base. En PETKIT, la función 'Nivelar' dura solo 20 segundos y actualiza el medidor sin abrir la trampilla de basura."
     }
   ],
   "related": [
-    "/configuracion-y-problemas/",
-    "/configuracion-y-problemas/que-hacer-si-el-desodorizador-automatico-no-pulveriza/",
-    "/configuracion-y-problemas/como-usar-un-enchufe-inteligente-wifi-como-respaldo-del-arenero/",
-    "/mejores-areneros/mejores-areneros-inteligentes-calidad-precio/"
+    "/configuracion-y-problemas/por-que-el-arenero-marca-peso-incorrecto-del-gato/",
+    "/configuracion-y-problemas/como-configurar-el-modo-no-molestar-y-horario-nocturno/",
+    "/configuracion-y-problemas/como-compartir-el-arenero-inteligente-con-otro-movil-de-la-familia/",
+    "/configuracion-y-problemas/el-arenero-hace-ruido-de-clic-o-chirrido-al-girar-solucion/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-25",
+  "imageUrl": "/img/articulos/calibracion-de-nivel-de-arena-en-la-app-tras-rellenar.webp"
 }

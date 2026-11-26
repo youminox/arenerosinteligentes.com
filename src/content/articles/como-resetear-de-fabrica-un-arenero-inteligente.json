@@ -4,161 +4,136 @@
   "path": "/configuracion-y-problemas/como-resetear-de-fabrica-un-arenero-inteligente/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "resetear de fabrica arenero inteligente",
   "title": "Cómo Hacer un Reset de Fábrica (Hard Reset) y Reemparejar el WiFi de tu Arenero",
-  "seoTitle": "Cómo Hacer un Reset de Fábrica (Hard Reset) y Reemparejar el WiFi de tu Arenero | Guía Técnica Areneros",
-  "metaDescription": "Cómo Hacer un Reset de Fábrica (Hard Reset) y Reemparejar el WiFi de tu Arenero: Combinación de botones en el panel frontal u OLED para cambiar de router o contraseña de fibra. Guía paso a paso, tabla de ajustes y productos recomendados en Amazon.",
-  "excerpt": "Combinación de botones en el panel frontal u OLED para cambiar de router o contraseña de fibra.",
-  "quickAnswer": "Respecto a resetear de fabrica arenero inteligente: Combinación de botones en el panel frontal u OLED para cambiar de router o contraseña de fibra. Para un funcionamiento óptimo, mantén el arenero sobre suelo firme a 5 cm de la pared, usa arena aglomerante fina libre de polvo y configura un tiempo de espera de 5 a 7 minutos en la App.",
-  "readingMinutes": 7,
+  "seoTitle": "Cómo Hacer un Reset de Fábrica (Hard Reset) y Reemparejar el WiFi de tu Arenero | arenerosinteligentes.com",
+  "metaDescription": "Aprende a resetear de fábrica tu arenero inteligente, borrar la memoria WiFi y desvincular la dirección MAC de la nube paso a paso en las principales marcas.",
+  "excerpt": "Procedimiento exacto de Hard Reset y reinicio de red por combinaciones de botones en Petkit, Litter-Robot 4, Neakasa y Catlink, incluyendo la liberación de cuenta en la nube al cambiar de router o dueño.",
+  "quickAnswer": "Para resetear de fábrica un arenero inteligente y reemparejar el WiFi, primero debes desvincularlo desde la app si vas a cambiar de cuenta o propietario. Luego, con el tambor en posición de reposo, mantén pulsado el botón de red o la combinación de reinicio de tu modelo (como OK en Petkit o Connect/Reset en Litter-Robot y Neakasa) durante 5 a 10 segundos hasta que el indicador WiFi parpadee, y vincúlalo a una red de 2.4 GHz.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Editorial lifestyle photography in a bright modern apartment: Combinación de botones en el panel frontal u OLED para cambiar de router o contraseña de fibra., featuring a sleek white automatic self-cleaning cat litter box and a calm domestic cat, warm natural daylight",
+    "prompt": "Macro texture and build-quality detail shot with shallow depth of field: realistic scene illustrating 'Cómo Hacer un Reset de Fábrica (Hard Reset) y Reemparejar el WiFi de tu Arenero' (resetear de fabrica arenero inteligente) for arenerosinteligentes.com, featuring equipment in olive sage green with anodized silver accents, inside a bright contemporary apartment with minimalist decor, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Hacer un Reset de Fábrica (Hard Reset) y Reemparejar el WiFi de tu Arenero"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando convives con un arenero inteligente autolimpiable, dominar **resetear de fabrica arenero inteligente** es fundamental para que tanto tu gato como el sistema de sensores y tamizado funcionen en perfecta armonía. Combinación de botones en el panel frontal u OLED para cambiar de router o contraseña de fibra."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía especializada del silo de **[Configuracion Y Problemas](/configuracion-y-problemas/)** desglosamos paso a paso las causas técnicas y etológicas, las cifras que debes vigilar y las soluciones verificadas en modelos como **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**, **[Litter-Robot 4](/resenas-areneros/litter-robot-4-whisker/)**, **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)**, **[Catlink](/resenas-areneros/catlink-scooper-pro-ultra/)** y **[MeoWant](/resenas-areneros/meowant-mw-sc01-autolimpiable/)**."
+      "text": "Cambiar de compañía de fibra óptica y estrenar un router con nuevo nombre de red (SSID), comprar un arenero automático de segunda mano o sufrir un bloqueo persistente en la placa de control son las tres situaciones en las que un simple apagado y encendido no basta. En estos escenarios necesitas ejecutar un **Reset de Fábrica (Hard Reset)** o un **borrado de memoria WiFi** para limpiar la caché no volátil del módulo inalámbrico, devolver los parámetros de sensores a sus valores originales y activar de nuevo el balizado Bluetooth o punto de acceso para reemparejar el equipo desde cero."
     },
     {
       "type": "h2",
-      "text": "Por qué ocurre y cómo funciona: resetear de fabrica arenero inteligente"
+      "text": "El paso crítico antes del Hard Reset: desvincular el dispositivo de la nube"
     },
     {
       "type": "p",
-      "text": "A diferencia de una bandeja de plástico tradicional, una estación sanitaria robotizada integra células de carga en sus patas, sensores ópticos (infrarrojos o láser TOF) en la boca de entrada y un tambor con rejilla calibrada. Por eso, cualquier detalle relacionado con **resetear de fabrica arenero inteligente** impacta directamente en la precisión del pesaje, en la firmeza del grumo o en la tranquilidad con la que tu gato entra a hacer sus necesidades."
+      "text": "Existe una medida de seguridad antirrobo en ecosistemas como **PETKIT**, **CATLINK** y **Whisker** que todo usuario debe conocer: **pulsar los botones físicos del arenero borra la contraseña WiFi local, pero no libera la propiedad de la dirección MAC en el servidor en la nube**. Si vas a vender o regalar tu **PETKIT Pura Max 2**, tu **Pura X** o tu **CATLINK Scooper**, o si quieres pasarlo a una cuenta nueva, el propietario original debe entrar primero en la aplicación móvil, abrir los ajustes del dispositivo y pulsar **\"Eliminar dispositivo\" (Unbind / Delete Device)** mientras el arenero aún está conectado a internet."
+    },
+    {
+      "type": "p",
+      "text": "Si solo haces el reinicio físico con los botones sin haberlo dado de baja antes en la aplicación del dueño anterior, cuando la nueva persona intente vincularlo en su teléfono recibirá el mensaje bloqueante: *\"Este dispositivo ya está vinculado a otra cuenta\"*. Por el contrario, si el arenero sigue siendo tuyo y únicamente has cambiado la clave del router de casa, no hace falta borrar la ficha de tus gatos: basta con poner el robot en modo de configuración de red mediante la combinación de botones de tu modelo."
     },
     {
       "type": "table",
-      "caption": "Parámetros de referencia y diagnóstico rápido para: resetear de fabrica arenero inteligente",
       "headers": [
-        "Aspecto Clave",
-        "Valor / Configuración Óptima",
-        "Impacto en tu Arenero y tu Gato"
+        "Marca y Modelo",
+        "Acción Física en el Panel de Control",
+        "Señal Visual o Acústica de Confirmación",
+        "Efecto en el Sistema"
       ],
       "rows": [
         [
-          "Principio técnico / etológico",
-          "Combinación de botones en el panel frontal u OLED para cambiar de router o contraseña de fibra.",
-          "Evita errores de ciclo y mejora la aceptación felina"
+          "PETKIT Pura Max 2 / Pura X",
+          "Pulsar 'Menu/OK' para entrar a Red o mantener pulsado 'OK' durante 5-7 segundos",
+          "La pantalla OLED muestra el icono WiFi parpadeando y emite un pitido",
+          "Borra credenciales WiFi y activa Bluetooth para reemparejar en la app PETKIT"
         ],
         [
-          "Tiempo de espera recomendado",
-          "5 a 7 minutos tras la salida del gato",
-          "Permite que la bentonita o el tofu formen un grumo compacto"
+          "Litter-Robot 4 (Whisker)",
+          "Mantener pulsado 'Connect' (WiFi) 3 seg para red, o 'Reset + Connect' para Hard Reset",
+          "La barra LED parpadea en amarillo (modo red) o blanco/azul tras reinicio total",
+          "Reinicia la tarjeta inalámbrica o restaura los valores de fábrica del firmware"
         ],
         [
-          "Sustrato recomendado",
-          "Bentonita sódica grano fino (1–2 mm) o tofu 1.5 mm",
-          "99.9% libre de polvo para no empañar sensores ópticos"
+          "Neakasa M1 Open-Top",
+          "Mantener pulsado el botón 'WiFi' durante 3 a 5 segundos hasta oír el tono",
+          "El indicador LED de red comienza a parpadear rápidamente",
+          "Entra en modo de descubrimiento rápido Bluetooth + WiFi 2.4 GHz"
         ],
         [
-          "Superficie y ubicación",
-          "Suelo firme nivelado, separado 5 cm de la pared",
-          "Garantiza lecturas exactas en las 4 células de peso"
-        ],
-        [
-          "Umbral de seguridad gatitos",
-          "Mínimo 1.5 kg para modo automático",
-          "Debajo de 1.5 kg activar siempre el Modo Gatito / Manual"
+          "CATLINK Scooper / MeoWant MW-SC01",
+          "Mantener pulsados simultáneamente 'Clean + Pause/Empty' (o botón WiFi) durante 5-10 seg",
+          "Pitido largo y luz indicadora WiFi destellando de forma continua",
+          "Limpia la memoria de red y permite vincular un nuevo router doméstico"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Clave práctica sobre resetear de fabrica arenero inteligente",
-      "text": "Combinación de botones en el panel frontal u OLED para cambiar de router o contraseña de fibra. Aplicar este ajuste junto con una arena aglomerante libre de polvo multiplica la vida útil de los sensores y mantiene el tambor impecable."
+      ],
+      "caption": "Combinaciones de botones para Reset de Fábrica y WiFi en las principales marcas"
     },
     {
       "type": "h2",
-      "text": "Protocolo paso a paso para optimizar resetear de fabrica arenero inteligente"
-    },
-    {
-      "type": "p",
-      "text": "Sigue estos 4 pasos verificados para implementarlo hoy mismo en casa sin estrés para tu gato y sin descalibrar tu equipo:"
+      "text": "Cómo hacer el Hard Reset y reemparejar el WiFi paso a paso"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Verifica el nivel de arena y la nivelación de las 4 patas",
-          "text": "Asegúrate de que el lecho de arena no supere la línea MAX grabada en la lona interior y de que las cuatro patas del robot apoyen sobre suelo rígido sin pisar el cable ni el borde de la alfombrilla."
+          "name": "Desvinculación previa en la app (solo si cambias de cuenta o dueño)",
+          "text": "Si vas a transferir el arenero a otra cuenta, entra en Ajustes del dispositivo dentro de la app y selecciona Eliminar/Desvincular dispositivo antes de apagar el router antiguo."
         },
         {
-          "name": "Paso 2: Ajusta el temporizador y el modo en la App móvil",
-          "text": "Entra en los ajustes de tu aplicación (PETKIT, Whisker, Neakasa, CATLINK o AIRPET), configura un retardo de aglomeración de 5 a 7 minutos y pulsa 'Nivelar / Calibrar peso' si acabas de rellenar arena."
+          "name": "Puesta del tambor en posición Home y pulsación prolongada",
+          "text": "Con el arenero encendido y el cilindro en reposo, mantén presionado el botón de red o la combinación de reinicio de tu modelo durante 5 a 10 segundos hasta que suene el pitido y el LED WiFi parpadee."
         },
         {
-          "name": "Paso 3: Revisa la limpieza de sensores y rejilla tamizadora",
-          "text": "Pasa una gamuza de microfibra seca por la ventana de los sensores láser/infrarrojos de la entrada para retirar cualquier mota de polvo estático."
+          "name": "Activación de Bluetooth, Ubicación y red de 2.4 GHz en el móvil",
+          "text": "En tu smartphone, activa el Bluetooth y el GPS (exigido por iOS y Android para escanear redes locales) y conecta tu teléfono a la banda WiFi de 2.4 GHz de tu router, evitando redes de 5 GHz o contraseñas con símbolos especiales complejos."
         },
         {
-          "name": "Paso 4: Observa la curva de visitas en las siguientes 48 horas",
-          "text": "Comprueba en el historial de la App que la duración de la visita (30–90 s) y el peso registrado de tu gato se mantienen estables."
+          "name": "Reajuste de la tara de arena y sensores de peso tras la vinculación",
+          "text": "Una vez completado el enlace al 100 % en la app, el arenero habrá borrado su referencia de peso local; realiza inmediatamente la [calibración de nivel de arena en la app tras rellenar](/configuracion-y-problemas/calibracion-de-nivel-de-arena-en-la-app-tras-rellenar/) y repasa [cómo calibrar la báscula y los sensores de peso de tu arenero inteligente](/configuracion-y-problemas/como-calibrar-bascula-sensor-peso-arenero/) para que vuelva a medir con exactitud."
         }
       ]
     },
     {
-      "type": "cta",
-      "text": "¿Necesitas ayuda personalizada con resetear de fabrica arenero inteligente en tu modelo concreto? Pregúntale ahora mismo a nuestro Asesor Felino IA."
-    },
-    {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar en casa"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Usar arenas no aglomerantes o con mucho polvo:** ensucian las lentes ópticas, forman barro húmedo en la goma del tambor y disparan el gasto mensual.",
-        "**Limpiar el cilindro con lejía o amoníaco:** deteriora las juntas de silicona y deja un rastro químico que confunde el olfato del gato.",
-        "**No respetar los 5 cm de separación con la pared:** cualquier roce trasero falsea la lectura de las células de carga.",
-        "**Ignorar cambios bruscos en el número de visitas diarias:** si la App pasa de 3 visitas normales a 8–10 visitas cortas, consulta siempre con tu veterinario."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Qué equipamiento o consumible de Amazon te ayuda a resolverlo"
+      "text": "Qué ajustes debes revisar después de restaurar el arenero de fábrica"
     },
     {
       "type": "p",
-      "text": "Contar con los consumibles adecuados —como una **[arena aglomerante 99.9% libre de polvo](/mejores-areneros/mejores-arenas-aglomerantes-para-arenero-automatico/)**, una **[alfombrilla panal XXL de doble capa](/mejores-areneros/mejores-alfombrillas-y-rampas-antidesperdicio-arena/)** o un modelo de diseño abierto como el **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)** y cerrado anti-fugas como el **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**— soluciona de raíz el 95% de las incidencias. Revisa nuestras tarjetas comparativas con ofertas en Amazon justo debajo."
+      "text": "Al concluir un Hard Reset completo, parámetros locales como el **tiempo de espera de aglomeración** vuelven a su valor predeterminado de fábrica (normalmente **3 o 7 minutos**), el **bloqueo infantil de botones** se desactiva y el **huso horario** puede requerir una nueva sincronización. Entra en el menú de configuración de la aplicación para restablecer tu horario nocturno y verifica haciendo una prueba rápida que las alertas funcionan en tu móvil; si notas algún retraso en los avisos tras el cambio de router, consulta [por qué no llegan las notificaciones del arenero a tu iPhone o Android](/configuracion-y-problemas/solucion-si-la-app-no-envia-notificaciones-al-movil/)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Si has cambiado de router pero quieres ahorrarte tener que resetear y reemparejar el arenero inteligente (y el resto de dispositivos domóticos de tu casa), entra en la configuración de tu nuevo router y ponle exactamente el mismo nombre de red WiFi (SSID) y la misma contraseña que tenía el router viejo en la banda de 2.4 GHz. El arenero se reconectará solo en menos de un minuto sin tocar un solo botón.",
+      "title": "Atajo profesional al cambiar de router de fibra en casa"
+    },
+    {
+      "type": "cta",
+      "text": "¿Tienes problemas para vincular tu modelo o buscas un arenero con conexión Bluetooth + WiFi de configuración instantánea? Pregunta a nuestro Asesor IA o revisa los modelos actualizados en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante respecto a resetear de fabrica arenero inteligente?",
-      "a": "Combinación de botones en el panel frontal u OLED para cambiar de router o contraseña de fibra. Además, asegúrate siempre de mantener el arenero sobre una superficie firme, usar arena aglomerante fina sin polvo y configurar entre 5 y 7 minutos de espera antes del giro."
+      "q": "¿Si reseteo el WiFi del arenero pierdo el historial de peso de mis gatos?",
+      "a": "Si solo haces un reinicio de red (WiFi Reset) para conectar un router nuevo mantendo tu misma cuenta de usuario, todo el historial veterinario y las gráficas de peso permanecen a salvo en los servidores de la nube de la marca."
     },
     {
-      "q": "¿Este consejo aplica a todas las marcas de areneros inteligentes?",
-      "a": "Sí, los principios de células de carga (báscula en las 4 patas), sensores ópticos infrarrojos/láser y cribado por gravedad son compartidos por Petkit, Litter-Robot, Neakasa, Catlink, MeoWant, Popur y AirRobo."
+      "q": "¿Qué hago si compré un arenero de segunda mano y la app dice que sigue vinculado al dueño anterior?",
+      "a": "En modelos como PETKIT o CATLINK, el vendedor original debe iniciar sesión en su móvil y pulsar 'Eliminar dispositivo' desde su cuenta; si no puedes contactar con él, deberás enviar al soporte técnico oficial una foto de la etiqueta con el número de serie (S/N) y el comprobante de compra para que liberen la dirección MAC."
     },
     {
-      "q": "¿Cuándo debo consultar con el veterinario o soporte técnico?",
-      "a": "Si observas cualquier cambio en el hábito urinario de tu gato (visitas muy frecuentes, esfuerzo al orinar o sangre), acude de inmediato a tu veterinario. Si es un fallo mecánico persistente tras limpiar sensores y recalibrar, contacta con la garantía de Amazon."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ISFM / International Cat Care – Feline Health & Behaviour",
-      "url": "https://icatcare.org/"
-    },
-    {
-      "label": "Cornell Feline Health Center – Cat Owners Guides",
-      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center"
+      "q": "¿Por qué el arenero parpadea en modo emparejamiento pero da error al llegar al 90 % en la app?",
+      "a": "Porque el módulo WiFi integrado en la placa base de la gran mayoría de areneros inteligentes opera exclusivamente en la frecuencia de 2.4 GHz (que atraviesa mejor las paredes). Si tu router unifica 2.4 GHz y 5 GHz bajo el mismo nombre, separa las bandas temporalmente para completar el emparejamiento."
     }
   ],
   "related": [
-    "/configuracion-y-problemas/",
-    "/configuracion-y-problemas/por-que-el-arenero-gira-solo-sin-que-el-gato-haya-entrado/",
-    "/configuracion-y-problemas/el-arenero-hace-ruido-de-clic-o-chirrido-al-girar-solucion/",
-    "/mejores-areneros/mejores-areneros-inteligentes-calidad-precio/"
+    "/configuracion-y-problemas/calibracion-de-nivel-de-arena-en-la-app-tras-rellenar/",
+    "/configuracion-y-problemas/solucion-si-la-app-no-envia-notificaciones-al-movil/",
+    "/configuracion-y-problemas/como-revisar-el-historial-de-errores-en-la-app-del-arenero/",
+    "/configuracion-y-problemas/como-calibrar-bascula-sensor-peso-arenero/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-25",
+  "imageUrl": "/img/articulos/como-resetear-de-fabrica-un-arenero-inteligente.webp"
 }

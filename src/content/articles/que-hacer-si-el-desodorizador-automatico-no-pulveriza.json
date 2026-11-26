@@ -4,161 +4,127 @@
   "path": "/configuracion-y-problemas/que-hacer-si-el-desodorizador-automatico-no-pulveriza/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "spray desodorizador petkit no funciona",
   "title": "Solución si el Nebulizador o Purificador Inteligente del Arenero No Se Activa",
-  "seoTitle": "Solución si el Nebulizador o Purificador Inteligente del Arenero No Se Activa | Guía Técnica Areneros",
-  "metaDescription": "Solución si el Nebulizador o Purificador Inteligente del Arenero No Se Activa: Revisión de contactos metálicos, nivel del cartucho y activación del interruptor 'Auto-Deodorize' en la App. Guía paso a paso, tabla de ajustes y productos recomendados en Amazon.",
-  "excerpt": "Revisión de contactos metálicos, nivel del cartucho y activación del interruptor 'Auto-Deodorize' en la App.",
-  "quickAnswer": "Respecto a spray desodorizador petkit no funciona: Revisión de contactos metálicos, nivel del cartucho y activación del interruptor 'Auto-Deodorize' en la App. Para un funcionamiento óptimo, mantén el arenero sobre suelo firme a 5 cm de la pared, usa arena aglomerante fina libre de polvo y configura un tiempo de espera de 5 a 7 minutos en la App.",
+  "seoTitle": "Solución si el Nebulizador o Purificador Inteligente del Arenero No Se Activa | arenerosinteligentes.com",
+  "metaDescription": "¿El spray desodorizador de tu arenero PETKIT no pulveriza? Aprende a desobstruir la membrana ultrasónica, purgar la mecha de algodón y reemparejarlo.",
+  "excerpt": "Guía técnica para reparar el nebulizador inteligente del PETKIT Pura X y el módulo Bluetooth Pura Air (Smart Spray): limpieza de sales cristalizadas, sustitución del filtro absorbente y pines de carga.",
+  "quickAnswer": "Cuando el nebulizador del **PETKIT Pura X** o el módulo **Smart Spray** del **Pura Max / Pura Max 2** hace ruido o enciende su luz pero no emite bruma, el fallo suele deberse a una **burbuja de aire en la mecha de algodón** o a la cristalización del líquido purificador en la **membrana piezoeléctrica ultrasónica**. Sumergir la varilla absorbente **2 minutos** y limpiar el disco metálico con agua tibia destapa el atomizador al instante.",
   "readingMinutes": 7,
   "image": {
-    "prompt": "Editorial lifestyle photography in a bright modern apartment: Revisión de contactos metálicos, nivel del cartucho y activación del interruptor 'Auto-Deodorize' en la App., featuring a sleek white automatic self-cleaning cat litter box and a calm domestic cat, warm natural daylight",
+    "prompt": "Wide environmental domestic interior shot on 24mm lens: realistic scene illustrating 'Solución si el Nebulizador o Purificador Inteligente del Arenero No Se Activa' (spray desodorizador petkit no funciona) for arenerosinteligentes.com, featuring equipment in terracotta copper accent with matte slate body, on a warm walnut table beside a sunlit window, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Solución si el Nebulizador o Purificador Inteligente del Arenero No Se Activa"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando convives con un arenero inteligente autolimpiable, dominar **spray desodorizador petkit no funciona** es fundamental para que tanto tu gato como el sistema de sensores y tamizado funcionen en perfecta armonía. Revisión de contactos metálicos, nivel del cartucho y activación del interruptor 'Auto-Deodorize' en la App."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía especializada del silo de **[Configuracion Y Problemas](/configuracion-y-problemas/)** desglosamos paso a paso las causas técnicas y etológicas, las cifras que debes vigilar y las soluciones verificadas en modelos como **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**, **[Litter-Robot 4](/resenas-areneros/litter-robot-4-whisker/)**, **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)**, **[Catlink](/resenas-areneros/catlink-scooper-pro-ultra/)** y **[MeoWant](/resenas-areneros/meowant-mw-sc01-autolimpiable/)**."
+      "text": "Termina el ciclo de rotación de tu arenero, la aplicación móvil muestra el aviso *\"Desodorización completada\"* (o pulsas manualmente el botón de **pulverizar ahora** en la pantalla de tu smartphone), pero al asomarte al interior del tambor compruebas que no sale ni rastro de la característica nube de vapor aromático ni se ilumina el cabezal nebulizador. Cuando el **spray desodorizador de PETKIT no funciona** —tanto en el depósito integrado del **PETKIT Pura X** como en el módulo extraíble **Smart Spray (Pura Air)** del **Pura Max / Pura Max 2**—, en el **90 % de las ocasiones** el motor electrónico sigue intacto y el problema se reduce a un bloqueo físico en la **membrana ultrasónica** o a una falta de capilaridad en el **filtro de algodón interior**."
     },
     {
       "type": "h2",
-      "text": "Por qué ocurre y cómo funciona: spray desodorizador petkit no funciona"
+      "text": "Anatomía del atomizador piezoeléctrico: por qué se obstruye la membrana"
     },
     {
       "type": "p",
-      "text": "A diferencia de una bandeja de plástico tradicional, una estación sanitaria robotizada integra células de carga en sus patas, sensores ópticos (infrarrojos o láser TOF) en la boca de entrada y un tambor con rejilla calibrada. Por eso, cualquier detalle relacionado con **spray desodorizador petkit no funciona** impacta directamente en la precisión del pesaje, en la firmeza del grumo o en la tranquilidad con la que tu gato entra a hacer sus necesidades."
+      "text": "A diferencia de un ambientador doméstico de aerosol con gas comprimido o de un pulverizador mecánico de pistón, los nebulizadores de los areneros inteligentes emplean un **transductor piezoeléctrico ultrasónico** idéntico al de los humidificadores portátiles. En la boquilla de salida hay un diminuto disco metálico microperforado que vibra a alta frecuencia (**más de 100 kHz**); debajo de ese disco se apoya a presión un **cilindro de algodón prensado (mecha o filtro absorbente)** que succiona el líquido purificador desde el depósito por capilaridad. Si el cartucho se queda seco durante varias semanas o si el polvo de bentonita en suspensión se deposita sobre la boquilla húmeda, los compuestos desodorizantes cristalizan y sellan los microporos del disco metálico. Antes de desmontar la pieza, asegúrate también de que el sistema no tenga pendiente ninguna mejora de control del periférico revisando [cómo actualizar el firmware OTA del arenero sin errores](/configuracion-y-problemas/como-actualizar-el-firmware-ota-del-arenero-sin-errores/)."
     },
     {
       "type": "table",
-      "caption": "Parámetros de referencia y diagnóstico rápido para: spray desodorizador petkit no funciona",
       "headers": [
-        "Aspecto Clave",
-        "Valor / Configuración Óptima",
-        "Impacto en tu Arenero y tu Gato"
+        "Síntoma observado en el desodorizador",
+        "Causa técnica principal",
+        "Solución inmediata"
       ],
       "rows": [
         [
-          "Principio técnico / etológico",
-          "Revisión de contactos metálicos, nivel del cartucho y activación del interruptor 'Auto-Deodorize' en la App.",
-          "Evita errores de ciclo y mejora la aceptación felina"
+          "La luz del módulo se enciende pero no sale nada de vapor tras cambiar el líquido",
+          "Burbuja de aire o mecha de algodón seca en el extremo superior",
+          "Sacar el cilindro de algodón, sumergirlo entero en líquido 2 minutos y verificar el muelle inferior"
         ],
         [
-          "Tiempo de espera recomendado",
-          "5 a 7 minutos tras la salida del gato",
-          "Permite que la bentonita o el tofu formen un grumo compacto"
+          "Sale un chorrito débil o gotas grandes que mojan la pared del tambor",
+          "Sales cristalizadas o polvo de arena pegado en el disco ultrasónico exterior",
+          "Frotar suavemente la chapita metálica de la boquilla con un bastoncillo humedecido en agua tibia o vinagre blanco"
         ],
         [
-          "Sustrato recomendado",
-          "Bentonita sódica grano fino (1–2 mm) o tofu 1.5 mm",
-          "99.9% libre de polvo para no empañar sensores ópticos"
+          "La app indica 'Smart Spray Desconectado' o no enciende su LED en Pura Max",
+          "Pines de contacto sucios o pilas AAA agotadas (según versión del módulo)",
+          "Limpiar los contactos metálicos dorados del hueco del tambor o cambiar las 4 pilas AAA alcalinas"
         ],
         [
-          "Superficie y ubicación",
-          "Suelo firme nivelado, separado 5 cm de la pared",
-          "Garantiza lecturas exactas en las 4 células de peso"
-        ],
-        [
-          "Umbral de seguridad gatitos",
-          "Mínimo 1.5 kg para modo automático",
-          "Debajo de 1.5 kg activar siempre el Modo Gatito / Manual"
+          "El líquido está lleno pero la app bloquea el spray por 'Líquido al 0 %'",
+          "El contador de pulverizaciones por software no se reinició al rellenar",
+          "Entrar en Ajustes del Spray en la app y pulsar 'Restablecer nivel de líquido' (Reset Liquid Level)"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Clave práctica sobre spray desodorizador petkit no funciona",
-      "text": "Revisión de contactos metálicos, nivel del cartucho y activación del interruptor 'Auto-Deodorize' en la App. Aplicar este ajuste junto con una arena aglomerante libre de polvo multiplica la vida útil de los sensores y mantiene el tambor impecable."
+      ],
+      "caption": "Diagnóstico de fallos del nebulizador inteligente según el comportamiento del módulo"
     },
     {
       "type": "h2",
-      "text": "Protocolo paso a paso para optimizar spray desodorizador petkit no funciona"
+      "text": "Fallos de comunicación Bluetooth y alimentación en el módulo Smart Spray"
     },
     {
       "type": "p",
-      "text": "Sigue estos 4 pasos verificados para implementarlo hoy mismo en casa sin estrés para tu gato y sin descalibrar tu equipo:"
+      "text": "Es fundamental distinguir entre las dos variantes de hardware que existen en el catálogo. Mientras que en el **PETKIT Pura X** la bomba nebulizadora va integrada en el chasis y recibe corriente directamente de la placa principal de **12V**, en el **PETKIT Pura Max** el desodorizador **Smart Spray** es un accesorio independiente alojado dentro del tambor que se comunica con el arenero o con el teléfono mediante **Bluetooth Low Energy (BLE)**. En las unidades que se alimentan por pilas (**4 pilas AAA**) o a través de los **dos pines de contacto retráctiles (pogo pins)** del soporte interior, el polvillo de la arena crea con facilidad una película aislante que corta la energía o desempareja el enlace Bluetooth. Si tras limpiar los contactos dorados con alcohol isopropílico la aplicación sigue sin detectar el accesorio, consulta los pasos de reemparejamiento en nuestro [centro de configuración y problemas](/configuracion-y-problemas/) o valora un reinicio limpio siguiendo la guía sobre [cómo resetear de fábrica un arenero inteligente](/configuracion-y-problemas/como-resetear-de-fabrica-un-arenero-inteligente/). En el nuevo **PETKIT Pura Max 2**, recuerda que la marca ha sustituido el spray electrónico por el cartucho sólido **N60** y el bloque **N50 2.0** para eliminar por completo los atascos de boquilla."
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "Nunca rellenes el depósito del nebulizador con aceites esenciales puros de aromaterapia (como árbol de té, eucalipto, pino o cítricos) ni con ambientadores comerciales densos. En primer lugar, los fenoles de muchos aceites esenciales son altamente hepatotóxicos para los gatos al inhalarlos o lamer su pelaje dentro de un tambor cerrado; en segundo lugar, la viscosidad del aceite tapona en segundos la membrana ultrasónica de forma irreversible.",
+      "title": "Peligro tóxico y mecánico al usar aceites esenciales caseros en el depósito"
+    },
+    {
+      "type": "h2",
+      "text": "Pasos para desatascar la boquilla y cebar la mecha capilar"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Verifica el nivel de arena y la nivelación de las 4 patas",
-          "text": "Asegúrate de que el lecho de arena no supere la línea MAX grabada en la lona interior y de que las cuatro patas del robot apoyen sobre suelo rígido sin pisar el cable ni el borde de la alfombrilla."
+          "name": "Extraer el cartucho y saturar la varilla de algodón por ambos lados",
+          "text": "Desenrosca el depósito de líquido, tira con cuidado del tubo plástico que aloja la mecha blanca de algodón, sácala y sumérgela por completo en el líquido purificador original durante 2 minutos para eliminar cualquier bolsa de aire."
         },
         {
-          "name": "Paso 2: Ajusta el temporizador y el modo en la App móvil",
-          "text": "Entra en los ajustes de tu aplicación (PETKIT, Whisker, Neakasa, CATLINK o AIRPET), configura un retardo de aglomeración de 5 a 7 minutos y pulsa 'Nivelar / Calibrar peso' si acabas de rellenar arena."
+          "name": "Comprobar el pequeño muelle metálico del fondo del tubo",
+          "text": "Mira dentro del conducto donde va alojada la mecha de algodón: en la base hay un diminuto muelle en espiral encargado de empujar el algodón contra el disco ultrasónico. Si ese muelle se ha caído al lavarlo, la mecha no tocará la membrana y no saldrá vapor."
         },
         {
-          "name": "Paso 3: Revisa la limpieza de sensores y rejilla tamizadora",
-          "text": "Pasa una gamuza de microfibra seca por la ventana de los sensores láser/infrarrojos de la entrada para retirar cualquier mota de polvo estático."
+          "name": "Desincrustar la membrana piezoeléctrica exterior con agua tibia",
+          "text": "Humedece un bastoncillo de algodón en agua tibia (o una gota de vinagre blanco si hay cal) y limpia con suavidad la arandela metálica exterior por donde sale la bruma, sin presionar con objetos punzantes que puedan perforarla."
         },
         {
-          "name": "Paso 4: Observa la curva de visitas en las siguientes 48 horas",
-          "text": "Comprueba en el historial de la App que la duración de la visita (30–90 s) y el peso registrado de tu gato se mantienen estables."
+          "name": "Restablecer el contador de líquido en la aplicación PETKIT",
+          "text": "Monta el conjunto, entra en el menú de desodorización de la app, pulsa 'Restablecer líquido purificador' al 100 % y ejecuta una pulverización manual de prueba para verificar que la nube de vapor sale con fuerza."
         }
       ]
     },
     {
       "type": "cta",
-      "text": "¿Necesitas ayuda personalizada con spray desodorizador petkit no funciona en tu modelo concreto? Pregúntale ahora mismo a nuestro Asesor Felino IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar en casa"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Usar arenas no aglomerantes o con mucho polvo:** ensucian las lentes ópticas, forman barro húmedo en la goma del tambor y disparan el gasto mensual.",
-        "**Limpiar el cilindro con lejía o amoníaco:** deteriora las juntas de silicona y deja un rastro químico que confunde el olfato del gato.",
-        "**No respetar los 5 cm de separación con la pared:** cualquier roce trasero falsea la lectura de las células de carga.",
-        "**Ignorar cambios bruscos en el número de visitas diarias:** si la App pasa de 3 visitas normales a 8–10 visitas cortas, consulta siempre con tu veterinario."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Qué equipamiento o consumible de Amazon te ayuda a resolverlo"
-    },
-    {
-      "type": "p",
-      "text": "Contar con los consumibles adecuados —como una **[arena aglomerante 99.9% libre de polvo](/mejores-areneros/mejores-arenas-aglomerantes-para-arenero-automatico/)**, una **[alfombrilla panal XXL de doble capa](/mejores-areneros/mejores-alfombrillas-y-rampas-antidesperdicio-arena/)** o un modelo de diseño abierto como el **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)** y cerrado anti-fugas como el **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**— soluciona de raíz el 95% de las incidencias. Revisa nuestras tarjetas comparativas con ofertas en Amazon justo debajo."
+      "text": "¿Necesitas recambios oficiales de líquido purificador, bloques desodorizantes N50/N60 o quieres comparar los sistemas antiolor de los nuevos areneros inteligentes? Consulta a nuestro Asesor IA o revisa la disponibilidad actual en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante respecto a spray desodorizador petkit no funciona?",
-      "a": "Revisión de contactos metálicos, nivel del cartucho y activación del interruptor 'Auto-Deodorize' en la App. Además, asegúrate siempre de mantener el arenero sobre una superficie firme, usar arena aglomerante fina sin polvo y configurar entre 5 y 7 minutos de espera antes del giro."
+      "q": "¿Por qué el spray de mi arenero PETKIT no echa vapor aunque el depósito esté lleno?",
+      "a": "Si tras rellenar el depósito con líquido nuevo el spray se niega a funcionar, revisa dos cosas: primero, que no se haya caído el pequeño muelle metálico que va debajo de la varilla de algodón blanca (sin él, el algodón no toca el cabezal ultrasónico); segundo, que hayas pulsado 'Resetear nivel de líquido' en la app."
     },
     {
-      "q": "¿Este consejo aplica a todas las marcas de areneros inteligentes?",
-      "a": "Sí, los principios de células de carga (báscula en las 4 patas), sensores ópticos infrarrojos/láser y cribado por gravedad son compartidos por Petkit, Litter-Robot, Neakasa, Catlink, MeoWant, Popur y AirRobo."
+      "q": "¿Cada cuánto tiempo hay que cambiar la mecha de algodón del nebulizador?",
+      "a": "La varilla o filtro de algodón prensado va acumulando residuos químicos con el paso de los meses y pierde su capacidad de absorción capilar. Se recomienda sustituir el cilindro de algodón cada 3 a 6 meses (la mayoría de las cajas de recambio de líquido oficial ya incluyen una mecha nueva en el paquete)."
     },
     {
-      "q": "¿Cuándo debo consultar con el veterinario o soporte técnico?",
-      "a": "Si observas cualquier cambio en el hábito urinario de tu gato (visitas muy frecuentes, esfuerzo al orinar o sangre), acude de inmediato a tu veterinario. Si es un fallo mecánico persistente tras limpiar sensores y recalibrar, contacta con la garantía de Amazon."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ISFM / International Cat Care – Feline Health & Behaviour",
-      "url": "https://icatcare.org/"
-    },
-    {
-      "label": "Cornell Feline Health Center – Cat Owners Guides",
-      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center"
+      "q": "¿El nuevo PETKIT Pura Max 2 utiliza spray líquido o cartucho sólido?",
+      "a": "El PETKIT Pura Max 2 viene equipado de fábrica con el nuevo soporte para el cartucho desodorizante sólido Petkit N60 (que actúa de forma continua durante 45-60 días sin pilas ni boquillas que se obstruyan), aunque su tambor conserva el anclaje compatible por si deseas acoplar un módulo Smart Spray adquirido por separado."
     }
   ],
   "related": [
-    "/configuracion-y-problemas/",
-    "/configuracion-y-problemas/como-cambiar-la-lona-o-alfombrilla-interior-del-tambor/",
-    "/configuracion-y-problemas/calibracion-de-nivel-de-arena-en-la-app-tras-rellenar/",
-    "/mejores-areneros/mejores-areneros-inteligentes-calidad-precio/"
+    "/configuracion-y-problemas/error-cajon-de-residuos-lleno-cuando-esta-vacio/",
+    "/configuracion-y-problemas/como-activar-el-modo-proteccion-de-gatitos-en-la-app/",
+    "/configuracion-y-problemas/como-actualizar-el-firmware-ota-del-arenero-sin-errores/",
+    "/configuracion-y-problemas/como-resetear-de-fabrica-un-arenero-inteligente/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-25",
+  "imageUrl": "/img/articulos/que-hacer-si-el-desodorizador-automatico-no-pulveriza.webp"
 }

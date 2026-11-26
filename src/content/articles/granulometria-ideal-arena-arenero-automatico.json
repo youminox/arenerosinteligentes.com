@@ -4,161 +4,128 @@
   "path": "/arenas-y-consumibles/granulometria-ideal-arena-arenero-automatico/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "tamaño grano arena arenero automatico",
   "title": "Granulometría Ideal de la Arena para Areneros Automáticos (1 a 2.5 mm)",
-  "seoTitle": "Granulometría Ideal de la Arena para Areneros Automáticos (1 a 2.5 mm) | Guía Técnica Areneros",
-  "metaDescription": "Granulometría Ideal de la Arena para Areneros Automáticos (1 a 2.5 mm): Cómo influye el diámetro en milímetros del grano para que la arena limpia atraviese la rejilla sin desperdiciarse. Guía paso a paso, tabla de ajustes y productos recomendados en Amazon.",
-  "excerpt": "Cómo influye el diámetro en milímetros del grano para que la arena limpia atraviese la rejilla sin desperdiciarse.",
-  "quickAnswer": "Respecto a tamaño grano arena arenero automatico: Cómo influye el diámetro en milímetros del grano para que la arena limpia atraviese la rejilla sin desperdiciarse. Para un funcionamiento óptimo, mantén el arenero sobre suelo firme a 5 cm de la pared, usa arena aglomerante fina libre de polvo y configura un tiempo de espera de 5 a 7 minutos en la App.",
-  "readingMinutes": 7,
+  "seoTitle": "Granulometría Ideal de la Arena para Areneros Automáticos (1 a 2.5 mm) | arenerosinteligentes.com",
+  "metaDescription": "Descubre cuál es el tamaño de grano de arena ideal para un arenero automático (1 a 2.5 mm) y evita que el tamiz tire sustrato limpio al cajón.",
+  "excerpt": "Analizamos cómo influye el calibre milimétrico del sustrato en el cribado de tambores rotatorios como PETKIT, Neakasa y Litter-Robot para ahorrar hasta un 35 % de arena limpia cada mes.",
+  "quickAnswer": "El **tamaño de grano de arena para un arenero automático** debe situarse entre **1.0 mm y 2.5 mm** en esferas de bentonita o microgránulos vegetales triturados, y hasta **1.5 mm o 2.0 mm de diámetro por 6 a 8 mm de largo** en minipellets de tofu. Este calibre atraviesa sin atascos las rejillas de cribado de **7 a 11 mm**, reteniendo únicamente los bloques sólidos de orina y heces.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Editorial lifestyle photography in a bright modern apartment: Cómo influye el diámetro en milímetros del grano para que la arena limpia atraviese la rejilla sin desperdiciarse., featuring a sleek white automatic self-cleaning cat litter box and a calm domestic cat, warm natural daylight",
+    "prompt": "Three-quarter 50mm studio-natural close-up shot: realistic scene illustrating 'Granulometría Ideal de la Arena para Areneros Automáticos (1 a 2.5 mm)' (tamaño grano arena arenero automatico) for arenerosinteligentes.com, featuring equipment in arctic white with warm stone-gray details, in a clean modern garage or studio corner with slate flooring, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Granulometría Ideal de la Arena para Areneros Automáticos (1 a 2.5 mm)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando convives con un arenero inteligente autolimpiable, dominar **tamaño grano arena arenero automatico** es fundamental para que tanto tu gato como el sistema de sensores y tamizado funcionen en perfecta armonía. Cómo influye el diámetro en milímetros del grano para que la arena limpia atraviese la rejilla sin desperdiciarse."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía especializada del silo de **[Arenas Y Consumibles](/arenas-y-consumibles/)** desglosamos paso a paso las causas técnicas y etológicas, las cifras que debes vigilar y las soluciones verificadas en modelos como **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**, **[Litter-Robot 4](/resenas-areneros/litter-robot-4-whisker/)**, **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)**, **[Catlink](/resenas-areneros/catlink-scooper-pro-ultra/)** y **[MeoWant](/resenas-areneros/meowant-mw-sc01-autolimpiable/)**."
+      "text": "Abres la gaveta inferior de tu robot tras apenas tres días de uso y te encuentras con una escena frustrante: la mitad del cajón está ocupada por montículos de arena completamente limpia que jamás tocó una gota de orina. Este desperdicio silencioso no se debe a un fallo del motor ni a un defecto del giro, sino a una incompatibilidad física entre el **tamaño de grano de arena para arenero automático** y la geometría de las ranuras del tamiz interno. En equipos de cribado por gravedad como el **PETKIT Pura Max 2**, el **Litter-Robot 4** o el **Neakasa M1 Open-Top**, cada milímetro de diámetro determina si el gránulo fluye con libertad hacia la cámara de reserva o si rebota en la rejilla y acaba directo en la bolsa de desechos."
     },
     {
       "type": "h2",
-      "text": "Por qué ocurre y cómo funciona: tamaño grano arena arenero automatico"
+      "text": "Física del cribado rotatorio: por qué el rango de 1.0 a 2.5 mm es el punto dulce"
     },
     {
       "type": "p",
-      "text": "A diferencia de una bandeja de plástico tradicional, una estación sanitaria robotizada integra células de carga en sus patas, sensores ópticos (infrarrojos o láser TOF) en la boca de entrada y un tambor con rejilla calibrada. Por eso, cualquier detalle relacionado con **tamaño grano arena arenero automatico** impacta directamente en la precisión del pesaje, en la firmeza del grumo o en la tranquilidad con la que tu gato entra a hacer sus necesidades."
+      "text": "Cuando el cilindro de un arenero inteligente inicia su rotación a velocidades de entre **1.5 y 3 revoluciones por minuto**, la cama de sustrato dispone de una ventana de apenas **8 a 12 segundos** para atravesar el peine separador antes de que el tabique interno invierta la pendiente hacia el conducto de evacuación. Si utilizas esferas de bentonita sódica o gránulos vegetales triturados con una granulometría calibrada entre **1.0 mm y 2.5 mm**, se produce un flujo laminar: las partículas ruedan unas sobre otras sin puentear los orificios del filtro, cuyo ancho estándar oscila entre **7 mm y 11 mm** según el fabricante. Por el contrario, los granos amorfos de más de **3.2 mm** generan un fenómeno de bloqueo por arco mecánico en las celdas del tamiz, arrastrando consigo decenas de gramos de material virgen en cada ciclo. Puedes revisar más especificaciones sobre sustratos compatibles en nuestro [catálogo de arenas y consumibles](/arenas-y-consumibles/)."
     },
     {
       "type": "table",
-      "caption": "Parámetros de referencia y diagnóstico rápido para: tamaño grano arena arenero automatico",
       "headers": [
-        "Aspecto Clave",
-        "Valor / Configuración Óptima",
-        "Impacto en tu Arenero y tu Gato"
+        "Rango granulométrico",
+        "Tipo de sustrato habitual",
+        "Flujo por tamiz estándar (7-10 mm)",
+        "Nivel de rastreo fuera del tambor"
       ],
       "rows": [
         [
-          "Principio técnico / etológico",
-          "Cómo influye el diámetro en milímetros del grano para que la arena limpia atraviese la rejilla sin desperdiciarse.",
-          "Evita errores de ciclo y mejora la aceptación felina"
+          "Menos de 0.8 mm (Arena fina)",
+          "Bentonita microfina o sílice en polvo",
+          "Excelente (100 % paso rápido), pero satura sensores ópticos",
+          "Muy alto (se adhiere a las almohadillas)"
         ],
         [
-          "Tiempo de espera recomendado",
-          "5 a 7 minutos tras la salida del gato",
-          "Permite que la bentonita o el tofu formen un grumo compacto"
+          "1.0 mm a 2.5 mm (Calibre ideal)",
+          "Bentonita esférica premium / Maíz y mandioca triturados",
+          "Óptimo (cribado limpio en menos de 6 segundos sin atascos)",
+          "Bajo (cae en la alfombrilla de salida)"
         ],
         [
-          "Sustrato recomendado",
-          "Bentonita sódica grano fino (1–2 mm) o tofu 1.5 mm",
-          "99.9% libre de polvo para no empañar sensores ópticos"
+          "Diámetro 1.5 mm x 6-8 mm largo",
+          "Minipellets de tofu especiales para robots",
+          "Alto con rejilla ancha o intermedia (98 % recuperación)",
+          "Mínimo (no se incrusta entre los dedos)"
         ],
         [
-          "Superficie y ubicación",
-          "Suelo firme nivelado, separado 5 cm de la pared",
-          "Garantiza lecturas exactas en las 4 células de peso"
-        ],
-        [
-          "Umbral de seguridad gatitos",
-          "Mínimo 1.5 kg para modo automático",
-          "Debajo de 1.5 kg activar siempre el Modo Gatito / Manual"
+          "Más de 3.0 mm (Grano grueso)",
+          "Pellets de tofu clásicos, grava mineral o sílice gruesa",
+          "Deficiente (rebota en el peine y pierde hasta un 35 % de arena)",
+          "Nulo, pero inviable para tambor rotatorio"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Clave práctica sobre tamaño grano arena arenero automatico",
-      "text": "Cómo influye el diámetro en milímetros del grano para que la arena limpia atraviese la rejilla sin desperdiciarse. Aplicar este ajuste junto con una arena aglomerante libre de polvo multiplica la vida útil de los sensores y mantiene el tambor impecable."
+      ],
+      "caption": "Comportamiento del cribado y retención en patas según el calibre del gránulo"
     },
     {
       "type": "h2",
-      "text": "Protocolo paso a paso para optimizar tamaño grano arena arenero automatico"
+      "text": "Consecuencias de los extremos: micrograno inferior a 0.8 mm frente a pellets de 3 mm"
     },
     {
       "type": "p",
-      "text": "Sigue estos 4 pasos verificados para implementarlo hoy mismo en casa sin estrés para tu gato y sin descalibrar tu equipo:"
+      "text": "Caer en la tentación de comprar una arena mineral ultrafina —por debajo de **0.8 mm**, similar a la arena de playa— resuelve el paso por la rejilla, pero introduce dos problemas severos. Primero, su bajo peso específico hace que las partículas queden suspendidas en el aire interior de la esfera durante el volcado, depositándose sobre los sensores láser **ToF** y las pistas de nailon del engranaje. Segundo, ese grano diminuto se aloja en los pliegues interdigitales del gato, multiplicando el rastro por el salón. En el extremo opuesto, si empleas pellets cilíndricos gruesos o [arena de cristales de sílice en un arenero de tambor](/arenas-y-consumibles/se-puede-usar-arena-de-silice-en-arenero-tambor/) con aristas irregulares de **3.5 a 5 mm**, los bastones llegan transversalmente a las ranuras del **CATLINK Scooper** o del **MeoWant MW-SC01**, actúan como un tapón y vacían el lecho útil en menos de **15 ciclos**, obligándote además a vigilar qué ocurre cuando [superas la línea MAX de arena](/arenas-y-consumibles/linea-max-de-llenado-de-arena-que-pasa-si-pones-demasiada/) tratando de compensar la pérdida."
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "En modelos como el **PETKIT Pura Max 2** y el **PETKIT Purobot Ultra**, el fabricante incluye o permite acoplar dos peines intercambiables: el tamiz nido de abeja de **7 mm** para bentonita esférica de **1 a 2 mm**, y el tamiz de ranura alargada de **11 mm** para minipellets de tofu de **1.5 mm** o mezclas híbridas. Nunca uses el peine fino con pellets cilíndricos.",
+      "title": "Compatibilidad del tamiz según el fabricante"
+    },
+    {
+      "type": "h2",
+      "text": "Cómo verificar en casa si la granulometría de tu saco actual es la correcta"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Verifica el nivel de arena y la nivelación de las 4 patas",
-          "text": "Asegúrate de que el lecho de arena no supere la línea MAX grabada en la lona interior y de que las cuatro patas del robot apoyen sobre suelo rígido sin pisar el cable ni el borde de la alfombrilla."
+          "name": "Prueba de la moneda y la regla milimetrada",
+          "text": "Extiende una cucharada de arena sobre una hoja blanca junto a una regla: al menos el **85 % de los gránulos** deben medir entre **1.0 y 2.5 mm** de diámetro (aproximadamente el grosor del canto de una moneda mediana)."
         },
         {
-          "name": "Paso 2: Ajusta el temporizador y el modo en la App móvil",
-          "text": "Entra en los ajustes de tu aplicación (PETKIT, Whisker, Neakasa, CATLINK o AIRPET), configura un retardo de aglomeración de 5 a 7 minutos y pulsa 'Nivelar / Calibrar peso' si acabas de rellenar arena."
+          "name": "Cronometraje del vaciado en cámara de reserva",
+          "text": "Activa un ciclo manual de limpieza con el tambor limpio y observa por la boca frontal: toda la arena suelta debe desaparecer tras la rejilla antes de que el tambor alcance los **90 grados de giro**."
         },
         {
-          "name": "Paso 3: Revisa la limpieza de sensores y rejilla tamizadora",
-          "text": "Pasa una gamuza de microfibra seca por la ventana de los sensores láser/infrarrojos de la entrada para retirar cualquier mota de polvo estático."
-        },
-        {
-          "name": "Paso 4: Observa la curva de visitas en las siguientes 48 horas",
-          "text": "Comprueba en el historial de la App que la duración de la visita (30–90 s) y el peso registrado de tu gato se mantienen estables."
+          "name": "Inspección del cajón tras 5 ciclos reales",
+          "text": "Abre la gaveta de residuos y comprueba que los grumos estén recubiertos solo por una película superficial de grano adherido, sin charcos ni montañas de gránulos sueltos en las esquinas de la bolsa."
         }
       ]
     },
     {
       "type": "cta",
-      "text": "¿Necesitas ayuda personalizada con tamaño grano arena arenero automatico en tu modelo concreto? Pregúntale ahora mismo a nuestro Asesor Felino IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar en casa"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Usar arenas no aglomerantes o con mucho polvo:** ensucian las lentes ópticas, forman barro húmedo en la goma del tambor y disparan el gasto mensual.",
-        "**Limpiar el cilindro con lejía o amoníaco:** deteriora las juntas de silicona y deja un rastro químico que confunde el olfato del gato.",
-        "**No respetar los 5 cm de separación con la pared:** cualquier roce trasero falsea la lectura de las células de carga.",
-        "**Ignorar cambios bruscos en el número de visitas diarias:** si la App pasa de 3 visitas normales a 8–10 visitas cortas, consulta siempre con tu veterinario."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Qué equipamiento o consumible de Amazon te ayuda a resolverlo"
-    },
-    {
-      "type": "p",
-      "text": "Contar con los consumibles adecuados —como una **[arena aglomerante 99.9% libre de polvo](/mejores-areneros/mejores-arenas-aglomerantes-para-arenero-automatico/)**, una **[alfombrilla panal XXL de doble capa](/mejores-areneros/mejores-alfombrillas-y-rampas-antidesperdicio-arena/)** o un modelo de diseño abierto como el **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)** y cerrado anti-fugas como el **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**— soluciona de raíz el 95% de las incidencias. Revisa nuestras tarjetas comparativas con ofertas en Amazon justo debajo."
+      "text": "¿Dudas sobre qué granulometría rinde mejor en tu modelo exacto de robot? Consulta ahora a nuestro Asesor IA interactivo o revisa la disponibilidad en tiempo real de los areneros con doble tamiz intercambiable en las tarjetas de Amazon integradas en esta guía."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante respecto a tamaño grano arena arenero automatico?",
-      "a": "Cómo influye el diámetro en milímetros del grano para que la arena limpia atraviese la rejilla sin desperdiciarse. Además, asegúrate siempre de mantener el arenero sobre una superficie firme, usar arena aglomerante fina sin polvo y configurar entre 5 y 7 minutos de espera antes del giro."
+      "q": "¿Por qué mi arenero automático tira arena limpia al cajón cuando uso pellets vegetales?",
+      "a": "Porque los pellets de tofu convencionales tienen un diámetro de **2.8 a 3.5 mm** y longitudes de hasta **12 mm**. Al chocar de lado contra una rejilla diseñada para arcilla de **1.5 mm**, no logran girar a tiempo y resbalan directamente hacia la compuerta del cajón de residuos."
     },
     {
-      "q": "¿Este consejo aplica a todas las marcas de areneros inteligentes?",
-      "a": "Sí, los principios de células de carga (báscula en las 4 patas), sensores ópticos infrarrojos/láser y cribado por gravedad son compartidos por Petkit, Litter-Robot, Neakasa, Catlink, MeoWant, Popur y AirRobo."
+      "q": "¿Qué medida exacta debo buscar en el envase al comprar arena para un tambor rotatorio?",
+      "a": "En gránulos esféricos (bentonita sódica o maíz triturado), el diámetro óptimo es de **1.2 a 2.2 mm**. En formatos cilíndricos de fibra de guisante (minitofu), busca sacos etiquetados explícitamente como **1.5 mm de grosor** (micro-pellet), que están formulados para robots autolimpiables."
     },
     {
-      "q": "¿Cuándo debo consultar con el veterinario o soporte técnico?",
-      "a": "Si observas cualquier cambio en el hábito urinario de tu gato (visitas muy frecuentes, esfuerzo al orinar o sangre), acude de inmediato a tu veterinario. Si es un fallo mecánico persistente tras limpiar sensores y recalibrar, contacta con la garantía de Amazon."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ISFM / International Cat Care – Feline Health & Behaviour",
-      "url": "https://icatcare.org/"
-    },
-    {
-      "label": "Cornell Feline Health Center – Cat Owners Guides",
-      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center"
+      "q": "¿Puedo mezclar dos arenas de diferente tamaño de grano en el mismo arenero inteligente?",
+      "a": "Sí, siempre que ambos sustratos compartan un calibre cercano. La combinación más eficaz une **minipellets de tofu de 1.5 mm** con **bentonita esférica de 1.0 a 2.0 mm**, permitiendo que la arcilla rellene los intersticios sin atascar el peine de cribado estándar."
     }
   ],
   "related": [
-    "/arenas-y-consumibles/",
-    "/arenas-y-consumibles/por-que-arena-aglomerante-se-pega-al-tambor/",
-    "/arenas-y-consumibles/guia-de-transicion-para-cambiar-de-marca-de-arena-en-arenero-inteligente/",
-    "/mejores-areneros/mejores-areneros-inteligentes-calidad-precio/"
+    "/arenas-y-consumibles/se-puede-usar-arena-de-silice-en-arenero-tambor/",
+    "/arenas-y-consumibles/arena-de-maiz-y-mandioca-en-areneros-autolimpiables/",
+    "/arenas-y-consumibles/linea-max-de-llenado-de-arena-que-pasa-si-pones-demasiada/",
+    "/arenas-y-consumibles/se-pueden-usar-bolsas-de-basura-normales-en-arenero-automatico/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-25",
+  "imageUrl": "/img/articulos/granulometria-ideal-arena-arenero-automatico.webp"
 }

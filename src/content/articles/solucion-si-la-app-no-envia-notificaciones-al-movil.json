@@ -4,161 +4,124 @@
   "path": "/configuracion-y-problemas/solucion-si-la-app-no-envia-notificaciones-al-movil/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "no llegan notificaciones app arenero inteligente",
   "title": "Por Qué No Llegan las Notificaciones del Arenero a tu iPhone o Android",
-  "seoTitle": "Por Qué No Llegan las Notificaciones del Arenero a tu iPhone o Android | Guía Técnica Areneros",
-  "metaDescription": "Por Qué No Llegan las Notificaciones del Arenero a tu iPhone o Android: Ajustes de ahorro de batería en segundo plano y filtro de alertas para recibir solo avisos importantes. Guía paso a paso, tabla de ajustes y productos recomendados en Amazon.",
-  "excerpt": "Ajustes de ahorro de batería en segundo plano y filtro de alertas para recibir solo avisos importantes.",
-  "quickAnswer": "Respecto a no llegan notificaciones app arenero inteligente: Ajustes de ahorro de batería en segundo plano y filtro de alertas para recibir solo avisos importantes. Para un funcionamiento óptimo, mantén el arenero sobre suelo firme a 5 cm de la pared, usa arena aglomerante fina libre de polvo y configura un tiempo de espera de 5 a 7 minutos en la App.",
-  "readingMinutes": 7,
+  "seoTitle": "Por Qué No Llegan las Notificaciones del Arenero a tu iPhone o Android | arenerosinteligentes.com",
+  "metaDescription": "¿No llegan las notificaciones de tu arenero inteligente al móvil? Configura los permisos de ahorro de batería en Android y los modos de concentración en iOS.",
+  "excerpt": "Aprende a desbloquear los avisos push en las aplicaciones PETKIT, Whisker, AIRPET y CATLINK ajustando la gestión de procesos en segundo plano, las alertas críticas de cajón lleno y la caché del servidor.",
+  "quickAnswer": "Cuando no llegan notificaciones de la app del arenero inteligente al móvil, la causa principal no suele ser el WiFi de **2.4 GHz**, sino la hibernación de aplicaciones en segundo plano en Android o los modos de enfoque en iOS. Para corregirlo, debes excluir la app (**PETKIT**, **Whisker** o **AIRPET**) del ahorro de batería del teléfono y activar los interruptores de avisos críticos de seguridad y cajón lleno.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Editorial lifestyle photography in a bright modern apartment: Ajustes de ahorro de batería en segundo plano y filtro de alertas para recibir solo avisos importantes., featuring a sleek white automatic self-cleaning cat litter box and a calm domestic cat, warm natural daylight",
+    "prompt": "Split comparison composition showing two complementary setups side by side: realistic scene illustrating 'Por Qué No Llegan las Notificaciones del Arenero a tu iPhone o Android' (no llegan notificaciones app arenero inteligente) for arenerosinteligentes.com, featuring equipment in warm sand beige with matte black hardware, on a clean stone countertop with neatly arranged accessories, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué No Llegan las Notificaciones del Arenero a tu iPhone o Android"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando convives con un arenero inteligente autolimpiable, dominar **no llegan notificaciones app arenero inteligente** es fundamental para que tanto tu gato como el sistema de sensores y tamizado funcionen en perfecta armonía. Ajustes de ahorro de batería en segundo plano y filtro de alertas para recibir solo avisos importantes."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía especializada del silo de **[Configuracion Y Problemas](/configuracion-y-problemas/)** desglosamos paso a paso las causas técnicas y etológicas, las cifras que debes vigilar y las soluciones verificadas en modelos como **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**, **[Litter-Robot 4](/resenas-areneros/litter-robot-4-whisker/)**, **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)**, **[Catlink](/resenas-areneros/catlink-scooper-pro-ultra/)** y **[MeoWant](/resenas-areneros/meowant-mw-sc01-autolimpiable/)**."
+      "text": "Te levantas por la mañana, pasas junto a tu **PETKIT Pura Max 2** o tu **Litter-Robot 4** y descubres la luz roja parpadeando porque el cajón de residuos lleva diez horas al **100 %** de su capacidad, pero la pantalla de bloqueo de tu teléfono jamás mostró ni una sola alerta. Cuando **no llegan notificaciones de la app del arenero inteligente**, casi siempre se asume que la antena WiFi del equipo se ha desconectado del router; sin embargo, al abrir manualmente la aplicación, compruebas que las visitas de la madrugada sí están registradas al segundo. El corte de comunicación ocurre entre los servidores push (**APNs** en Apple o **Firebase Cloud Messaging** en Google) y la gestión energética de tu propio móvil."
     },
     {
       "type": "h2",
-      "text": "Por qué ocurre y cómo funciona: no llegan notificaciones app arenero inteligente"
+      "text": "Por qué Android hiberna las apps de PETKIT, AIRPET y CATLINK en segundo plano"
     },
     {
       "type": "p",
-      "text": "A diferencia de una bandeja de plástico tradicional, una estación sanitaria robotizada integra células de carga en sus patas, sensores ópticos (infrarrojos o láser TOF) en la boca de entrada y un tambor con rejilla calibrada. Por eso, cualquier detalle relacionado con **no llegan notificaciones app arenero inteligente** impacta directamente en la precisión del pesaje, en la firmeza del grumo o en la tranquilidad con la que tu gato entra a hacer sus necesidades."
+      "text": "Los fabricantes de teléfonos Android —especialmente capas de personalización como **OneUI** (Samsung), **HyperOS/MIUI** (Xiaomi) y **ColorOS**— aplican un algoritmo llamado *App Standby Buckets* que congela cualquier aplicación que no hayas abierto físicamente en las últimas **48 a 72 horas**. Como la utilidad de un arenero autolimpiable consiste precisamente en olvidarse de abrir la app a diario, el sistema operativo clasifica a **PETKIT**, **Whisker**, **CATLINK** o **AIRPET** (usada en el **MeoWant MW-SC01 / MW-SC02**) como procesos prescindibles y corta su receptor de mensajes push. Si además has configurado una rutina de descanso en la máquina, conviene revisar nuestra guía sobre [cómo configurar el modo no molestar y horario nocturno](/configuracion-y-problemas/como-configurar-el-modo-no-molestar-y-horario-nocturno/) para confirmar que no hayas silenciado también los avisos del teléfono en esa franja."
+    },
+    {
+      "type": "p",
+      "text": "En **iPhone (iOS 16, 17 y 18)** el bloqueo suele esconderse en dos funciones nativas: los **Modos de Concentración** (Sueño, Trabajo o Tiempo Personal) y el **Resumen Programado**. Si al instalar la app aceptaste incluirla dentro del resumen diario, iOS retendrá alertas críticas —como un sensor antipellizco activado a mitad de giro— para entregártelas agrupadas a las ocho de la tarde. En las opciones del sistema de tu iPhone debes activar **Entrega inmediata** y, si la aplicación lo soporta, habilitar las **Alertas críticas** para que suenen incluso con el interruptor lateral en silencio."
+    },
+    {
+      "type": "h2",
+      "text": "Ajustes internos que se desactivan tras actualizar la aplicación o compartir cuenta"
+    },
+    {
+      "type": "p",
+      "text": "No todos los avisos tienen la misma jerarquía dentro del servidor del fabricante. Para evitar saturar al usuario con veinte pitidos diarios cada vez que el gato entra a curiosear, muchas aplicaciones desactivan por defecto los mensajes de visita completada tras una actualización de software y dejan activos solo los fallos mecánicos. Si en casa sois varios cuidadores, es un error habitual iniciar sesión con el mismo correo electrónico y contraseña en dos móviles a la vez: el servidor de **PETKIT** o **AIRPET** invalida el *token* push del primer teléfono en cuanto detecta el segundo. La forma correcta de recibir alertas simultáneas es seguir los pasos sobre [cómo compartir el arenero inteligente con otro móvil de la familia](/configuracion-y-problemas/como-compartir-el-arenero-inteligente-con-otro-movil-de-la-familia/) creando cuentas individuales invitadas al mismo hogar virtual."
     },
     {
       "type": "table",
-      "caption": "Parámetros de referencia y diagnóstico rápido para: no llegan notificaciones app arenero inteligente",
       "headers": [
-        "Aspecto Clave",
-        "Valor / Configuración Óptima",
-        "Impacto en tu Arenero y tu Gato"
+        "Sistema / Ecosistema",
+        "Causa principal del bloqueo push",
+        "Ruta exacta de desbloqueo en el móvil",
+        "Eventos críticos que debes dejar activos"
       ],
       "rows": [
         [
-          "Principio técnico / etológico",
-          "Ajustes de ahorro de batería en segundo plano y filtro de alertas para recibir solo avisos importantes.",
-          "Evita errores de ciclo y mejora la aceptación felina"
+          "Android (Samsung / Xiaomi / Pixel)",
+          "Optimización de batería y suspensión profunda de apps inactivas",
+          "Ajustes > Aplicaciones > App del arenero > Batería > Sin restricciones + Inicio automático",
+          "Cajón lleno, fallo de motor y parada por sensor xSecure / cortina láser"
         ],
         [
-          "Tiempo de espera recomendado",
-          "5 a 7 minutos tras la salida del gato",
-          "Permite que la bentonita o el tofu formen un grumo compacto"
+          "iPhone (iOS)",
+          "Inclusión accidental en Resumen Programado o filtro de Concentración",
+          "Ajustes > Notificaciones > App del arenero > Entrega inmediata + Actualización en 2.º plano",
+          "Anomalía de peso, tiempo excesivo en tambor y cajón de residuos al límite"
         ],
         [
-          "Sustrato recomendado",
-          "Bentonita sódica grano fino (1–2 mm) o tofu 1.5 mm",
-          "99.9% libre de polvo para no empañar sensores ópticos"
-        ],
-        [
-          "Superficie y ubicación",
-          "Suelo firme nivelado, separado 5 cm de la pared",
-          "Garantiza lecturas exactas en las 4 células de peso"
-        ],
-        [
-          "Umbral de seguridad gatitos",
-          "Mínimo 1.5 kg para modo automático",
-          "Debajo de 1.5 kg activar siempre el Modo Gatito / Manual"
+          "Panel interno (PETKIT / Whisker / CATLINK)",
+          "Token de sesión caducado o login duplicado en dos teléfonos",
+          "Perfil de dispositivo > Gestión de mensajes > Desactivar y reactivar interruptores push",
+          "Fin de limpieza, falta de arena aglomerante y alerta de salud urinaria"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Clave práctica sobre no llegan notificaciones app arenero inteligente",
-      "text": "Ajustes de ahorro de batería en segundo plano y filtro de alertas para recibir solo avisos importantes. Aplicar este ajuste junto con una arena aglomerante libre de polvo multiplica la vida útil de los sensores y mantiene el tambor impecable."
+      ],
+      "caption": "Matriz de permisos obligatorios según sistema operativo y aplicación del arenero"
     },
     {
       "type": "h2",
-      "text": "Protocolo paso a paso para optimizar no llegan notificaciones app arenero inteligente"
-    },
-    {
-      "type": "p",
-      "text": "Sigue estos 4 pasos verificados para implementarlo hoy mismo en casa sin estrés para tu gato y sin descalibrar tu equipo:"
+      "text": "Secuencia para regenerar el token de notificaciones sin perder el historial"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Verifica el nivel de arena y la nivelación de las 4 patas",
-          "text": "Asegúrate de que el lecho de arena no supere la línea MAX grabada en la lona interior y de que las cuatro patas del robot apoyen sobre suelo rígido sin pisar el cable ni el borde de la alfombrilla."
+          "name": "Exclusión de ahorro energético en el móvil",
+          "text": "Entra en la información de la aplicación en tu teléfono, selecciona el apartado de Batería y marca la opción Sin restricciones (en Android) o activa Actualización en segundo plano mediante WiFi y datos móviles (en iOS)."
         },
         {
-          "name": "Paso 2: Ajusta el temporizador y el modo en la App móvil",
-          "text": "Entra en los ajustes de tu aplicación (PETKIT, Whisker, Neakasa, CATLINK o AIRPET), configura un retardo de aglomeración de 5 a 7 minutos y pulsa 'Nivelar / Calibrar peso' si acabas de rellenar arena."
+          "name": "Refresco de interruptores en el servidor de la app",
+          "text": "Abre los ajustes de notificaciones dentro de la propia aplicación del arenero, apaga todos los interruptores de aviso, espera 10 segundos para que la nube registre el cambio y vuelve a encender únicamente las alertas de seguridad, cajón lleno y salud."
         },
         {
-          "name": "Paso 3: Revisa la limpieza de sensores y rejilla tamizadora",
-          "text": "Pasa una gamuza de microfibra seca por la ventana de los sensores láser/infrarrojos de la entrada para retirar cualquier mota de polvo estático."
-        },
-        {
-          "name": "Paso 4: Observa la curva de visitas en las siguientes 48 horas",
-          "text": "Comprueba en el historial de la App que la duración de la visita (30–90 s) y el peso registrado de tu gato se mantienen estables."
+          "name": "Purga de caché y renovación de sesión",
+          "text": "Si el móvil sigue mudo, borra la memoria caché desde los ajustes de la app (sin borrar los datos en la nube), cierra sesión en tu cuenta, reinicia el smartphone y vuelve a autenticarte para forzar la emisión de un nuevo certificado push."
         }
       ]
     },
     {
-      "type": "cta",
-      "text": "¿Necesitas ayuda personalizada con no llegan notificaciones app arenero inteligente en tu modelo concreto? Pregúntale ahora mismo a nuestro Asesor Felino IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar en casa"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Usar arenas no aglomerantes o con mucho polvo:** ensucian las lentes ópticas, forman barro húmedo en la goma del tambor y disparan el gasto mensual.",
-        "**Limpiar el cilindro con lejía o amoníaco:** deteriora las juntas de silicona y deja un rastro químico que confunde el olfato del gato.",
-        "**No respetar los 5 cm de separación con la pared:** cualquier roce trasero falsea la lectura de las células de carga.",
-        "**Ignorar cambios bruscos en el número de visitas diarias:** si la App pasa de 3 visitas normales a 8–10 visitas cortas, consulta siempre con tu veterinario."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Qué equipamiento o consumible de Amazon te ayuda a resolverlo"
-    },
-    {
       "type": "p",
-      "text": "Contar con los consumibles adecuados —como una **[arena aglomerante 99.9% libre de polvo](/mejores-areneros/mejores-arenas-aglomerantes-para-arenero-automatico/)**, una **[alfombrilla panal XXL de doble capa](/mejores-areneros/mejores-alfombrillas-y-rampas-antidesperdicio-arena/)** o un modelo de diseño abierto como el **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)** y cerrado anti-fugas como el **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**— soluciona de raíz el 95% de las incidencias. Revisa nuestras tarjetas comparativas con ofertas en Amazon justo debajo."
+      "text": "Si utilizas perfiles de bloqueo publicitario mediante DNS privados (como NextDNS o AdGuard) o mantienes una **VPN activa las 24 horas** en tu smartphone, los dominios de telemetría asiáticos de **PETKIT** o **CATLINK** pueden quedar filtrados, retrasando los mensajes push hasta que te conectas a otra red. Si detectas otros comportamientos extraños en tu máquina, puedes consultar nuestro [centro de configuración y problemas de areneros inteligentes](/configuracion-y-problemas/) para diagnosticar cada componente paso a paso."
+    },
+    {
+      "type": "cta",
+      "text": "¿Buscas un arenero inteligente con una aplicación estable, alertas médicas fiables y sensores de última generación? Consulta a nuestro Asesor IA o revisa las especificaciones y disponibilidad actual en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante respecto a no llegan notificaciones app arenero inteligente?",
-      "a": "Ajustes de ahorro de batería en segundo plano y filtro de alertas para recibir solo avisos importantes. Además, asegúrate siempre de mantener el arenero sobre una superficie firme, usar arena aglomerante fina sin polvo y configurar entre 5 y 7 minutos de espera antes del giro."
+      "q": "¿Recibiré notificaciones del arenero en mi móvil cuando esté fuera de casa usando datos móviles?",
+      "a": "Sí, totalmente. Las notificaciones push viajan desde el router de tu casa hacia el servidor en la nube del fabricante y desde allí hasta tu teléfono mediante los servicios de Apple o Google. Mientras tu móvil tenga cobertura 4G o 5G y el arenero siga conectado al WiFi doméstico de 2.4 GHz, recibirás cada alerta al instante."
     },
     {
-      "q": "¿Este consejo aplica a todas las marcas de areneros inteligentes?",
-      "a": "Sí, los principios de células de carga (báscula en las 4 patas), sensores ópticos infrarrojos/láser y cribado por gravedad son compartidos por Petkit, Litter-Robot, Neakasa, Catlink, MeoWant, Popur y AirRobo."
+      "q": "¿Por qué dejan de llegarme los avisos cuando mi pareja abre la app del arenero en su teléfono?",
+      "a": "Ocurre porque ambos comparten la misma cuenta de usuario en lugar de usar la función de Hogar Compartido. Los servidores de seguridad invalidan el canal push del primer dispositivo cuando detectan un nuevo inicio de sesión con el mismo correo. Crea una cuenta propia para cada familiar e invítalo desde el panel principal."
     },
     {
-      "q": "¿Cuándo debo consultar con el veterinario o soporte técnico?",
-      "a": "Si observas cualquier cambio en el hábito urinario de tu gato (visitas muy frecuentes, esfuerzo al orinar o sangre), acude de inmediato a tu veterinario. Si es un fallo mecánico persistente tras limpiar sensores y recalibrar, contacta con la garantía de Amazon."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ISFM / International Cat Care – Feline Health & Behaviour",
-      "url": "https://icatcare.org/"
-    },
-    {
-      "label": "Cornell Feline Health Center – Cat Owners Guides",
-      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center"
+      "q": "¿Si cierro sesión o borro la caché de la app para arreglar las notificaciones se pierden las gráficas de peso de mi gato?",
+      "a": "No. Borrar la memoria caché desde el menú de configuración de la app o cerrar y abrir sesión limpia únicamente los archivos temporales almacenados en tu teléfono. Todo el registro de pesajes, curvas de visitas y perfiles de tus gatos permanece guardado en la nube asociado a tu cuenta de usuario."
     }
   ],
   "related": [
-    "/configuracion-y-problemas/",
-    "/configuracion-y-problemas/por-que-el-arenero-tarda-en-reconocer-que-el-gato-ha-salido/",
-    "/configuracion-y-problemas/como-cambiar-la-lona-o-alfombrilla-interior-del-tambor/",
-    "/mejores-areneros/mejores-areneros-inteligentes-calidad-precio/"
+    "/configuracion-y-problemas/como-configurar-el-modo-no-molestar-y-horario-nocturno/",
+    "/configuracion-y-problemas/como-compartir-el-arenero-inteligente-con-otro-movil-de-la-familia/",
+    "/configuracion-y-problemas/el-arenero-hace-ruido-de-clic-o-chirrido-al-girar-solucion/",
+    "/configuracion-y-problemas/como-distingue-la-app-a-dos-gatos-que-pesan-casi-lo-mismo/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-25",
+  "imageUrl": "/img/articulos/solucion-si-la-app-no-envia-notificaciones-al-movil.webp"
 }

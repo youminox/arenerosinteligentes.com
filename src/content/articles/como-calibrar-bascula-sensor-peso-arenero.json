@@ -4,161 +4,132 @@
   "path": "/configuracion-y-problemas/como-calibrar-bascula-sensor-peso-arenero/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "calibrar sensor de peso arenero inteligente",
   "title": "Cómo Calibrar la Báscula y los Sensores de Peso de tu Arenero Inteligente",
-  "seoTitle": "Cómo Calibrar la Báscula y los Sensores de Peso de tu Arenero Inteligente | Guía Técnica Areneros",
-  "metaDescription": "Cómo Calibrar la Báscula y los Sensores de Peso de tu Arenero Inteligente: Procedimiento de puesta a cero (Tara) tras añadir arena limpia para que el peso de tu gato sea exacto al gramo. Guía paso a paso, tabla de ajustes y productos recomendados en Amazon.",
-  "excerpt": "Procedimiento de puesta a cero (Tara) tras añadir arena limpia para que el peso de tu gato sea exacto al gramo.",
-  "quickAnswer": "Respecto a calibrar sensor de peso arenero inteligente: Procedimiento de puesta a cero (Tara) tras añadir arena limpia para que el peso de tu gato sea exacto al gramo. Para un funcionamiento óptimo, mantén el arenero sobre suelo firme a 5 cm de la pared, usa arena aglomerante fina libre de polvo y configura un tiempo de espera de 5 a 7 minutos en la App.",
-  "readingMinutes": 7,
+  "seoTitle": "Cómo Calibrar la Báscula y los Sensores de Peso de tu Arenero Inteligente | arenerosinteligentes.com",
+  "metaDescription": "Guía paso a paso para calibrar las galgas de peso y hacer la puesta a cero (tara) en tu arenero inteligente tras rellenar arena o mover el equipo de sitio.",
+  "excerpt": "Descubre cómo nivelar las cuatro células de carga de la base, ejecutar el comando de tara en la app tras añadir bentonita y conseguir que el arenero identifique a cada gato con precisión de gramos.",
+  "quickAnswer": "Para calibrar la báscula de tu arenero inteligente, colócalo sobre un **suelo rígido y nivelado** sin que pise la alfombrilla recogedora ni toque la pared (**5 cm de margen**), verifica que la arena no supere la línea **MAX** y pulsa el comando **Nivelar arena / Reset** en la app o en el panel físico después de cada relleno o vaciado del cajón. No toques el aparato durante **15 segundos** mientras las cuatro células de carga fijan el nuevo punto cero (`tara`).",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Editorial lifestyle photography in a bright modern apartment: Procedimiento de puesta a cero (Tara) tras añadir arena limpia para que el peso de tu gato sea exacto al gramo., featuring a sleek white automatic self-cleaning cat litter box and a calm domestic cat, warm natural daylight",
+    "prompt": "Dynamic action-ready placement on clean counter surface with subtle reflections: realistic scene illustrating 'Cómo Calibrar la Báscula y los Sensores de Peso de tu Arenero Inteligente' (calibrar sensor de peso arenero inteligente) for arenerosinteligentes.com, featuring equipment in warm sand beige with matte black hardware, beside a neat storage shelf in a sunlit modern room, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Calibrar la Báscula y los Sensores de Peso de tu Arenero Inteligente"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando convives con un arenero inteligente autolimpiable, dominar **calibrar sensor de peso arenero inteligente** es fundamental para que tanto tu gato como el sistema de sensores y tamizado funcionen en perfecta armonía. Procedimiento de puesta a cero (Tara) tras añadir arena limpia para que el peso de tu gato sea exacto al gramo."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía especializada del silo de **[Configuracion Y Problemas](/configuracion-y-problemas/)** desglosamos paso a paso las causas técnicas y etológicas, las cifras que debes vigilar y las soluciones verificadas en modelos como **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**, **[Litter-Robot 4](/resenas-areneros/litter-robot-4-whisker/)**, **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)**, **[Catlink](/resenas-areneros/catlink-scooper-pro-ultra/)** y **[MeoWant](/resenas-areneros/meowant-mw-sc01-autolimpiable/)**."
+      "text": "Cuatro células de carga con galgas extensométricas (`strain gauges`) alojadas en las patas inferiores de tu **PETKIT Pura Max 2**, **Neakasa M1 Open-Top** o **Litter-Robot 4** miden de forma continua variaciones desde **50 gramos hasta 15 kilos**; si su punto cero (`tara`) se descalibra después de añadir un par de cazos de arena fresca o de mover el aparato unos centímetros para barrer, el sistema puede dejar de detectar la entrada de un gato pequeño o interrumpir los ciclos por falsas lecturas de peso."
     },
     {
       "type": "h2",
-      "text": "Por qué ocurre y cómo funciona: calibrar sensor de peso arenero inteligente"
+      "text": "Condiciones físicas del suelo antes de ejecutar la puesta a cero (Tara)"
     },
     {
       "type": "p",
-      "text": "A diferencia de una bandeja de plástico tradicional, una estación sanitaria robotizada integra células de carga en sus patas, sensores ópticos (infrarrojos o láser TOF) en la boca de entrada y un tambor con rejilla calibrada. Por eso, cualquier detalle relacionado con **calibrar sensor de peso arenero inteligente** impacta directamente en la precisión del pesaje, en la firmeza del grumo o en la tranquilidad con la que tu gato entra a hacer sus necesidades."
+      "text": "Las cuatro galgas de peso trabajan sumando la fuerza vertical que descansa sobre cada esquina del chasis. Si una sola de las cuatro patas cae sobre la junta hundida entre dos baldosas (**2 a 3 mm de desnivel**), pisa el borde acolchado de la alfombrilla recogedora de arena o si la carcasa trasera del arenero toca el rodapié de la pared, parte del peso se desvía estructuralmente y la lectura cae entre **300 gramos y 1.2 kilos**. Antes de tocar ningún botón de calibración dentro de nuestra [guía central de configuración y solución de problemas](/configuracion-y-problemas/), separa el arenero un mínimo de **5 centímetros** de cualquier pared o mueble y verifica que apoye sobre suelo rígido y plano (parquet firme, gres o porcelánico, nunca sobre moqueta blanda)."
+    },
+    {
+      "type": "h2",
+      "text": "Procedimiento de calibración por modelo y comandos de nivelación"
     },
     {
       "type": "table",
-      "caption": "Parámetros de referencia y diagnóstico rápido para: calibrar sensor de peso arenero inteligente",
       "headers": [
-        "Aspecto Clave",
-        "Valor / Configuración Óptima",
-        "Impacto en tu Arenero y tu Gato"
+        "Modelo de Arenero",
+        "Cuándo es obligatorio calibrar",
+        "Comando exacto en App o Panel físico",
+        "Precisión nominal tras calibrar"
       ],
       "rows": [
         [
-          "Principio técnico / etológico",
-          "Procedimiento de puesta a cero (Tara) tras añadir arena limpia para que el peso de tu gato sea exacto al gramo.",
-          "Evita errores de ciclo y mejora la aceptación felina"
+          "PETKIT Pura Max 2 / Pura X / Purobot Ultra",
+          "Tras cada relleno de arena o vaciado del cajón",
+          "Pulsar 'Añadir/Nivelar arena' en App o botón OK en menú del panel OLED",
+          "±50 gramos (rango desde 1.5 kg)"
         ],
         [
-          "Tiempo de espera recomendado",
-          "5 a 7 minutos tras la salida del gato",
-          "Permite que la bentonita o el tofu formen un grumo compacto"
+          "Litter-Robot 4 (SmartScale)",
+          "Tras añadir arena, vaciar cajón o mover el equipo",
+          "Pulsar botón físico 'Reset' durante 1 segundo (luz azul parpadea)",
+          "±45-60 gramos sobre suelo rígido"
         ],
         [
-          "Sustrato recomendado",
-          "Bentonita sódica grano fino (1–2 mm) o tofu 1.5 mm",
-          "99.9% libre de polvo para no empañar sensores ópticos"
+          "Neakasa M1 Open-Top",
+          "Tras pulsar relleno de arena o desmontar la cámara",
+          "Botón físico 'Add Litter / Reset' o nivelación desde la App Neakasa",
+          "±50 gramos (sensores en 4 patas)"
         ],
         [
-          "Superficie y ubicación",
-          "Suelo firme nivelado, separado 5 cm de la pared",
-          "Garantiza lecturas exactas en las 4 células de peso"
-        ],
-        [
-          "Umbral de seguridad gatitos",
-          "Mínimo 1.5 kg para modo automático",
-          "Debajo de 1.5 kg activar siempre el Modo Gatito / Manual"
+          "MeoWant MW-SC01 / MW-SC02 (App AIRPET)",
+          "Después de limpiar el tambor o reponer bentonita",
+          "Ciclo de limpieza o reposo sin contacto durante 60 s tras encender",
+          "±50-80 gramos en superficie nivelada"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Clave práctica sobre calibrar sensor de peso arenero inteligente",
-      "text": "Procedimiento de puesta a cero (Tara) tras añadir arena limpia para que el peso de tu gato sea exacto al gramo. Aplicar este ajuste junto con una arena aglomerante libre de polvo multiplica la vida útil de los sensores y mantiene el tambor impecable."
-    },
-    {
-      "type": "h2",
-      "text": "Protocolo paso a paso para optimizar calibrar sensor de peso arenero inteligente"
-    },
-    {
-      "type": "p",
-      "text": "Sigue estos 4 pasos verificados para implementarlo hoy mismo en casa sin estrés para tu gato y sin descalibrar tu equipo:"
+      ],
+      "caption": "Método oficial de puesta a cero (tara) de los sensores de peso según la marca del arenero"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Verifica el nivel de arena y la nivelación de las 4 patas",
-          "text": "Asegúrate de que el lecho de arena no supere la línea MAX grabada en la lona interior y de que las cuatro patas del robot apoyen sobre suelo rígido sin pisar el cable ni el borde de la alfombrilla."
+          "name": "Ajustar la carga de arena bajo la línea MAX (4.5 a 5.5 kg)",
+          "text": "Comprueba que el cilindro esté en posición horizontal (Home) y que el peso total de la bentonita no supere la línea de nivel máximo grabada en la lona interior para no saturar el rango de tara de la placa base."
         },
         {
-          "name": "Paso 2: Ajusta el temporizador y el modo en la App móvil",
-          "text": "Entra en los ajustes de tu aplicación (PETKIT, Whisker, Neakasa, CATLINK o AIRPET), configura un retardo de aglomeración de 5 a 7 minutos y pulsa 'Nivelar / Calibrar peso' si acabas de rellenar arena."
+          "name": "Liberar las 4 patas inferiores de obstáculos y granos de arena",
+          "text": "Levanta ligeramente cada esquina del arenero, pasa la mano por debajo de los 4 tacos de goma para retirar cualquier grano de arena incrustado y asegúrate de que la alfombrilla frontal quede a 2 cm de las patas."
         },
         {
-          "name": "Paso 3: Revisa la limpieza de sensores y rejilla tamizadora",
-          "text": "Pasa una gamuza de microfibra seca por la ventana de los sensores láser/infrarrojos de la entrada para retirar cualquier mota de polvo estático."
+          "name": "Ejecutar el comando de Tara / Reset sin tocar el chasis",
+          "text": "Pulsa el botón 'Reset' o la opción 'Nivelar arena / Calibrar peso' en la aplicación móvil y aléjate del equipo durante 15 a 20 segundos sin apoyar la mano ni permitir que el gato se acerque."
         },
         {
-          "name": "Paso 4: Observa la curva de visitas en las siguientes 48 horas",
-          "text": "Comprueba en el historial de la App que la duración de la visita (30–90 s) y el peso registrado de tu gato se mantienen estables."
+          "name": "Verificar la calibración con un peso estático conocido (2 a 5 kg)",
+          "text": "Coloca suavemente una pesa de gimnasio, un paquete cerrado de 2 kg o una botella de agua de 5 litros en el centro de la arena y comprueba en tiempo real en la app que el valor coincida con un margen máximo de ±50 g."
         }
       ]
     },
     {
-      "type": "cta",
-      "text": "¿Necesitas ayuda personalizada con calibrar sensor de peso arenero inteligente en tu modelo concreto? Pregúntale ahora mismo a nuestro Asesor Felino IA."
-    },
-    {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar en casa"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Usar arenas no aglomerantes o con mucho polvo:** ensucian las lentes ópticas, forman barro húmedo en la goma del tambor y disparan el gasto mensual.",
-        "**Limpiar el cilindro con lejía o amoníaco:** deteriora las juntas de silicona y deja un rastro químico que confunde el olfato del gato.",
-        "**No respetar los 5 cm de separación con la pared:** cualquier roce trasero falsea la lectura de las células de carga.",
-        "**Ignorar cambios bruscos en el número de visitas diarias:** si la App pasa de 3 visitas normales a 8–10 visitas cortas, consulta siempre con tu veterinario."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Qué equipamiento o consumible de Amazon te ayuda a resolverlo"
+      "text": "Cómo afecta una báscula descalibrada a la identificación multi-gato"
     },
     {
       "type": "p",
-      "text": "Contar con los consumibles adecuados —como una **[arena aglomerante 99.9% libre de polvo](/mejores-areneros/mejores-arenas-aglomerantes-para-arenero-automatico/)**, una **[alfombrilla panal XXL de doble capa](/mejores-areneros/mejores-alfombrillas-y-rampas-antidesperdicio-arena/)** o un modelo de diseño abierto como el **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)** y cerrado anti-fugas como el **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**— soluciona de raíz el 95% de las incidencias. Revisa nuestras tarjetas comparativas con ofertas en Amazon justo debajo."
+      "text": "Cuando conviven varios felinos en casa, el algoritmo de la aplicación asigna cada visita al perfil del gato cuyo peso registrado coincide dentro de una ventana de **±200 a 300 gramos** (salvo en modelos con reconocimiento facial por cámara **1080p** como el **PETKIT Purobot Ultra**). Si rellenas **800 gramos** de arena nueva a ojo y olvidas pulsar el comando de tara en la app, el sistema sumará o descompensará ese valor en la siguiente entrada y creará un perfil de \"Gato desconocido\" o adjudicará la visita al gato equivocado; puedes profundizar en cómo afinar estos perfiles en nuestra guía sobre [cómo distingue la app a dos gatos que pesan casi lo mismo](/configuracion-y-problemas/como-distingue-la-app-a-dos-gatos-que-pesan-casi-lo-mismo/). Asimismo, si al nivelar la arena notas que el tambor no asienta plano sobre sus rodillos y falsea la báscula, revisa cómo [eliminar ruidos de clic o roce cuando gira el cilindro](/configuracion-y-problemas/el-arenero-hace-ruido-de-clic-o-chirrido-al-girar-solucion/) comprobando que el eje trasero esté bien encajado en su muesca."
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "Nunca te apoyes con una mano sobre el techo o el marco frontal del arenero mientras viertes el saco de arena nueva con la otra mano y el equipo está encendido. Esa presión puntual de **5 a 10 kg** durante varios segundos activa rutinas de protección o engaña al filtro de auto-tara dinámica del firmware, dejando un desfase negativo cuando retiras el brazo. Vierte la arena sin tocar la carcasa y ejecuta siempre el comando de nivelación al terminar.",
+      "title": "Por qué no debes apoyarte sobre el capó mientras rellenas arena"
+    },
+    {
+      "type": "cta",
+      "text": "¿Tu báscula sigue dando lecturas inestables tras calibrar o buscas un modelo con sensores de peso e identificación por cámara IA? Consulta a nuestro Asesor IA o revisa las opciones disponibles en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante respecto a calibrar sensor de peso arenero inteligente?",
-      "a": "Procedimiento de puesta a cero (Tara) tras añadir arena limpia para que el peso de tu gato sea exacto al gramo. Además, asegúrate siempre de mantener el arenero sobre una superficie firme, usar arena aglomerante fina sin polvo y configurar entre 5 y 7 minutos de espera antes del giro."
+      "q": "¿Hay que calibrar el sensor de peso cada vez que relleno arena o cambio la bolsa?",
+      "a": "Sí, es indispensable. Cada vez que añades entre 500 gramos y 1 kilo de arena nueva o vacías el cajón de residuos, la masa total que descansa sobre las cuatro células de carga de la base cambia. Pulsar 'Reset' o 'Nivelar arena' establece el nuevo punto cero (0.00 kg) sobre el que se medirá al gato."
     },
     {
-      "q": "¿Este consejo aplica a todas las marcas de areneros inteligentes?",
-      "a": "Sí, los principios de células de carga (báscula en las 4 patas), sensores ópticos infrarrojos/láser y cribado por gravedad son compartidos por Petkit, Litter-Robot, Neakasa, Catlink, MeoWant, Popur y AirRobo."
+      "q": "¿Qué hago si calibro desde la app pero la báscula sigue dando lecturas erróneas?",
+      "a": "Si después de colocar el arenero en suelo rígido, separar la carcasa 5 cm de la pared y pulsar el botón de Reset sigue marcando un peso irreal con una pesa de prueba, apaga el equipo desenchufando el cable de 12V durante 60 segundos con el tambor en posición inicial; al arrancar ejecutará una calibración en frío de fábrica."
     },
     {
-      "q": "¿Cuándo debo consultar con el veterinario o soporte técnico?",
-      "a": "Si observas cualquier cambio en el hábito urinario de tu gato (visitas muy frecuentes, esfuerzo al orinar o sangre), acude de inmediato a tu veterinario. Si es un fallo mecánico persistente tras limpiar sensores y recalibrar, contacta con la garantía de Amazon."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ISFM / International Cat Care – Feline Health & Behaviour",
-      "url": "https://icatcare.org/"
-    },
-    {
-      "label": "Cornell Feline Health Center – Cat Owners Guides",
-      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center"
+      "q": "¿Se puede calibrar correctamente un arenero inteligente si está sobre moqueta o alfombra?",
+      "a": "En suelos de moqueta gruesa o sobre alfombrillas acolchadas de espuma EVA, las patas inferiores se hunden de forma desigual y absorben hasta un 30 % de la presión vertical. En esos casos es obligatorio colocar debajo del arenero una tabla rígida y plana (como la alfombra de pesaje rígida para Litter-Robot o un tablero de madera/metacrilato)."
     }
   ],
   "related": [
-    "/configuracion-y-problemas/",
-    "/configuracion-y-problemas/por-que-el-arenero-inteligente-no-se-conecta-al-wifi-2-4-ghz/",
-    "/configuracion-y-problemas/guia-de-mantenimiento-anual-para-prolongar-la-vida-del-motor/",
-    "/mejores-areneros/mejores-areneros-inteligentes-calidad-precio/"
+    "/configuracion-y-problemas/el-arenero-hace-ruido-de-clic-o-chirrido-al-girar-solucion/",
+    "/configuracion-y-problemas/como-distingue-la-app-a-dos-gatos-que-pesan-casi-lo-mismo/",
+    "/configuracion-y-problemas/como-integrar-tu-arenero-inteligente-con-alexa-o-google-home/",
+    "/configuracion-y-problemas/como-regular-el-brillo-de-la-pantalla-oled-y-luces-del-arenero/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-25",
+  "imageUrl": "/img/articulos/como-calibrar-bascula-sensor-peso-arenero.webp"
 }

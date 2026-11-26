@@ -3,157 +3,133 @@
   "pillar": "arenas-y-consumibles",
   "path": "/arenas-y-consumibles/",
   "isPillar": true,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "arena para arenero inteligente",
   "title": "Arenas para Areneros Inteligentes: Bentonita, Tofu, Sílice y Bolsas",
-  "seoTitle": "Qué Arena Usar en un Arenero Inteligente: Bentonita vs Tofu y Bolsas",
-  "metaDescription": "Arenas para Areneros Inteligentes: Bentonita, Tofu, Sílice y Bolsas: guía completa con 30 análisis sobre granulometría exacta en milímetros para pasar por el tamiz del tambor, velocidad de aglomeración en 3 segundos, control de polvo para sensores láser y bolsas de recambio reforzadas y ofertas en Amazon.",
-  "excerpt": "Explora las 30 guías especializadas de este silo sobre granulometría exacta en milímetros para pasar por el tamiz del tambor, velocidad de aglomeración en 3 segundos, control de polvo para sensores láser y bolsas de recambio reforzadas.",
-  "quickAnswer": "En esta sección principal de Arenas para Areneros Inteligentes reunimos 30 guías verificadas sobre granulometría exacta en milímetros para pasar por el tamiz del tambor, velocidad de aglomeración en 3 segundos, control de polvo para sensores láser y bolsas de recambio reforzadas, diseñadas para ayudarte a elegir, configurar y mantener el arenero inteligente ideal en Amazon con total seguridad para tu gato.",
-  "readingMinutes": 8,
+  "seoTitle": "Arenas para Areneros Inteligentes: Bentonita, Tofu, Sílice y Bolsas | arenerosinteligentes.com",
+  "metaDescription": "Guía de arena para arenero inteligente: qué bentonita, tofu triturado o mezcla mineral elegir para lograr aglomeración rápida sin ensuciar el tambor.",
+  "excerpt": "Descubre cómo el tamaño del gránulo, el tiempo de fraguado y el gramaje de las bolsas de residuos determinan que tu arenero automático funcione limpio o sufra atascos y barro en las rejillas.",
+  "quickAnswer": "La mejor **arena para arenero inteligente** de tambor rotatorio es la bentonita sódica de grano fino (**0.5 a 2 mm**) o una mezcla híbrida de **70 % bentonita y 30 % tofu triturado** de longitud inferior a **6 mm**. Este calibre atraviesa los tamices sin desperdiciar sustrato limpio y solidifica la orina en menos de **3 minutos**, evitando que el bolo húmedo se adhiera a la lona de silicona durante el giro.",
+  "readingMinutes": 7,
   "image": {
-    "prompt": "Two ceramic bowls on a light wooden table, one filled with fine grey sodium bentonite clumping cat litter and the other with natural cream-colored fine tofu cat litter pellets, soft daylight",
-    "alt": "Cuencos con arena aglomerante de bentonita sódica y pellets cortos de tofu para arenero automático"
+    "prompt": "Low-angle dramatic hero perspective with soft background bokeh on 35mm lens: realistic scene illustrating 'Arenas para Areneros Inteligentes: Bentonita, Tofu, Sílice y Bolsas' (arena para arenero inteligente) for arenerosinteligentes.com, featuring equipment in olive sage green with anodized silver accents, on a warm walnut table beside a sunlit window, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Arenas para Areneros Inteligentes: Bentonita, Tofu, Sílice y Bolsas"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Bienvenido al hub central de **Arenas para Areneros Inteligentes: Bentonita, Tofu, Sílice y Bolsas** en **ArenerosInteligentes.com**. Aquí reunimos toda la ingeniería, pruebas prácticas y criterios de selección sobre **granulometría exacta en milímetros para pasar por el tamiz del tambor, velocidad de aglomeración en 3 segundos, control de polvo para sensores láser y bolsas de recambio reforzadas**, organizados bajo una arquitectura sin canibalización para que encuentres exactamente el dato o la comparativa que necesitas antes de comprar en Amazon."
-    },
-    {
-      "type": "p",
-      "text": "Tanto si convives con un solo gato en un apartamento compacto como si tienes un hogar multi-gato o un **Maine Coon de más de 7 kg**, elegir y configurar correctamente tu estación sanitaria automatizada marca la diferencia entre olvidarte de la pala durante 15 días o lidiar con errores de sensores y arena pegada al tambor."
+      "text": "Echar cualquier saco de arena comercial dentro de un tambor motorizado es la causa número uno de quejas por mal olor, barro pegado en las rejillas de cribado y avisos de sobrecarga en el motor. A diferencia de una bandeja manual donde tú decides con la pala qué fragmentos retirar, un arenero automático depende de la gravedad y del diámetro exacto de su tamiz (normalmente entre **8 y 14 mm**): si el sustrato tarda demasiado en fraguar o el pellet es excesivamente largo, el ciclo terminará embadurnando el cilindro o vaciando arena limpia en el cajón de desechos."
     },
     {
       "type": "h2",
-      "text": "Criterios clave en Arenas para Areneros Inteligentes"
+      "text": "Granulometría y tiempo de fraguado: bentonita sódica vs tofu triturado y mezclas híbridas"
     },
     {
       "type": "p",
-      "text": "En cada una de las **30 guías especializadas** de este silo analizamos datos medibles y verificados: volumen real del cilindro en litros, altura del umbral de entrada en centímetros, redundancia de sensores anti-atrapamiento (radar mmWave, cortina láser TOF y 4 células de carga), nivel de ruido en decibelios (dB) y costo anual de consumibles."
+      "text": "Al seleccionar la **arena para arenero inteligente** ideal, la física del cribado favorece a los gránulos esféricos o micro-triturados de entre **0.5 y 2.5 mm**. La bentonita sódica natural de alta pureza forma bolos planos y compactos en menos de **120 segundos**, evitando que la orina llegue a tocar la lona inferior de silicona o TPE. Si prefieres alternativas biodegradables que generen menos polvo respirable, debes evitar los cilindros largos de tofu estándar (que superan los **10 a 12 mm** y no pasan por el colador del **Litter-Robot 4** ni del **Neakasa M1**) y optar por tofu *crushed* (triturado) o una fórmula mixta **70 % tofu / 30 % bentonita**. También analizamos en detalle el comportamiento de la [arena vegetal de maíz y mandioca en areneros autolimpiables](/arenas-y-consumibles/arena-de-maiz-y-mandioca-en-areneros-autolimpiables/), una combinación de aglomeración ultrarrápida pero que exige vigilar la humedad ambiental para prevenir moho en el cajón."
     },
     {
       "type": "table",
-      "caption": "Índice destacado de guías en Arenas para Areneros Inteligentes",
       "headers": [
-        "Guía Especializada",
-        "Acceso Directo"
+        "Tipo de arena / sustrato",
+        "Calibre de grano recomendado",
+        "Tiempo óptimo de espera (App)",
+        "Compatibilidad por modelos",
+        "Rendimiento y precauciones"
       ],
       "rows": [
         [
-          "Granulometría Ideal de la Arena para Areneros Automáticos (1 a 2.5 mm)",
-          "[Ver guía completa](/arenas-y-consumibles/granulometria-ideal-arena-arenero-automatico/)"
+          "Bentonita sódica (grano fino/medio)",
+          "0.5 a 2.5 mm (esférico)",
+          "3 a 5 minutos",
+          "Universal (Pura Max 2, LR4, Neakasa M1, Catlink)",
+          "Máxima firmeza del bolo; elegir fórmulas 99 % libres de polvo para cuidar sensores"
         ],
         [
-          "Por Qué la Arena Aglomerante Se Pega a la Goma del Tambor y Cómo Evitarlo",
-          "[Ver guía completa](/arenas-y-consumibles/por-que-arena-aglomerante-se-pega-al-tambor/)"
+          "Híbrida (Tofu triturado + Bentonita)",
+          "1.5 a 4 mm (micro-pellet)",
+          "5 a 7 minutos",
+          "Alta con rejilla estándar o mixta (PETKIT, Catlink)",
+          "Equilibrio ideal entre absorción de olor, bajo peso y caída limpia por el tamiz"
         ],
         [
-          "Cómo Usar Arena de Tofu en Areneros Petkit, Catlink y Neakasa sin Desperdicio",
-          "[Ver guía completa](/arenas-y-consumibles/como-usar-arena-de-tofu-en-petkit-y-catlink/)"
+          "Tofu 100 % vegetal (pellet corto)",
+          "Diámetro ≤2 mm, largo <6 mm",
+          "7 a 10 minutos",
+          "Requiere criba de panal ancho (PETKIT / Catlink)",
+          "No compatible con Litter-Robot 4; vaciar el cajón cada 3-4 días en climas húmedos"
         ],
         [
-          "¿Se Puede Usar Arena de Cristales de Sílice en un Arenero de Tambor Rotatorio?",
-          "[Ver guía completa](/arenas-y-consumibles/se-puede-usar-arena-de-silice-en-arenero-tambor/)"
+          "Maíz y mandioca aglomerante",
+          "0.8 a 2 mm (grano fino)",
+          "5 a 8 minutos",
+          "Compatible con tambores rotatorios y abiertos",
+          "Excelente aglomeración clara (útil para ver sangre en orina), muy ligera al saltar"
         ],
         [
-          "Cómo Afecta el Polvo de la Arena Barata a los Sensores Láser e Infrarrojos",
-          "[Ver guía completa](/arenas-y-consumibles/peligro-polvo-arena-en-sensores-laser-infrarrojos/)"
-        ],
-        [
-          "Cuántos Kilos de Arena Gasta Realmente un Arenero Inteligente al Mes (1, 2 y 3 Gatos)",
-          "[Ver guía completa](/arenas-y-consumibles/cuantos-kilos-de-arena-gasta-un-arenero-inteligente-al-mes/)"
-        ],
-        [
-          "Arena Vegetal de Maíz y Mandioca en Areneros Autolimpiables: Ventajas y Humedad",
-          "[Ver guía completa](/arenas-y-consumibles/arena-de-maiz-y-mandioca-en-areneros-autolimpiables/)"
-        ],
-        [
-          "La Fórmula Mixta 70% Tofu + 30% Bentonita para Areneros Inteligentes",
-          "[Ver guía completa](/arenas-y-consumibles/como-mezclar-bentonita-y-tofu-proporcion-70-30/)"
-        ],
-        [
-          "Por Qué Nunca Debes Poner Pellets de Madera o Pino en un Arenero de Tambor",
-          "[Ver guía completa](/arenas-y-consumibles/por-que-nunca-usar-pellets-de-madera-pino-en-tambor/)"
-        ],
-        [
-          "Qué Pasa si Superas la Línea MAX de Arena en tu Arenero Inteligente",
-          "[Ver guía completa](/arenas-y-consumibles/linea-max-de-llenado-de-arena-que-pasa-si-pones-demasiada/)"
+          "Cristales de sílice (no aglomerante)",
+          "1.5 a 4 mm (micro-cristal)",
+          "15 a 20 minutos",
+          "Exclusiva para rastrillos (PetSafe ScoopFree) o cribas especiales",
+          "No forma bolo de orina; satura por absorción y requiere cambio completo cada 20-30 días"
         ]
-      ]
+      ],
+      "caption": "Tabla de compatibilidad de arenas según la arquitectura del arenero inteligente"
+    },
+    {
+      "type": "h2",
+      "text": "El peligro de superar la línea MAX y cómo elegir bolsas y desodorizantes seguros"
+    },
+    {
+      "type": "p",
+      "text": "Uno de los fallos más frecuentes tras abrir un saco nuevo es vaciarlo entero en el tambor pensando que durará más semanas sin rellenar. En nuestra guía técnica sobre [qué pasa si superas la línea MAX de arena en tu arenero inteligente](/arenas-y-consumibles/linea-max-de-llenado-de-arena-que-pasa-si-pones-demasiada/) demostramos dos consecuencias directas: el depósito interno de reserva no puede alojar el volumen sobrante durante el giro —expulsando hasta **1.5 kg** de arena limpia directamente a la bolsa de basura en el primer ciclo— y el exceso de peso muerto sobrecarga los engranajes del motor paso a paso. Respecto a los consumibles del recolector, salvo en máquinas de sellado térmico automático como el **PETKIT Purobot Ultra** que exigen anillos propietarios, muchos usuarios se preguntan si [se pueden usar bolsas de basura normales en un arenero automático](/arenas-y-consumibles/se-pueden-usar-bolsas-de-basura-normales-en-arenero-automatico/): la respuesta es sí, siempre que tengan un espesor mínimo de **20 a 25 micras** y encajen sin arrugas que bloqueen los haces infrarrojos del cajón."
     },
     {
       "type": "callout",
-      "variant": "etiqueta",
-      "title": "Seguridad y compatibilidad verificadas",
-      "text": "Todos los modelos y configuraciones recomendados en este silo priorizan arquitecturas donde la boca de entrada permanece 100% abierta durante el giro o utilizan radares de parada instantánea en 0.1 segundos. Recuerda activar siempre el Modo Gatito si tienes un cachorro de menos de 1.5 kg."
+      "variant": "tip",
+      "text": "Si notas que quedan restos húmedos adheridos a la lona interior tras el giro, no cambies de arena inmediatamente: entra en la aplicación móvil y aumenta el tiempo de espera posvisita (Clean Delay) de 3 minutos a 7 o 10 minutos. Esos minutos extra permiten que la bentonita deshidrate por completo el núcleo del bolo antes de rodar sobre el tamiz.",
+      "title": "Ajuste fino en la App según la velocidad de aglomeración"
     },
     {
       "type": "h2",
-      "text": "Cómo aprovechar nuestras comparativas y ofertas en Amazon"
-    },
-    {
-      "type": "ol",
-      "items": [
-        "**Revisa las dimensiones y el peso de tu gato:** si tu gato supera los 6 kg, prioriza modelos abiertos como el [Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/) o tambores de 75-76 litros como el [Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/) y el [Litter-Robot 4](/resenas-areneros/litter-robot-4-whisker/).",
-        "**Combina el robot con la arena adecuada:** utiliza bentonita sódica de grano fino (1–2 mm) libre de polvo o micro-pellets cortos de tofu (<2 mm) para que el tamiz funcione con un 45% de ahorro real.",
-        "**Comprueba el precio actualizado en Amazon:** nuestras tarjetas detectan automáticamente si navegas desde España (`amazon.es`) o desde EE. UU. y Latinoamérica (`amazon.com`), y te permiten cambiar de tienda en un clic."
-      ]
-    },
-    {
-      "type": "cta",
-      "text": "¿Tienes dudas sobre qué modelo o configuración de este silo se adapta mejor a tu casa? Pregúntale ahora a nuestro Asesor Felino IA."
-    },
-    {
-      "type": "h2",
-      "text": "Las 5 reglas de oro de mantenimiento y salud felina"
+      "text": "Reglas de mantenimiento del sustrato para evitar atascos y polvo en sensores"
     },
     {
       "type": "ul",
       "items": [
-        "**Superficie firme y nivelada:** coloca siempre el arenero inteligente sobre suelo duro (o con tabla rígida si hay alfombra) y separado 5 cm de la pared para que las 4 células de peso midan con precisión de gramos.",
-        "**Tiempo de espera de aglomeración óptimo:** configura entre 5 y 7 minutos en la App para que el grumo se solidifique por completo antes de girar.",
-        "**Limpieza enzimática sin lejía:** lava el tambor desmontable cada 30 a 45 días con agua tibia y limpiador enzimático; nunca uses lejía ni amoníaco.",
-        "**Vigilancia urinaria preventiva:** revisa en la App si tu gato aumenta de repente su número de visitas diarias, señal clave para detectar cistitis a tiempo."
+        "**Mantén una profundidad constante de 5 a 6 cm en el centro del tapete:** rellena entre **300 y 500 gramos** cada **2 o 3 días** y pulsa siempre el botón de nivelación o tara en la aplicación para no alterar el registro de peso del gato.",
+        "**Prohibido usar arenas minerales no aglomerantes (sepiolita clásica) o pellets de madera desintegrables:** al no compactar la orina en un bloque sólido, el líquido empapa todo el tambor y el serrín húmedo atasca los conductos del filtro.",
+        "**Coloca una alfombrilla de doble capa EVA de al menos 60 x 45 cm en la salida:** su estructura de panal captura hasta el **90 %** de los gránulos que quedan atrapados entre las almohadillas del gato al saltar del umbral.",
+        "**En climas costeros o con humedad superior al 65 %, añade una bolsita desecante o carbón activado bajo la bolsa del cajón:** evitarás la condensación y la proliferación de mosquitas de la humedad si usas arenas vegetales de tofu o maíz."
       ]
     },
     {
-      "type": "callout",
-      "variant": "aviso",
-      "title": "Aviso veterinario",
-      "text": "La telemetría de peso y frecuencia urinaria registrada por los areneros inteligentes es una herramienta de alerta temprana para el tutor, pero nunca sustituye la exploración ni el diagnóstico de un médico veterinario colegiado."
+      "type": "cta",
+      "text": "¿Tienes dudas sobre si tu marca actual de arena pasará bien por la rejilla de tu modelo? Consulta a nuestro Asesor IA o revisa los packs de consumibles, recambios N50 y bolsas compatibles en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué guías incluye la sección de Arenas para Areneros Inteligentes?",
-      "a": "Incluye 30 artículos técnicos detallados sobre granulometría exacta en milímetros para pasar por el tamiz del tambor, velocidad de aglomeración en 3 segundos, control de polvo para sensores láser y bolsas de recambio reforzadas, con tablas comparativas, pasos de configuración y enlaces directos a los productos recomendados en Amazon."
+      "q": "¿Cuántos kilos de arena caben exactamente en un arenero inteligente sin superar la línea MAX?",
+      "a": "Un tambor estándar de 65 a 76 litros como el del PETKIT Pura Max 2 o el Litter-Robot 4 admite entre 3.5 y 4.5 kg de bentonita (aproximadamente entre 4.5 y 5.5 litros de volumen) para quedar justo en la marca MAX sin desbordar el compartimento de cribado."
     },
     {
-      "q": "¿Cada cuánto se actualizan los análisis y rankings?",
-      "a": "Revisamos continuamente las especificaciones de firmware, nuevos lanzamientos (como el Petkit Pura Max 2, Purobot Ultra, Litter-Robot 4 y Neakasa M1) y la disponibilidad de recambios en Amazon España y Amazon.com."
+      "q": "¿Puedo usar arena de cristales de sílice en un arenero inteligente de tambor rotatorio?",
+      "a": "La arena de sílice tradicional no aglomera la orina, por lo que en un tambor rotatorio los cristales húmedos vuelven a mezclarse con los limpios. Solo puedes usar sílice en sistemas de rastrillo como el PetSafe ScoopFree o si empleas micro-sílice específicamente formulada como aglomerante."
     },
     {
-      "q": "¿Puedo consultar mi caso concreto si tengo varios gatos?",
-      "a": "Sí, pulsa el botón del Asesor Felino IA en la esquina inferior derecha e indícale cuántos gatos tienes, sus pesos y el espacio donde planeas instalar el arenero."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ISFM / International Cat Care – Feline Litter Tray Guidelines",
-      "url": "https://icatcare.org/"
-    },
-    {
-      "label": "AAFP – American Association of Feline Practitioners",
-      "url": "https://catvets.com/"
+      "q": "¿Cuánta arena ahorra realmente un arenero autolimpiable al mes frente a uno tradicional?",
+      "a": "Gracias a que el tamiz separa únicamente el bolo compacto sin desechar arena limpia circundante, el ahorro medio frente a una bandeja manual oscila entre un 30 % y un 40 %. Para un gato adulto sano, el consumo mensual real se sitúa en torno a 3 o 4 kg de bentonita de buena calidad."
     }
   ],
   "related": [
-    "/arenas-y-consumibles/granulometria-ideal-arena-arenero-automatico/",
-    "/arenas-y-consumibles/por-que-arena-aglomerante-se-pega-al-tambor/",
-    "/arenas-y-consumibles/como-usar-arena-de-tofu-en-petkit-y-catlink/",
-    "/arenas-y-consumibles/se-puede-usar-arena-de-silice-en-arenero-tambor/"
+    "/arenas-y-consumibles/arena-de-maiz-y-mandioca-en-areneros-autolimpiables/",
+    "/arenas-y-consumibles/linea-max-de-llenado-de-arena-que-pasa-si-pones-demasiada/",
+    "/arenas-y-consumibles/se-pueden-usar-bolsas-de-basura-normales-en-arenero-automatico/",
+    "/arenas-y-consumibles/como-evitar-que-la-arena-salga-disparada-al-saltar-el-gato/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-25",
+  "imageUrl": "/img/articulos/arenas-y-consumibles.webp"
 }

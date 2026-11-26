@@ -4,161 +4,132 @@
   "path": "/configuracion-y-problemas/error-cajon-de-residuos-lleno-cuando-esta-vacio/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "arenero marca cajon lleno pero esta vacio",
   "title": "Cómo Quitar la Alerta de 'Cajón Lleno' Cuando Acabas de Vaciar la Bolsa",
-  "seoTitle": "Cómo Quitar la Alerta de 'Cajón Lleno' Cuando Acabas de Vaciar la Bolsa | Guía Técnica Areneros",
-  "metaDescription": "Cómo Quitar la Alerta de 'Cajón Lleno' Cuando Acabas de Vaciar la Bolsa: Limpieza de los dos diodos infrarrojos laterales del cajón y reseteo del contador en la App móvil. Guía paso a paso, tabla de ajustes y productos recomendados en Amazon.",
-  "excerpt": "Limpieza de los dos diodos infrarrojos laterales del cajón y reseteo del contador en la App móvil.",
-  "quickAnswer": "Respecto a arenero marca cajon lleno pero esta vacio: Limpieza de los dos diodos infrarrojos laterales del cajón y reseteo del contador en la App móvil. Para un funcionamiento óptimo, mantén el arenero sobre suelo firme a 5 cm de la pared, usa arena aglomerante fina libre de polvo y configura un tiempo de espera de 5 a 7 minutos en la App.",
-  "readingMinutes": 7,
+  "seoTitle": "Cómo Quitar la Alerta de 'Cajón Lleno' Cuando Acabas de Vaciar la Bolsa | arenerosinteligentes.com",
+  "metaDescription": "Soluciona la falsa alerta de cajón lleno en tu arenero inteligente: cómo sacar el aire de la bolsa, limpiar los sensores IR y resetear el contador.",
+  "excerpt": "Por qué el arenero automático sigue bloqueado marcando depósito lleno tras cambiar la bolsa y cómo evitar que el efecto globo del plástico o el polvo de bentonita interrumpan el haz láser infrarrojo.",
+  "quickAnswer": "Para quitar la falsa alerta de **Cajón Lleno (`Waste Bin Full`)** tras cambiar la bolsa, aplana bien el plástico contra el fondo del depósito para **eliminar el aire atrapado (`efecto globo`)** que corta el haz infrarrojo, limpia con una microfibra seca las **dos ventanitas de los sensores IR** situadas en las paredes internas del compartimento de la base y pulsa el botón **Reset / OK** (o lanza un ciclo manual de limpieza `Clean`) para que la placa base actualice la lectura óptica.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Editorial lifestyle photography in a bright modern apartment: Limpieza de los dos diodos infrarrojos laterales del cajón y reseteo del contador en la App móvil., featuring a sleek white automatic self-cleaning cat litter box and a calm domestic cat, warm natural daylight",
+    "prompt": "Three-quarter 50mm studio-natural close-up shot: realistic scene illustrating 'Cómo Quitar la Alerta de 'Cajón Lleno' Cuando Acabas de Vaciar la Bolsa' (arenero marca cajon lleno pero esta vacio) for arenerosinteligentes.com, featuring equipment in arctic white with warm stone-gray details, on a solid oak workbench in a tidy modern home space, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Quitar la Alerta de 'Cajón Lleno' Cuando Acabas de Vaciar la Bolsa"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando convives con un arenero inteligente autolimpiable, dominar **arenero marca cajon lleno pero esta vacio** es fundamental para que tanto tu gato como el sistema de sensores y tamizado funcionen en perfecta armonía. Limpieza de los dos diodos infrarrojos laterales del cajón y reseteo del contador en la App móvil."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía especializada del silo de **[Configuracion Y Problemas](/configuracion-y-problemas/)** desglosamos paso a paso las causas técnicas y etológicas, las cifras que debes vigilar y las soluciones verificadas en modelos como **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**, **[Litter-Robot 4](/resenas-areneros/litter-robot-4-whisker/)**, **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)**, **[Catlink](/resenas-areneros/catlink-scooper-pro-ultra/)** y **[MeoWant](/resenas-areneros/meowant-mw-sc01-autolimpiable/)**."
+      "text": "Acabas de retirar la bolsa llena del cajón inferior, colocas una bolsa limpia, empujas la gaveta hasta el fondo y, sin embargo, la aplicación móvil y el panel del arenero siguen bloqueados mostrando la alerta roja de `Waste Bin Full` (`Cajón de residuos lleno`): este falso positivo ocurre porque el haz óptico que atraviesa el compartimento está chocando contra el propio plástico inflado de la bolsa nueva o porque el contador lógico de ciclos espera una confirmación manual."
     },
     {
       "type": "h2",
-      "text": "Por qué ocurre y cómo funciona: arenero marca cajon lleno pero esta vacio"
+      "text": "Las tres tecnologías que miden el llenado del cajón y por qué dan falsos positivos"
     },
     {
       "type": "p",
-      "text": "A diferencia de una bandeja de plástico tradicional, una estación sanitaria robotizada integra células de carga en sus patas, sensores ópticos (infrarrojos o láser TOF) en la boca de entrada y un tambor con rejilla calibrada. Por eso, cualquier detalle relacionado con **arenero marca cajon lleno pero esta vacio** impacta directamente en la precisión del pesaje, en la firmeza del grumo o en la tranquilidad con la que tu gato entra a hacer sus necesidades."
+      "text": "Para saber cuándo se ha llenado el depósito sin pesar la basura por separado, los fabricantes emplean tres sistemas distintos. El primero y más extendido —presente en el **PETKIT Pura Max 2**, **PETKIT Pura X**, **CATLINK**, **Neakasa M1 Open-Top** y **MeoWant MW-SC01 / MW-SC02**— es una **barrera de luz infrarroja (IR) transversal**: un diodo emisor en un lateral interno de la base lanza un haz invisible hacia un fotodiodo receptor en la pared opuesta a través de sendas ventanitas transparentes del cajón; si al poner la bolsa nueva queda aire atrapado debajo (`efecto globo`) y el plástico se levanta apenas **3 centímetros**, corta el haz infrarrojo igual que si hubiera una montaña de grumos. El segundo sistema son los **sensores láser Time-of-Flight (ToF) superiores** (`OmniSense` en el **Litter-Robot 4**), que miden la distancia desde la parte alta del tambor hacia el fondo del cajón cuando el orificio pasa por los **180°** y pueden confundirse si usas bolsas blancas gruesas con pliegues altos que reflejan el láser antes de tiempo. El tercer sistema combina sensores ópticos con un **contador de ciclos y longitud de cartucho** (como el módulo de sellado automático del **PETKIT Purobot Ultra**). Reducir las falsas alarmas empieza también por [evitar que caiga arena limpia al cajón de residuos durante el giro](/configuracion-y-problemas/por-que-la-arena-limpia-cae-al-cajon-de-basura-al-girar/), ya que el exceso de arena llena el cajón en la mitad de tiempo."
+    },
+    {
+      "type": "h2",
+      "text": "Solución específica según el modelo de arenero y tipo de sensor"
     },
     {
       "type": "table",
-      "caption": "Parámetros de referencia y diagnóstico rápido para: arenero marca cajon lleno pero esta vacio",
       "headers": [
-        "Aspecto Clave",
-        "Valor / Configuración Óptima",
-        "Impacto en tu Arenero y tu Gato"
+        "Modelo de Arenero",
+        "Sistema de detección de llenado",
+        "Causa habitual de la falsa alerta",
+        "Acción exacta para quitar el aviso"
       ],
       "rows": [
         [
-          "Principio técnico / etológico",
-          "Limpieza de los dos diodos infrarrojos laterales del cajón y reseteo del contador en la App móvil.",
-          "Evita errores de ciclo y mejora la aceptación felina"
+          "PETKIT Pura Max 2 / Pura X",
+          "Barrera infrarroja (IR) lateral + contador en App",
+          "Bolsa inflada con aire o prismas laterales manchados de polvo",
+          "Aplanar la bolsa contra el fondo, limpiar las 2 ventanas IR y pulsar OK / Reset en App"
         ],
         [
-          "Tiempo de espera recomendado",
-          "5 a 7 minutos tras la salida del gato",
-          "Permite que la bentonita o el tofu formen un grumo compacto"
+          "Litter-Robot 4 (DFI / OmniSense)",
+          "Sensores láser ToF en el marco superior mirando al cajón",
+          "Bolsas con pliegues altos reflectantes o polvo en la placa láser superior",
+          "Aplanar bolsa transparente/blanca, limpiar sensores del marco y pulsar botón 'Reset' y 'Cycle'"
         ],
         [
-          "Sustrato recomendado",
-          "Bentonita sódica grano fino (1–2 mm) o tofu 1.5 mm",
-          "99.9% libre de polvo para no empañar sensores ópticos"
+          "Neakasa M1 Open-Top",
+          "Sensores infrarrojos en el compartimento inferior Pull & Wrap",
+          "Pliegue superior de la bolsa Pull & Wrap tapando las ventanas laterales del cajón",
+          "Ceñir bien el borde de la bolsa al marco del cajón y pulsar el botón de reinicio/limpieza"
         ],
         [
-          "Superficie y ubicación",
-          "Suelo firme nivelado, separado 5 cm de la pared",
-          "Garantiza lecturas exactas en las 4 células de peso"
-        ],
-        [
-          "Umbral de seguridad gatitos",
-          "Mínimo 1.5 kg para modo automático",
-          "Debajo de 1.5 kg activar siempre el Modo Gatito / Manual"
+          "PETKIT Purobot Ultra (Auto-Sealing)",
+          "Sensor óptico + contador del anillo de bolsas de sellado térmico",
+          "Recambio del anillo de bolsas sin reiniciar el contador o sensor con condensación",
+          "Confirmar cambio de cartucho/vaciado en la app PETKIT o pulsar doble clic de reinicio"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Clave práctica sobre arenero marca cajon lleno pero esta vacio",
-      "text": "Limpieza de los dos diodos infrarrojos laterales del cajón y reseteo del contador en la App móvil. Aplicar este ajuste junto con una arena aglomerante libre de polvo multiplica la vida útil de los sensores y mantiene el tambor impecable."
-    },
-    {
-      "type": "h2",
-      "text": "Protocolo paso a paso para optimizar arenero marca cajon lleno pero esta vacio"
+      ],
+      "caption": "Cómo borrar el aviso falso de cajón lleno en los principales areneros inteligentes"
     },
     {
       "type": "p",
-      "text": "Sigue estos 4 pasos verificados para implementarlo hoy mismo en casa sin estrés para tu gato y sin descalibrar tu equipo:"
+      "text": "Un detalle de firmware muy importante es que la mayoría de los areneros inteligentes **no comprueban el sensor del cajón de forma continua cada segundo**, sino únicamente al finalizar un ciclo de rotación o cuando detectan que el usuario ha pulsado el botón de reinicio. Por eso, cuando vacías la bolsa y aprovechas para reponer bentonita en el tambor, es fundamental seguir las indicaciones sobre [por qué debes pulsar Añadir Arena o Nivelar en la app después de rellenar](/configuracion-y-problemas/calibracion-de-nivel-de-arena-en-la-app-tras-rellenar/), forzando así a la placa base a actualizar tanto la tara de peso como el estado óptico del cajón. Si además tu modelo incorpora cámara de análisis en la cabina, puedes revisar cómo se coordinan estos detectores en nuestro artículo sobre [privacidad y funcionamiento de los sensores ópticos y cámara IA](/configuracion-y-problemas/consumo-de-datos-wifi-y-privacidad-de-la-camara-del-arenero/)."
+    },
+    {
+      "type": "h2",
+      "text": "Cómo colocar la bolsa sin aire y limpiar los prismas infrarrojos del compartimento"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Verifica el nivel de arena y la nivelación de las 4 patas",
-          "text": "Asegúrate de que el lecho de arena no supere la línea MAX grabada en la lona interior y de que las cuatro patas del robot apoyen sobre suelo rígido sin pisar el cable ni el borde de la alfombrilla."
+          "name": "Extraer el cajón y limpiar las dos lentes infrarrojas internas de la base",
+          "text": "Saca por completo la gaveta de residuos, agáchate con la linterna del móvil y localiza en las paredes laterales internas del hueco de la máquina dos pequeñas ventanitas rectangulares oscuras (sensores IR). Pásales un paño de microfibra seco para quitar el polvo de bentonita."
         },
         {
-          "name": "Paso 2: Ajusta el temporizador y el modo en la App móvil",
-          "text": "Entra en los ajustes de tu aplicación (PETKIT, Whisker, Neakasa, CATLINK o AIRPET), configura un retardo de aglomeración de 5 a 7 minutos y pulsa 'Nivelar / Calibrar peso' si acabas de rellenar arena."
+          "name": "Limpiar las ranuras o ventanas transparentes del propio cajón extraíble",
+          "text": "En modelos como PETKIT o CATLINK, el haz infrarrojo atraviesa dos muescas o prismas translúcidos en los laterales del cajón plástico. Si tienen barro o manchas de condensación, el haz no pasa y el arenero cree que el cajón sigue lleno."
         },
         {
-          "name": "Paso 3: Revisa la limpieza de sensores y rejilla tamizadora",
-          "text": "Pasa una gamuza de microfibra seca por la ventana de los sensores láser/infrarrojos de la entrada para retirar cualquier mota de polvo estático."
+          "name": "Expulsar todo el aire atrapado debajo de la bolsa nueva antes de fijar el aro",
+          "text": "Coloca la bolsa limpia y pasa la palma de la mano por el suelo del cajón y las cuatro esquinas inferiores para vaciar cualquier burbuja de aire antes de encajar el marco o aro tensor superior; la bolsa debe quedar totalmente pegada al fondo."
         },
         {
-          "name": "Paso 4: Observa la curva de visitas en las siguientes 48 horas",
-          "text": "Comprueba en el historial de la App que la duración de la visita (30–90 s) y el peso registrado de tu gato se mantienen estables."
+          "name": "Introducir el cajón hasta el tope y ejecutar un ciclo corto o comando Reset",
+          "text": "Empuja la gaveta hasta que asiente por completo, pulsa el botón 'Reset' (o 'Vaciar cajón completado' en la app) y lanza un ciclo manual de limpieza (Clean): al girar el tambor y verificar el haz despejado, la alerta roja desaparecerá."
         }
       ]
     },
     {
+      "type": "callout",
+      "variant": "tip",
+      "text": "En areneros que miden el nivel del cajón desde arriba con sensores láser de distancia (como el sistema `OmniSense` del **Litter-Robot 4**), el color y la forma de colocar la bolsa son determinantes. Utiliza preferiblemente **bolsas transparentes o blancas bien ceñidas** a las paredes: si colocas una bolsa rígida que forma un \"puente\" o tienda de campaña a mitad de altura del cajón, el láser rebota sobre el plástico vacío y marca entre un **70 % y un 100 % de llenado** con el depósito recién vaciado. Dobla siempre el cuello de la bolsa dos veces hacia afuera para tensar el fondo.",
+      "title": "El truco de tensar el fondo de la bolsa en sensores láser de medición superior"
+    },
+    {
       "type": "cta",
-      "text": "¿Necesitas ayuda personalizada con arenero marca cajon lleno pero esta vacio en tu modelo concreto? Pregúntale ahora mismo a nuestro Asesor Felino IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar en casa"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Usar arenas no aglomerantes o con mucho polvo:** ensucian las lentes ópticas, forman barro húmedo en la goma del tambor y disparan el gasto mensual.",
-        "**Limpiar el cilindro con lejía o amoníaco:** deteriora las juntas de silicona y deja un rastro químico que confunde el olfato del gato.",
-        "**No respetar los 5 cm de separación con la pared:** cualquier roce trasero falsea la lectura de las células de carga.",
-        "**Ignorar cambios bruscos en el número de visitas diarias:** si la App pasa de 3 visitas normales a 8–10 visitas cortas, consulta siempre con tu veterinario."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Qué equipamiento o consumible de Amazon te ayuda a resolverlo"
-    },
-    {
-      "type": "p",
-      "text": "Contar con los consumibles adecuados —como una **[arena aglomerante 99.9% libre de polvo](/mejores-areneros/mejores-arenas-aglomerantes-para-arenero-automatico/)**, una **[alfombrilla panal XXL de doble capa](/mejores-areneros/mejores-alfombrillas-y-rampas-antidesperdicio-arena/)** o un modelo de diseño abierto como el **[Neakasa M1](/resenas-areneros/neakasa-m1-arenero-abierto/)** y cerrado anti-fugas como el **[Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/)**— soluciona de raíz el 95% de las incidencias. Revisa nuestras tarjetas comparativas con ofertas en Amazon justo debajo."
+      "text": "¿El aviso de cajón lleno persiste después de limpiar las ventanas infrarrojas o necesitas bolsas a medida que no se inflen con aire? Consulta a nuestro Asesor IA o revisa los recambios compatibles en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante respecto a arenero marca cajon lleno pero esta vacio?",
-      "a": "Limpieza de los dos diodos infrarrojos laterales del cajón y reseteo del contador en la App móvil. Además, asegúrate siempre de mantener el arenero sobre una superficie firme, usar arena aglomerante fina sin polvo y configurar entre 5 y 7 minutos de espera antes del giro."
+      "q": "¿Por qué sigue saliendo el aviso de cajón lleno en la app si ya he puesto una bolsa vacía?",
+      "a": "En la mayoría de areneros inteligentes (como Litter-Robot 4, PETKIT Pura Max 2 o Neakasa M1), el sensor óptico del cajón solo actualiza su lectura al finalizar un ciclo de rotación o al pulsar el botón Reset/OK. Si solo sacas y metes el cajón sin pulsar Reset ni hacer girar el tambor, la alerta permanece en memoria."
     },
     {
-      "q": "¿Este consejo aplica a todas las marcas de areneros inteligentes?",
-      "a": "Sí, los principios de células de carga (báscula en las 4 patas), sensores ópticos infrarrojos/láser y cribado por gravedad son compartidos por Petkit, Litter-Robot, Neakasa, Catlink, MeoWant, Popur y AirRobo."
+      "q": "¿Dónde están exactamente los sensores que detectan si el cajón de basura está lleno?",
+      "a": "Los sensores infrarrojos (IR) de llenado son dos pequeñas ventanitas plásticas oscuras o translúcidas situadas frente a frente en las paredes laterales internas de la cavidad inferior de la base (donde entra el cajón). En el Litter-Robot 4, en cambio, los sensores láser están arriba, en el borde superior del marco de entrada."
     },
     {
-      "q": "¿Cuándo debo consultar con el veterinario o soporte técnico?",
-      "a": "Si observas cualquier cambio en el hábito urinario de tu gato (visitas muy frecuentes, esfuerzo al orinar o sangre), acude de inmediato a tu veterinario. Si es un fallo mecánico persistente tras limpiar sensores y recalibrar, contacta con la garantía de Amazon."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ISFM / International Cat Care – Feline Health & Behaviour",
-      "url": "https://icatcare.org/"
-    },
-    {
-      "label": "Cornell Feline Health Center – Cat Owners Guides",
-      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center"
+      "q": "¿Es normal que el arenero marque cajón lleno cuando la bolsa solo está a la mitad?",
+      "a": "Sí, es uno de los defectos de diseño más habituales: los grumos caen siempre en el centro del cajón formando una pirámide que corta el haz infrarrojo superior cuando los extremos del depósito aún están vacíos. Basta con extraer el cajón dos segundos y agitarlo horizontalmente para nivelar los grumos y ganar 2 o 3 días extra."
     }
   ],
   "related": [
-    "/configuracion-y-problemas/",
-    "/configuracion-y-problemas/error-tapa-o-cilindro-no-instalado-sensor-magnetico/",
-    "/configuracion-y-problemas/por-que-el-arenero-marca-peso-incorrecto-del-gato/",
-    "/mejores-areneros/mejores-areneros-inteligentes-calidad-precio/"
+    "/configuracion-y-problemas/consumo-de-datos-wifi-y-privacidad-de-la-camara-del-arenero/",
+    "/configuracion-y-problemas/por-que-la-arena-limpia-cae-al-cajon-de-basura-al-girar/",
+    "/configuracion-y-problemas/como-proteger-el-cable-electrico-del-arenero-si-tu-gato-lo-muerde/",
+    "/configuracion-y-problemas/calibracion-de-nivel-de-arena-en-la-app-tras-rellenar/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-25",
+  "imageUrl": "/img/articulos/error-cajon-de-residuos-lleno-cuando-esta-vacio.webp"
 }
