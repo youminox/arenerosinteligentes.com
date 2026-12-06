@@ -1,0 +1,131 @@
+{
+  "slug": "petkit-purobot-max-pro-camara",
+  "pillar": "resenas-areneros",
+  "path": "/resenas-areneros/petkit-purobot-max-pro-camara/",
+  "isPillar": false,
+  "isTransactional": true,
+  "llmAuthored": true,
+  "primaryKeyword": "Petkit Purobot Max Pro reseña",
+  "title": "Petkit Purobot Max Pro: Análisis de su cámara IA 210° y cilindro anti-fugas",
+  "seoTitle": "Petkit Purobot Max Pro: Análisis de su cámara IA 210° y cilindro anti-fugas | arenerosinteligentes.com",
+  "metaDescription": "Reseña del Petkit Purobot Max Pro: cámara IA de 210° con visión nocturna, cilindro ShieldBase antifugas, anillo xSecure y análisis de heces.",
+  "excerpt": "Analizamos a fondo el Petkit Purobot Max Pro: qué aporta su cámara gran angular con visión nocturna y cilindro mejorado frente al Pura Max 2 y al Purobot Ultra.",
+  "quickAnswer": "El **Petkit Purobot Max Pro** combina el chasis probado de **76 litros** del Pura Max 2 con una **cámara IA gran angular de 210°** capaz de identificar a cada gato, grabar sus micciones y detectar anomalías fecales. Incorpora el cilindro **ShieldBase sin costuras** para evitar fugas de orina y el sistema de seguridad **xSecure**.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Photorealistic interior photograph of a modern white cylindrical smart cat litter box placed beside a bright apartment window, featuring a discreet top-mounted wide-angle camera lens, with a tabby European shorthair cat looking curiously toward the upper sensor, soft natural daylight, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Petkit Purobot Max Pro junto a ventana luminosa con gato europeo atigrado mirando hacia la cámara IA superior"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "El **Petkit Purobot Max Pro** ocupa el punto intermedio más equilibrado del catálogo actual de la marca: hereda la capacidad de **76 litros** del [Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/), pero añade una cámara integrada con inteligencia artificial heredada del buque insignia [Petkit Purobot Ultra con cámara IA](/resenas-areneros/petkit-purobot-ultra-camara-ia/), prescindiendo del complejo brazo de autosellado automático para mantener un precio más contenido."
+    },
+    {
+      "type": "h2",
+      "text": "Cámara IA de 210° con visión nocturna y diagnóstico fecal"
+    },
+    {
+      "type": "p",
+      "text": "Situada en el arco superior de entrada, la lente gran angular de **210°** cubre todo el interior del tambor incluso a oscuras gracias a sus LED infrarrojos. Más allá del vídeo en directo, el algoritmo procesa dos métricas clínicas útiles: identifica al felino por biometría facial combinada con su peso en báscula y fotografía el lecho tras cada deposición para alertar de diarreas o sangre oculta. Puedes entender los detalles técnicos de esta tecnología en nuestro artículo sobre [reconocimiento facial felino por inteligencia artificial](/tecnologia-smart-pet/reconocimiento-facial-felino-por-inteligencia-artificial-como-funciona/)."
+    },
+    {
+      "type": "table",
+      "caption": "Ficha técnica comparativa del Petkit Purobot Max Pro",
+      "headers": [
+        "Componente",
+        "Especificación Petkit Purobot Max Pro",
+        "Ventaja práctica"
+      ],
+      "rows": [
+        [
+          "Óptica integrada",
+          "Cámara 1080p gran angular 210° + IR nocturno",
+          "Visión completa del cilindro y detección de anomalías"
+        ],
+        [
+          "Cilindro interior",
+          "ShieldBase 360° de una pieza (76 L)",
+          "Cero juntas laterales donde se filtre orina lateral"
+        ],
+        [
+          "Seguridad activa",
+          "Sistema xSecure (báscula + radar + infrarrojos)",
+          "Detención en menos de 0.3 s ante cualquier movimiento"
+        ],
+        [
+          "Cajón de residuos",
+          "8 litros con módulo desodorizador N50 2.0",
+          "Hasta 15 días de autonomía para un gato"
+        ],
+        [
+          "Conectividad",
+          "WiFi dual 2.4 GHz y 5 GHz",
+          "Streaming fluido sin cortes en routers modernos"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cilindro ShieldBase antifugas y anillo xSecure"
+    },
+    {
+      "type": "p",
+      "text": "Uno de los problemas históricos en cilindros rotatorios era la filtración de orina cuando un gato orinaba apuntando hacia la pared lateral. El **cilindro ShieldBase** del Purobot Max Pro sustituye las costuras por un revestimiento continuo de nailon Oxford impermeable y borde elevado de 360 grados, eliminando los puntos de fuga hacia la base electrónica."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Privacidad y suscripción en la nube",
+      "text": "La cámara funciona en directo sin suscripción obligatoria, pero el historial de clips grabados y los informes avanzados de salud fecal por IA requieren el plan Petkit Care+ tras el periodo de prueba inicial."
+    },
+    {
+      "type": "h3",
+      "text": "Qué incluye el sistema xSecure en hogares multigato"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Sensores gravimétricos de alta precisión en la base para distinguir gatos con diferencias de apenas 150 gramos.",
+        "Barrera infrarroja frontal que congela el giro si un segundo gato asoma la cabeza durante el ciclo.",
+        "Protector magnético antipellizco en el conducto de caída hacia el cajón de 8 litros.",
+        "Registro individualizado en la App Petkit con gráficas de frecuencia urinaria."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ruido, consumo de arena y mantenimiento"
+    },
+    {
+      "type": "p",
+      "text": "Con apenas **35 a 38 dB** en modo silencioso, el motor brushless del Purobot Max Pro es prácticamente inaudible desde otra habitación. Incluye dos rejillas intercambiables para adaptar el tamizado tanto a bentonita fina como a arena de tofu o mixta, evitando desperdiciar grano limpio."
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas vigilar la salud urinaria o digestiva de varios gatos desde el móvil? Comprueba el precio actual del Petkit Purobot Max Pro o compáralo cara a cara con el Pura Max 2."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se puede apagar la cámara del Petkit Purobot Max Pro por privacidad?",
+      "a": "Sí, desde la App Petkit puedes desactivar la cámara temporalmente, programar horarios de privacidad o cubrir la lente con el protector físico incluido cuando estés en casa."
+    },
+    {
+      "q": "¿Sirve para gatos que orinan de pie o hacia las paredes?",
+      "a": "Sí. Su cilindro ShieldBase está sellado en los 360 grados con una funda de tela impermeable continua, diseñada específicamente para contener chorros laterales."
+    },
+    {
+      "q": "¿Qué diferencia hay entre el Purobot Max Pro y el Purobot Ultra?",
+      "a": "Ambos comparten cámara IA, pero el Purobot Ultra añade un brazo motorizado que sella la bolsa automáticamente y un tambor ligeramente más amplio, a un precio bastante superior."
+    }
+  ],
+  "related": [
+    "/resenas-areneros/petkit-purobot-ultra-camara-ia/",
+    "/resenas-areneros/petkit-pura-max-2/",
+    "/tecnologia-smart-pet/reconocimiento-facial-felino-por-inteligencia-artificial-como-funciona/",
+    "/comparativas/petkit-purobot-max-pro-vs-pura-max-2/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/petkit-purobot-max-pro-camara.webp"
+}

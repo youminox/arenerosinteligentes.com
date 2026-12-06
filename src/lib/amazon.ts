@@ -809,7 +809,69 @@ export function getContextualAmazonProducts(
     };
   }
 
-  // 10. Default / Rankings / Home / Smart Pet
+  // 10. Ecosistema Smart Pet (fuentes, comederos, purificadores, cámaras)
+  if (
+    category === "ecosistema-smart-pet" ||
+    s.includes("fuente") ||
+    s.includes("comedero") ||
+    s.includes("purificador") ||
+    s.includes("camara")
+  ) {
+    return {
+      sectionTitle: "Ecosistema Smart Pet: Fuentes, Comederos WiFi y Cámaras IA Compatibles",
+      sectionSubtitle:
+        "Integra hidratación, alimentación por microchip y monitoreo inteligente con tu arenero automático desde Amazon.",
+      products: [
+        CATALOG.SMART_FOUNTAIN_FEEDER,
+        CATALOG.PETKIT_PUROBOT_ULTRA,
+        CATALOG.PETKIT_PURA_MAX_2,
+      ],
+    };
+  }
+
+  // 11. Repuestos, mantenimiento y reparación DIY
+  if (
+    category === "repuestos-y-reparacion-diy" ||
+    s.includes("repuesto") ||
+    s.includes("motor") ||
+    s.includes("lona") ||
+    s.includes("adaptador") ||
+    s.includes("diy")
+  ) {
+    return {
+      sectionTitle: "Repuestos Originales, Bolsas Compatibles y Kit de Mantenimiento DIY",
+      sectionSubtitle:
+        "Bolsas reforzadas, bloques desodorizantes N50, limpiadores enzimáticos y alfombrillas de recambio en Amazon.",
+      products: [
+        CATALOG.BAGS_DEODORIZER_PACK,
+        CATALOG.ENZYMATIC_CLEANER_PURIFIER,
+        CATALOG.MAT_HONEYCOMB_XXL,
+      ],
+    };
+  }
+
+  // 12. Economía, cálculo de ROI y ahorro felino
+  if (
+    category === "economia-y-ahorro-felino" ||
+    s.includes("amortiza") ||
+    s.includes("costo") ||
+    s.includes("ahorro") ||
+    s.includes("presupuesto") ||
+    s.includes("barato")
+  ) {
+    return {
+      sectionTitle: "Máxima Rentabilidad: Modelos Calidad-Precio y Packs de Ahorro en Amazon",
+      sectionSubtitle:
+        "Equipos con el menor costo por uso mensual y packs de consumibles compatibles para amortizar tu inversión antes.",
+      products: [
+        CATALOG.MEOWANT_MW_SC01,
+        CATALOG.PETKIT_PURA_MAX_2,
+        CATALOG.BAGS_DEODORIZER_PACK,
+      ],
+    };
+  }
+
+  // 13. Default / Rankings / Home / Smart Pet
   return {
     sectionTitle: "Top 3 Areneros Inteligentes Más Recomendados en Amazon (Calidad, Seguridad y 0 Olores)",
     sectionSubtitle:

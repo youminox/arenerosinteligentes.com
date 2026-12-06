@@ -1,0 +1,158 @@
+{
+  "slug": "catgenie-codigos-error-pitidos-desague",
+  "pillar": "configuracion-y-problemas",
+  "path": "/configuracion-y-problemas/catgenie-codigos-error-pitidos-desague/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "CatGenie codigos de error y pitidos",
+  "title": "CatGenie A.I.: Guía de códigos de error, pitidos del sensor óptico y atascos",
+  "seoTitle": "CatGenie A.I.: Guía de códigos de error, pitidos del sensor óptico y atascos | arenerosinteligentes.com",
+  "metaDescription": "Decodifica los pitidos y luces de error del CatGenie A.I.: limpia el sensor óptico (Eye), desatasca la bomba de desagüe y soluciona fallos del cartucho.",
+  "excerpt": "Tabla completa de diagnóstico para CatGenie A.I. y 120: qué significa cada secuencia de pitidos y LEDs, cómo limpiar la varilla del sensor de agua y cómo purgar la tolva de drenaje.",
+  "quickAnswer": "Los **códigos de error y pitidos del CatGenie** señalan tres averías principales: **1 o 2 pitidos con LED rojo/azul** por suciedad o cal en la varilla del **sensor óptico (Genie Eye)**; **3 pitidos** por obstrucción en la **bomba o manguera de desagüe**; y **4 pitidos** por fallo de lectura del chip en el **cartucho SaniSolution**. Limpiar la punta de la varilla óptica con vinagre blanco y revisar el impulsor de la tolva resuelve la mayoría de bloqueos.",
+  "readingMinutes": 9,
+  "image": {
+    "prompt": "Eye-level 35mm editorial interior photograph: a white self-washing CatGenie automatic cat litter unit plumbed neatly into a bright modern bathroom water supply, glowing green status indicator light on the control panel, clean ceramic tile floor, natural daylight. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Unidad CatGenie conectada a la toma de agua en un cuarto de baño luminoso con luz de estado verde encendida"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "El funcionamiento hidráulico del [CatGenie A.I. lavable con desagüe](/resenas-areneros/catgenie-ai-lavable-desague/) lo convierte en una máquina mucho más parecida a un lavavajillas compacto que a un arenero convencional. Al combinar toma de agua fría, bomba trituradora de residuos, calentador de secado y dosificador químico, sus alertas acústicas y luminosas están diseñadas para detener el ciclo antes de que se produzca un desbordamiento."
+    },
+    {
+      "type": "h2",
+      "text": "Tabla de códigos de error, pitidos y alertas luminosas en CatGenie"
+    },
+    {
+      "type": "p",
+      "text": "Antes de desmontar la unidad de procesamiento, cuenta el número de pitidos repetitivos o revisa el icono que parpadea en el panel superior (o en la aplicación móvil en el caso del modelo A.I.)."
+    },
+    {
+      "type": "table",
+      "caption": "Significado de los pitidos y alertas más frecuentes en CatGenie A.I. y series anteriores",
+      "headers": [
+        "Código / Pitidos",
+        "Componente implicado",
+        "Causa raíz habitual",
+        "Solución técnica"
+      ],
+      "rows": [
+        [
+          "Error 1 / 1 pitido",
+          "Sensor óptico (Genie Eye)",
+          "Residuo adherido, cal o gránulos atrapados en la punta de la varilla",
+          "Extrae la varilla transparente, límpiala con agua y vinagre blanco y sécala"
+        ],
+        [
+          "Error 2 / 2 pitidos",
+          "Sensor de nivel de agua / Llenado",
+          "Grifo cerrado, filtro de entrada obstruido o el agua no llega en 2 minutos",
+          "Abre la llave de paso, limpia el tamiz del conector de manguera y reinicia"
+        ],
+        [
+          "Error 3 / 3 pitidos",
+          "Bomba y manguera de drenaje",
+          "Atasco en la tolva (hopper), manguera pinzada o exceso de gránulos aspirados",
+          "Desmonta la unidad central, vacía la tolva y revisa la válvula antirretorno"
+        ],
+        [
+          "Error 4 / 4 pitidos",
+          "Cartucho SaniSolution",
+          "Cartucho agotado, mal encajado o contacto del chip RFID húmedo",
+          "Seca el alojamiento del cartucho, presiona hasta oír clic o sustituye el envase"
+        ],
+        [
+          "Error 5 / Pitido continuo",
+          "Sensor térmico / Secador",
+          "Sobrecalentamiento por pelusa en la rejilla de aire o fallo del ventilador",
+          "Desenchufa 30 minutos y aspira la rejilla trasera de ventilación"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo limpiar el sensor óptico (Genie Eye) paso a paso"
+    },
+    {
+      "type": "p",
+      "text": "El sensor óptico del CatGenie utiliza un prisma plástico que detecta tanto la presencia del gato como el nivel de agua dentro de la cubeta mediante refracción de luz. Con el uso diario, el polvo de los gránulos lavables y la cal del grifo forman una película opaca que engaña al sensor haciéndole creer que la cubeta sigue inundada o ocupada."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Desmontaje de la unidad de procesamiento",
+          "text": "Desenchufa el CatGenie de la red eléctrica y levanta el bloque superior trasero (Processing Unit) separándolo de la cubeta."
+        },
+        {
+          "name": "Extracción de la varilla transparente",
+          "text": "Localiza la varilla acrílica larga en la parte inferior del bloque, suelta la pestaña de retención y tira suavemente hacia abajo."
+        },
+        {
+          "name": "Desincrustación suave sin abrasivos",
+          "text": "Sumerge la punta de la varilla en vinagre blanco durante 10 minutos para disolver la cal, frota con un paño suave (nunca estropajo) y aclara."
+        },
+        {
+          "name": "Reinstalación y borrado de error",
+          "text": "Seca por completo la varilla, colócala hasta que encaje con firmeza, vuelve a montar el cabezal y mantén pulsado el botón Start durante 4 segundos."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Atascos en la bomba de desagüe: cómo revisar la tolva y la manguera"
+    },
+    {
+      "type": "p",
+      "text": "Si el error 3 aparece a mitad de lavado con agua acumulada en el fondo, la bomba trituradora no logra evacuar hacia el WC o el desagüe. Esto ocurre con frecuencia si durante la [instalación del CatGenie en el baño o lavadero](/hogar-y-ubicacion/instalacion-del-catgenie-en-el-bano- o-lavadero-toma-de-agua/) se dejó la manguera de evacuación con bucles demasiado altos (más de 1,2 metros) o si un objeto extraño cayó en la cubeta."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Vacía la cubeta antes de abrir la tolva:** Usa una taza para retirar el agua estancada y evitar derrames en el suelo del baño.",
+        "**Limpia el impulsor de la tolva (Hopper):** Abre la tapa inferior del bloque motor y retira pelos enrollados o gránulos apelmazados alrededor de las aspas.",
+        "**Comprueba el nivel de gránulos lavables:** Si falta material en la cubeta, la pala no retiene bien los sólidos; si sobra, los gránulos entran en la bomba."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "title": "Precaución con el ciclo de mantenimiento mensual",
+      "text": "El fabricante recomienda ejecutar un ciclo de limpieza profunda con cartucho de mantenimiento cada 3 a 4 meses para disolver grasas y biofilm dentro de la manguera de desagüe. Si prefieres evitar instalaciones de fontanería y bombas de agua, valora las diferencias en nuestra comparativa entre [CatGenie lavable y arenero con bolsas](/comparativas/catgenie-lavable-vs-arenero-con-bolsas/)."
+    },
+    {
+      "type": "p",
+      "text": "Por último, al estar conectado en cuartos de baño con ducha, vigila también la condensación ambiental: la humedad excesiva puede afectar tanto a los contactos del cartucho como a otros sensores ópticos, tal como explicamos en la guía sobre [vaho y condensación en los sensores del arenero](/configuracion-y-problemas/error-humedad-alta-en-sensores-opticos-bano/)."
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas cartuchos SaniSolution, gránulos lavables de repuesto o quieres comparar el CatGenie con modelos sin toma de agua? Revisa las opciones y precios actuales en las tarjetas de Amazon de esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mi CatGenie pita sin parar aunque la cubeta está completamente vacía y limpia?",
+      "a": "Cuando pita sin agua ni residuos suele ser un fallo de lectura del sensor óptico (Error 1) por una gota de agua o una microcapa de cal en la punta del prisma acrílico, o bien porque la varilla óptica se ha movido ligeramente de su soporte."
+    },
+    {
+      "q": "¿Se puede usar vinagre o lejía dentro de la cubeta del CatGenie en lugar del cartucho SaniSolution?",
+      "a": "No se recomienda usar lejía, ya que reacciona con el amoníaco de la orina generando vapores tóxicos y daña las juntas de goma de la bomba. Para desincrustar cal en la varilla óptica fuera de la máquina sí puedes usar vinagre blanco diluido."
+    },
+    {
+      "q": "¿Qué hago si el CatGenie A.I. no reconoce un cartucho SaniSolution nuevo?",
+      "a": "Retira el cartucho, limpia con un paño seco el lector superior donde apoya la etiqueta RFID, asegúrate de quitar cualquier resto de humedad y presiónalo firmemente hacia abajo hasta que quede completamente nivelado."
+    }
+  ],
+  "related": [
+    "/resenas-areneros/catgenie-ai-lavable-desague/",
+    "/hogar-y-ubicacion/instalacion-del-catgenie-en-el-bano- o-lavadero-toma-de-agua/",
+    "/comparativas/catgenie-lavable-vs-arenero-con-bolsas/",
+    "/configuracion-y-problemas/error-humedad-alta-en-sensores-opticos-bano/",
+    "/configuracion-y-problemas/como-comprobar-si-el-motor-del-arenero-funciona-bien/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/catgenie-codigos-error-pitidos-desague.webp"
+}

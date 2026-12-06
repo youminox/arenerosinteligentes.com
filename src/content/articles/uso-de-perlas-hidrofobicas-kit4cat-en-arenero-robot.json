@@ -1,0 +1,138 @@
+{
+  "slug": "uso-de-perlas-hidrofobicas-kit4cat-en-arenero-robot",
+  "pillar": "salud-e-higiene-felina",
+  "path": "/salud-e-higiene-felina/uso-de-perlas-hidrofobicas-kit4cat-en-arenero-robot/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "perlas kit4cat en arenero automatico",
+  "title": "Cómo Usar Perlas Hidrofóbicas (Kit4Cat) Dentro de un Arenero Inteligente para Análisis",
+  "seoTitle": "Cómo Usar Perlas Hidrofóbicas (Kit4Cat) Dentro de un Arenero Inteligente para Análisis | arenerosinteligentes.com",
+  "metaDescription": "Guía paso a paso para usar perlas hidrofóbicas Kit4Cat dentro de tu arenero automático en Modo Manual sin atascar el tamiz ni contaminar la muestra de orina.",
+  "excerpt": "Aprende a preparar el tambor de tu arenero inteligente con perlas no absorbentes para recoger una muestra de orina limpia para el veterinario sin perder la calibración.",
+  "quickAnswer": "Para usar **perlas hidrofóbicas Kit4Cat** en un arenero automático debes **vaciar y lavar el tambor previamente**, activar el **Modo Manual** (o Protección de Gatitos) para impedir que el robot gire tras la micción, y aspirar la orina acumulada sobre las perlas con la pipeta estéril antes de restaurar la arena habitual.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Clean clinical home preparation scene: a small clean tray inside an open white automatic litter drum filled with transparent hydrophobic non-absorbent beads next to a sterile veterinary pipette and collection vial on a bright countertop, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Perlas transparentes no absorbentes y pipeta estéril preparadas para recoger una muestra de orina felina"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cuando tu veterinario solicita un urianálisis y quieres evitar el estrés de una cistocentesis en clínica o el gato rechaza una bandeja desconocida, las **perlas hidrofóbicas no absorbentes** (como **Kit4Cat** o sustratos de laboratorio similares) permiten recoger orina intacta en casa. El problema surge si intentas echarlas directamente en un robot autolimpiable sin desactivar la automatización: el tambor giraría, colaría las perlas al cajón de residuos y echaría a perder la muestra."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué las perlas hidrofóbicas nunca deben pasar por un ciclo automático"
+    },
+    {
+      "type": "p",
+      "text": "Las perlas hidrofóbicas están recubiertas con un polímero que repele el agua, de modo que la orina forma gotas limpias en la superficie y se deposita en el fondo de la lona sin aglomerarse. Su diámetro suele oscilar entre **2 y 4 mm**: si el robot inicia un ciclo de cribado, la rejilla deja caer o arrastra parte de las perlas mezclándolas con la orina líquida dentro del cajón."
+    },
+    {
+      "type": "p",
+      "text": "Antes de empezar, conviene conocer el procedimiento general de [cómo recoger una muestra de orina de tu gato si usas arenero automático](/salud-e-higiene-felina/como-recoger-una-muestra-de-orina-de-tu-gato-si-usas-arenero-automatico/) y recordar cómo se bloquea la rotación automática en tu modelo."
+    },
+    {
+      "type": "table",
+      "caption": "Preparación del arenero inteligente según el tipo de muestra veterinaria",
+      "headers": [
+        "Parámetro de preparación",
+        "Ajuste correcto con Kit4Cat",
+        "Error habitual que arruina la muestra"
+      ],
+      "rows": [
+        [
+          "Modo de funcionamiento",
+          "Modo Manual / Protección de Gatitos activo",
+          "Dejar limpieza automática tras salida"
+        ],
+        [
+          "Limpieza previa del tambor",
+          "Lona lavada con agua, jabón neutro y aclarado triple",
+          "Dejar polvo de bentonita o restos enzimáticos"
+        ],
+        [
+          "Cantidad de perlas",
+          "Capa fina de 1-1.5 cm en el centro de la lona",
+          "Mezclar perlas con un puñado de arena normal"
+        ],
+        [
+          "Tiempo hasta refrigeración",
+          "Recoger de inmediato y entregar en < 2-4 horas",
+          "Dejar la orina horas en el tambor a temperatura ambiente"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo bloquear el tambor y evitar contaminación cruzada"
+    },
+    {
+      "type": "p",
+      "text": "El paso más importante es la **higiene previa del cilindro**. Cualquier residuo microscópico de arena aglomerante, bicarbonato o spray desodorizante altera el pH urinario y puede generar cristales artificiales o falsos positivos en la tira reactiva. Desmonta la esfera siguiendo la guía para [desmontar y lavar el tambor sin mojar la base](/limpieza-y-olores/como-desmontar-y-lavar-el-tambor-sin-mojar-la-base/), aclara muy bien con agua templada y seca con papel de cocina limpio."
+    },
+    {
+      "type": "p",
+      "text": "Una vez seco y colocado de nuevo, abre la aplicación móvil y activa el bloqueo de ciclos automáticos; si no tienes opción de «Modo Manual» directo, puedes seguir el mismo procedimiento que explicamos para [activar el Modo Protección de Gatitos en la App](/configuracion-y-problemas/como-activar-el-modo-proteccion-de-gatitos-en-la-app/). Así la máquina seguirá registrando la hora exacta de entrada pero jamás rotará."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Aviso veterinario",
+      "text": "La recogida domiciliaria con perlas hidrofóbicas es útil para análisis orientativos (densidad, pH, glucosa, sedimento básico), pero **no sustituye el diagnóstico ni la consulta con un médico veterinario colegiado**. Si el veterinario necesita un urocultivo estéril, es probable que requiera punción directa en clínica."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Vaciar, lavar y secar la lona sin químicos",
+          "text": "Retira toda la arena, lava el interior del tambor con detergente neutro sin perfume, aclara abundantemente y sécalo por completo."
+        },
+        {
+          "name": "Activar el Modo Manual y verter las perlas",
+          "text": "Bloquea la limpieza automática en la App, desconecta desodorizadores y vierte el contenido del sobre Kit4Cat en el centro de la lona."
+        },
+        {
+          "name": "Aspirar la orina y restaurar el robot",
+          "text": "En cuanto la App avise de la visita, inclina suavemente el tambor si hace falta, aspira la orina con la pipeta hacia el tubo estéril, guárdala en nevera (4 °C) si no vas al momento y vuelve a cargar arena normal."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Qué hacer si el gato defeca sobre las perlas antes de orinar"
+    },
+    {
+      "type": "p",
+      "text": "Si el gato hace heces en la misma visita, retíralas al instante con una bolsita o cucharilla limpia. Si las heces tocaron el charco de orina, la muestra queda contaminada con bacterias fecales y conviene desecharla, lavar el tambor y repetir con un sobre nuevo."
+    },
+    {
+      "type": "cta",
+      "text": "Revisa los kits de recogida de orina con perlas hidrofóbicas disponibles en Amazon para tener uno siempre en el botiquín felino por si tu veterinario te pide muestra."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuántos gramos de perlas necesito para un tambor grande de 65 o 76 litros?",
+      "a": "Normalmente un sobre estándar de 300 g cubre solo un pequeño círculo central; en tambores muy amplios conviene usar 2 sobres o colocar una bandeja plana limpia y esterilizada justo encima de la lona para concentrar las perlas y la orina."
+    },
+    {
+      "q": "¿Puedo lavar y reutilizar las perlas Kit4Cat para otra muestra?",
+      "a": "No se recomienda reutilizarlas para análisis clínicos, ya que los restos microscópicos de proteínas, bacterias o jabón del lavado alteran los resultados del laboratorio."
+    },
+    {
+      "q": "¿Cuánto tiempo aguanta la muestra recogida antes de llevarla al veterinario?",
+      "a": "Lo ideal es entregarla en menos de 2 horas. Si tardas algo más, refrigérala entre 2 °C y 8 °C (sin congelar) y avisa al veterinario de la hora exacta de recogida."
+    }
+  ],
+  "related": [
+    "/salud-e-higiene-felina/como-recoger-una-muestra-de-orina-de-tu-gato-si-usas-arenero-automatico/",
+    "/configuracion-y-problemas/como-activar-el-modo-proteccion-de-gatitos-en-la-app/",
+    "/limpieza-y-olores/como-desmontar-y-lavar-el-tambor-sin-mojar-la-base/",
+    "/salud-e-higiene-felina/diferencia-entre-poliuria-y-polaquiuria-en-la-app/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/uso-de-perlas-hidrofobicas-kit4cat-en-arenero-robot.webp"
+}

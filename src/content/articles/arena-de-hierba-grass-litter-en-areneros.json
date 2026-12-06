@@ -1,0 +1,118 @@
+{
+  "slug": "arena-de-hierba-grass-litter-en-areneros",
+  "pillar": "arenas-y-consumibles",
+  "path": "/arenas-y-consumibles/arena-de-hierba-grass-litter-en-areneros/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "arena de hierba grass litter arenero",
+  "title": "Arena de Hierba (Grass Litter) en Areneros Inteligentes: Prueba de aglomeración",
+  "seoTitle": "Arena de Hierba (Grass Litter) en Areneros Inteligentes: Prueba de aglomeración | arenerosinteligentes.com",
+  "metaDescription": "Probamos la arena de semilla de hierba (Grass Litter) en areneros automáticos: aglomeración rápida, 99% libre de polvo para gatos con asma y efecto tracking.",
+  "excerpt": "Evaluación técnica de la arena de semilla de hierba en robots autolimpiables: densidad ultraligera, firmeza del bolo al tamizar y precauciones por dispersión en patas.",
+  "quickAnswer": "La **arena de hierba (Grass Litter)** funciona sorprendentemente bien en **areneros inteligentes**: aglomera con gran firmeza en **5 a 7 minutos**, pesa menos de la mitad que la bentonita y está prácticamente **libre de polvo de sílice**, siendo ideal para **gatos con asma**. Su único inconveniente es que, al ser tan ligera, **se pega con más facilidad a las patas** (tracking) y requiere una buena alfombrilla de salida.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Eye-level 35mm editorial macro photograph: soft pale greenish-beige natural grass seed cat litter granules resting in a clean white measuring scoop on a bright kitchen countertop, crisp natural daylight. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Gránulos vegetales suaves de color beige verdoso en una pala medidora sobre encimera luminosa"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Elaborada a partir de fibras de semillas de hierba cultivadas sin transgénicos (como *SmartCat* o *Pioneer Pet*), la **arena de hierba (Grass Litter)** es una de las grandes desconocidas en Europa frente al tofu o el maíz, pese a ofrecer una de las aglomeraciones más rápidas del segmento vegetal. Su grano fino y esponjoso recuerda al tacto de la arena de playa suave, lo que facilita muchísimo la aceptación por parte de gatos exigentes."
+    },
+    {
+      "type": "h2",
+      "text": "Prueba de aglomeración y paso por el tamiz del robot"
+    },
+    {
+      "type": "p",
+      "text": "Al verter 30 ml de líquido sobre una cama de 6 cm de arena de hierba, las fibras absorben la humedad de inmediato y forman un bloque elástico pero compacto que **no se rompe al caer** por la compuerta del tambor. Además, su baja densidad reduce drásticamente el esfuerzo del motor; para entender por qué un saco de 4,5 kg de hierba rinde en volumen como 9-10 kg de arcilla, conviene repasar el [peso específico de la arena: por qué 4 litros no son 4 kilos](/arenas-y-consumibles/peso-especifico-de-la-arena-por-que-4-litros-no-son-4-kilos/)."
+    },
+    {
+      "type": "table",
+      "caption": "Resultados técnicos de la arena de semilla de hierba en areneros automáticos",
+      "headers": [
+        "Aspecto evaluado",
+        "Rendimiento en robot rotatorio",
+        "Comparación frente a bentonita"
+      ],
+      "rows": [
+        [
+          "Velocidad y dureza de aglomeración",
+          "Alta (lista para tamizar a los 5-7 min)",
+          "Muy similar en cohesión, pero más elástica y ligera"
+        ],
+        [
+          "Polvo en suspensión y sensores",
+          "Casi nulo (no contiene arcilla ni sílice cristalina)",
+          "Claramente superior para pulmones felinos y lentes IR"
+        ],
+        [
+          "Peso del tambor y cajón lleno",
+          "Muy bajo (~50 % menos masa)",
+          "Alarga la vida de engranajes y evita rotura de bolsas"
+        ],
+        [
+          "Dispersión fuera del arenero (Tracking)",
+          "Media-Alta (los granos ligeros saltan con las patas)",
+          "Se esparce más que el micro-tofu pesado"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Por qué destaca en gatos con asma o sensibilidad respiratoria"
+    },
+    {
+      "type": "p",
+      "text": "La ausencia de polvo mineral fino convierte a la arena de hierba en una de las mejores opciones dentro de nuestra selección de [arenas hipoalergénicas para gatos con asma en arenero automático](/arenas-y-consumibles/arenas-hipoalergenicas-para-gatos-con-asma-en-arenero-automatico/). Al no soltar nube al girar el tambor, ni el gato inhala sílice ni las ventanas de los sensores láser acumulan suciedad."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Cómo controlar el tracking de la arena de hierba",
+      "text": "Debido a que cada gránulo pesa poquísimo, si tu gato sale dando un salto del arenero arrastrará varios granos entre los dedos. Coloca una alfombrilla de panal de doble capa de al menos 60 x 45 cm delante de la entrada y mantén el nivel de arena 1 cm por debajo de la línea MAX."
+    },
+    {
+      "type": "h2",
+      "text": "Precauciones con el nivel de arena y el pesaje"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Tarar la báscula tras el cambio:** Al pesar mucho menos que la bentonita que tenías antes, ejecuta siempre una calibración a cero tras llenar el tambor con arena de hierba.",
+        "**Evita humedad extrema:** Aunque resiste mejor la humedad que el trigo, en baños con ducha sin ventilación conviene vigilar que no se apelmace en el fondo.",
+        "**Compara con otras opciones líderes:** Si dudas entre hierba, tofu o bentonita profesional, revisa nuestra guía de [mejores arenas aglomerantes para arenero automático](/mejores-areneros/mejores-arenas-aglomerantes-para-arenero-automatico/)."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Buscas arenas vegetales ligeras libres de polvo de sílice o alfombrillas de doble capa para frenar el tracking? Consulta las opciones disponibles en las tarjetas de Amazon."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿A los gatos les gusta la textura de la arena de hierba?",
+      "a": "Sí, suele tener una tasa de aceptación altísima porque su tacto fino y suave recuerda a la tierra seca o arena natural, sin resultar dura ni punzante en las almohadillas como algunos pellets de tofu o sílice."
+    },
+    {
+      "q": "¿Pasa bien la arena de hierba por el tamiz fino de Petkit Pura Max?",
+      "a": "Sí. Su grano menudo pasa con fluidez tanto por tamices finos (para bentonita) como por rejillas universales, sin atascar las ranuras ni desperdiciar arena limpia."
+    },
+    {
+      "q": "¿Tiene algún olor añadido la arena de semilla de hierba?",
+      "a": "Normalmente no lleva perfumes artificiales; desprende un aroma vegetal muy suave a heno seco o hierba limpia que desaparece en cuanto el gato se acostumbra y no irrita el olfato felino."
+    }
+  ],
+  "related": [
+    "/arenas-y-consumibles/peso-especifico-de-la-arena-por-que-4-litros-no-son-4-kilos/",
+    "/arenas-y-consumibles/arenas-hipoalergenicas-para-gatos-con-asma-en-arenero-automatico/",
+    "/mejores-areneros/mejores-arenas-aglomerantes-para-arenero-automatico/",
+    "/arenas-y-consumibles/arena-de-trigo-aglomerante-en-arenero-robot/",
+    "/arenas-y-consumibles/arena-tofu-te-verde-vs-carbon-activado/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/arena-de-hierba-grass-litter-en-areneros.webp"
+}

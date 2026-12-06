@@ -1,0 +1,129 @@
+{
+  "slug": "seguridad-de-los-datos-en-la-nube-smart-pet",
+  "pillar": "ecosistema-smart-pet",
+  "path": "/ecosistema-smart-pet/seguridad-de-los-datos-en-la-nube-smart-pet/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "seguridad y privacidad dispositivos smart pet",
+  "title": "Seguridad en Casa: Cómo Aislar tu Arenero y Cámara Smart Pet en una Red WiFi de Invitados",
+  "seoTitle": "Seguridad en Casa: Cómo Aislar tu Arenero y Cámara Smart Pet en una Red WiFi de Invitados | arenerosinteligentes.com",
+  "metaDescription": "Protege tu red doméstica aislando tu arenero inteligente, comedero y cámara en una red WiFi de invitados o VLAN IoT de 2.4 GHz. Guía práctica paso a paso.",
+  "excerpt": "Buenas prácticas de ciberseguridad doméstica para dispositivos Smart Pet: cómo separar cámaras y areneros de tus ordenadores y móviles mediante una red IoT dedicada.",
+  "quickAnswer": "Para proteger tu privacidad doméstica, crea una **red WiFi de invitados o red IoT exclusiva de 2.4 GHz** en tu router con **aislamiento de clientes (AP Isolation)** activado, y conecta ahí tu arenero, comedero y cámaras Smart Pet. Así disfrutas del control por App mientras impides que esos equipos accedan a tus portátiles, NAS o red bancaria.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Clean modern home technology visual showing a smartphone managing a secure dedicated WiFi router setup beside a white smart litter box and indoor camera in a bright contemporary apartment, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Smartphone gestionando una red WiFi segura dedicada para arenero inteligente y dispositivos de mascotas"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Un arenero automático, un comedero con cámara y un robot aspirador son, a efectos de red, pequeños ordenadores Linux conectados permanentemente a tu router y a servidores en la nube del fabricante. Aunque los fabricantes serios aplican cifrado TLS, mantener dispositivos del Internet de las Cosas (**IoT**) en la misma red local que tu ordenador de trabajo o tu almacenamiento NAS es una práctica evitable si aplicas una segmentación básica."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué una red de invitados o VLAN IoT en 2.4 GHz resuelve dos problemas a la vez"
+    },
+    {
+      "type": "p",
+      "text": "Activar una **red secundaria de 2.4 GHz dedicada a IoT / Invitados** aporta un beneficio doble. Por un lado, **seguridad**: con el aislamiento de clientes activado, los dispositivos Smart Pet tienen acceso a internet para enviarte notificaciones, pero no pueden «ver» ni escanear ningún otro equipo de tu casa. Por otro lado, **estabilidad**: al ser una red puramente de **2.4 GHz** sin Band Steering hacia 5 GHz, solucionas de raíz el clásico problema de [por qué el arenero inteligente no se conecta al WiFi 2.4 GHz](/configuracion-y-problemas/por-que-el-arenero-inteligente-no-se-conecta-al-wifi-2-4-ghz/)."
+    },
+    {
+      "type": "table",
+      "caption": "Niveles de aislamiento de red para dispositivos Smart Pet en casa",
+      "headers": [
+        "Configuración de red",
+        "Complejidad técnica",
+        "Aislamiento de PCs y móviles",
+        "Compatibilidad con Apps Smart Pet"
+      ],
+      "rows": [
+        [
+          "Red principal única (2.4 + 5 GHz)",
+          "Nula (por defecto)",
+          "Ninguno (todos en la misma LAN)",
+          "Media (puede fallar emparejamiento BLE)"
+        ],
+        [
+          "Red WiFi de Invitados 2.4 GHz (sin intranet)",
+          "Baja (2 minutos en router)",
+          "Alto (bloquea acceso a tu LAN principal)",
+          "Muy alta (ideal para areneros y comederos)"
+        ],
+        [
+          "VLAN IoT dedicada + reglas de firewall",
+          "Media-Alta (routers Mesh / UniFi / Asus)",
+          "Máximo (control total por puerto y tráfico)",
+          "Total (permite Home Assistant local controlado)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Privacidad en cámaras, contraseñas y emparejamiento Bluetooth"
+    },
+    {
+      "type": "p",
+      "text": "El eslabón más sensible de un ecosistema de mascotas son las **cámaras integradas o exteriores**. Además de segmentar el WiFi, revisa siempre qué permisos de nube activas en nuestra guía sobre [consumo de datos WiFi y privacidad de la cámara del arenero](/configuracion-y-problemas/consumo-de-datos-wifi-y-privacidad-de-la-camara-del-arenero/). Recuerda también que durante la configuración inicial intervienen tanto WiFi como BLE, cuyo funcionamiento explicamos en [protocolos WiFi y Bluetooth BLE en el emparejamiento del arenero](/tecnologia-smart-pet/protocolos-wifi-y-bluetooth-ble-en-el-emparejamiento-del-arenero/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Ojo con el aislamiento si usas Home Assistant o Apple HomeKit local",
+      "text": "Si activas el aislamiento total de invitados («Guest Network Isolation»), tu móvil en la red principal no podrá hablar directamente en local con un dispositivo IoT de la red de invitados (tendrá que pasar por la nube del fabricante). Para **Home Assistant** o **HomeKit local**, usa una VLAN IoT con permiso mDNS en lugar de una red de invitados cerrada."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Crear SSID exclusivo de 2.4 GHz en el router",
+          "text": "Entra en tu router o app Mesh, activa la red de invitados o red IoT solo en banda 2.4 GHz, usa cifrado WPA2-PSK (AES) y desmarca «Permitir acceso a la red local»."
+        },
+        {
+          "name": "Conectar el móvil temporalmente a esa red para emparejar",
+          "text": "Durante el alta inicial del arenero o comedero, conecta tu smartphone a esa misma red IoT de 2.4 GHz para que el Bluetooth BLE le pase las credenciales correctas."
+        },
+        {
+          "name": "Activar autenticación en dos pasos (2FA) en la App",
+          "text": "Usa una contraseña única para tu cuenta PETKIT, Catlink, Tapo o Eufy y activa la verificación en dos pasos si está disponible."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Qué revisar antes de vender o regalar un dispositivo Smart Pet usado"
+    },
+    {
+      "type": "p",
+      "text": "Si cambias de arenero o cámara, **desvincúlalo primero desde tu App** y realiza un restablecimiento de fábrica manteniendo pulsado el botón de reset. Así borras tus credenciales WiFi de la memoria interna y liberas el número de serie para el nuevo propietario."
+    },
+    {
+      "type": "cta",
+      "text": "Si sufres cortes o quieres crear una red IoT estable para tus mascotas, revisa routers Mesh con red IoT dedicada de 2.4 GHz compatibles."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Si meto el arenero en la red de invitados dejaré de recibir notificaciones cuando esté fuera de casa?",
+      "a": "No. La red de invitados bloquea el acceso hacia tus otros dispositivos internos de casa, pero mantiene salida normal a internet para que el arenero envíe alertas y datos a tu móvil estés donde estés."
+    },
+    {
+      "q": "¿Puedo usar caracteres especiales o espacios en el nombre de la red WiFi IoT?",
+      "a": "Es mejor usar un nombre sencillo alfanumérico sin espacios, tildes ni emojis (por ejemplo, Casa_IoT_24) para evitar incompatibilidades con chips WiFi económicos de dispositivos Smart Pet."
+    },
+    {
+      "q": "¿Cada cuánto conviene actualizar el firmware del arenero y cámaras?",
+      "a": "Siempre que salga una actualización estable del fabricante, ya que muchas corrigen vulnerabilidades de red y mejoran la estabilidad de la conexión WiFi."
+    }
+  ],
+  "related": [
+    "/configuracion-y-problemas/consumo-de-datos-wifi-y-privacidad-de-la-camara-del-arenero/",
+    "/configuracion-y-problemas/por-que-el-arenero-inteligente-no-se-conecta-al-wifi-2-4-ghz/",
+    "/tecnologia-smart-pet/protocolos-wifi-y-bluetooth-ble-en-el-emparejamiento-del-arenero/",
+    "/ecosistema-smart-pet/donde-colocar-camara-vigilancia-respecto-al-arenero/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/seguridad-de-los-datos-en-la-nube-smart-pet.webp"
+}

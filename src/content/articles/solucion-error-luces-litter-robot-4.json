@@ -1,0 +1,162 @@
+{
+  "slug": "solucion-error-luces-litter-robot-4",
+  "pillar": "configuracion-y-problemas",
+  "path": "/configuracion-y-problemas/solucion-error-luces-litter-robot-4/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "errores luces Litter-Robot 4 solucion",
+  "title": "Códigos de Luces del Litter-Robot 4: Qué significa cada color y cómo solucionarlo",
+  "seoTitle": "Códigos de Luces del Litter-Robot 4: Qué significa cada color y cómo solucionarlo | arenerosinteligentes.com",
+  "metaDescription": "Errores luces Litter-Robot 4 solución: decodificamos cada patrón LED azul, rojo, amarillo, blanco y morado para desbloquear sensores láser y báscula rápido.",
+  "excerpt": "La barra LED superior del Litter-Robot 4 comunica el estado exacto de sus sensores láser OmniSense y del motor. Aprende a leer cada color y a resolver los fallos comunes.",
+  "quickAnswer": "Para resolver los **errores luces Litter-Robot 4 solucion** más habituales: **azul fijo** indica funcionamiento normal; **azul parpadeante** significa cajón lleno (limpia los sensores superiores); **rojo fijo** señala detección de gato dentro o peso alterado (pulsa Reset); **rojo parpadeante rápido** indica fallo de antipinzamiento o sobrepeso; **amarillo parpadeante** muestra ciclo pausado o fallo de sensor de posición; y **morado fijo** significa Modo Sueño activo.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: close-up detail of the sleek top control bezel and illuminated blue and amber LED light bar of a white spherical automatic cat litter box in a bright modern room. Realistic plastic finish, crisp focus on the light bar, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Detalle de la barra LED frontal de un arenero esférico Litter-Robot iluminada en azul y amarillo en una habitación luminosa"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A diferencia de otros robots que dependen de una pantalla LCD o códigos numéricos, el [Whisker Litter-Robot 4](/resenas-areneros/litter-robot-4-whisker/) utiliza una barra LED frontal multicolor de **5 segmentos** para avisar de cualquier anomalía en tiempo real. Comprender qué significa cada combinación de color y parpadeo te ahorrará desmontajes innecesarios y te ayudará a diferenciar un simple atasco de polvo en los láseres de un fallo mecánico real, complementando nuestra guía general sobre [luz roja, azul o amarilla parpadeante en arenero: significado](/configuracion-y-problemas/luz-roja-azul-o-amarilla-parpadeante-en-arenero-significado/)."
+    },
+    {
+      "type": "h2",
+      "text": "Diccionario visual: qué indica cada color de la barra LED"
+    },
+    {
+      "type": "p",
+      "text": "Observa si la luz está fija o parpadeando (lento o rápido) y si afecta a toda la barra o solo a segmentos concretos."
+    },
+    {
+      "type": "table",
+      "caption": "Códigos de colores y parpadeos de la barra LED en Whisker Litter-Robot 4",
+      "headers": [
+        "Patrón de luz LED",
+        "Significado técnico",
+        "Causa más frecuente",
+        "Acción correctora inmediata"
+      ],
+      "rows": [
+        [
+          "Azul fijo",
+          "Listo (Ready)",
+          "Estado normal en espera",
+          "Ninguna; el equipo opera con normalidad"
+        ],
+        [
+          "Azul parpadeante",
+          "Cajón de residuos lleno",
+          "Bolsa llena o polvo en sensores láser superiores",
+          "Vacía cajón, aplana bolsa y limpia lentes OmniSense"
+        ],
+        [
+          "Rojo fijo",
+          "Gato detectado / Báscula activada",
+          "El gato entró o añadiste arena sin pulsar Reset",
+          "Espera 15 s tras salir o pulsa Reset con el globo vacío"
+        ],
+        [
+          "Rojo parpadeante rápido",
+          "Fallo de pinzamiento / Sobrecarga",
+          "Globo atascado, exceso de arena o sensor pinch sucio",
+          "Retira exceso de arena bajo línea MAX y revisa el conducto"
+        ],
+        [
+          "Amarillo fijo",
+          "Ciclo de limpieza en curso",
+          "El globo está girando normalmente",
+          "Espera a que vuelva a azul fijo"
+        ],
+        [
+          "Amarillo parpadeante",
+          "Ciclo interrumpido / Tapa abierta",
+          "Gato interrumpió el giro o el capó (bonnet) mal encajado",
+          "Revisa el encaje de las pestañas laterales del capó superior"
+        ],
+        [
+          "Rojo y Blanco / Azul alterno",
+          "Fallo de sensor de posición / Motor",
+          "Globo fuera de carril o polvo en sensores Hall/láser",
+          "Apaga, reasienta el globo sobre el engranaje y reinicia"
+        ],
+        [
+          "Morado fijo",
+          "Modo Sueño (Sleep Mode)",
+          "Programación nocturna activa desde la App Whisker",
+          "Mantén pulsado Cycle 3 s o desactívalo en la App"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo solucionar el falso aviso de luz azul o roja parpadeante"
+    },
+    {
+      "type": "p",
+      "text": "El **90 %** de las falsas alertas en el Litter-Robot 4 provienen de los **tres sensores láser OmniSense** situados en el techo del marco de entrada (justo encima de la boca del globo). Cuando el gato escarba arena polvorienta, una fina película gris se deposita sobre las mirillas y engaña al láser haciéndole creer que el cajón está al 100 % o que hay un gato bloqueando la entrada."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Limpia los 3 sensores láser superiores",
+          "text": "Con el robot encendido o apagado, sopla con una pera de aire manual o pasa un hisopo seco sin pelusa por los tres orificios del borde superior interior del bisel para retirar el polvo de bentonita."
+        },
+        {
+          "name": "Verifica el nivel de arena y la bolsa del cajón",
+          "text": "Comprueba que la arena no supere la línea circular MAX interior (el exceso dispara el rojo parpadeante por par motor) y asegúrate de que los bordes de la bolsa blanca queden bien remetidos bajo las pestañas del cajón."
+        },
+        {
+          "name": "Recalibra el cero de la báscula (Reset)",
+          "text": "Asegúrate de que el robot apoya las 4 patas sobre suelo duro (nunca sobre alfombra gruesa ni tocando la pared) y pulsa una vez el botón Reset cuando la barra esté azul o roja fija."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "El truco del bisel del capó (Bonnet) tras lavar el globo",
+      "text": "Si tras desmontar y [limpiar el Litter-Robot 4 y su globo interior](/limpieza-y-olores/como-limpiar-el-litter-robot-4-y-su-globo-interior/) aparece luz amarilla parpadeante continua, presiona con firmeza ambos laterales de la cubierta superior hasta oír el clic de las dos pestañas traseras y comprueba que el cableado interno no esté pellizcado."
+    },
+    {
+      "type": "h2",
+      "text": "Cuándo actualizar firmware o contactar con soporte"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Mantén el firmware actualizado** desde la App Whisker: las últimas versiones mejoraron la tolerancia de lectura de los sensores láser frente a bolsas translúcidas.",
+        "**Si parpadea rojo y amarillo alternos** incluso tras limpiar sensores y reasentar el globo, desconecta el cable 60 segundos; si persiste, puede requerir limpieza del sensor de par motor o revisión en garantía."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Encuentra en Amazon kits de filtros de carbón activado, bolsas reforzadas y sopladores de lentes compatibles con tu Whisker Litter-Robot 4."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué la luz azul parpadea justo después de poner una bolsa nueva?",
+      "a": "Porque el sensor láser superior apunta al fondo del cajón y detecta plástico abombado o un reflejo brillante, o porque el orificio del láser tiene polvo. Aplana la bolsa en las esquinas, limpia las 3 lentes superiores con un bastoncillo seco y pulsa Reset."
+    },
+    {
+      "q": "¿Qué significa una sola luz blanca o un parpadeo blanco en el Litter-Robot 4?",
+      "a": "La luz blanca fija indica iluminación nocturna del globo activa; si parpadea en blanco junto a rojo o amarillo, suele señalar que el robot está intentando conectar al WiFi o finalizando una calibración tras el encendido."
+    },
+    {
+      "q": "¿Puedo apagar completamente las luces LED por la noche si está en el dormitorio?",
+      "a": "Sí, desde la aplicación Whisker (en Controles > Luz del panel) puedes reducir el brillo de la barra LED o activar el Modo Sueño para que no moleste mientras duermes."
+    }
+  ],
+  "related": [
+    "/resenas-areneros/litter-robot-4-whisker/",
+    "/configuracion-y-problemas/luz-roja-azul-o-amarilla-parpadeante-en-arenero-significado/",
+    "/limpieza-y-olores/como-limpiar-el-litter-robot-4-y-su-globo-interior/",
+    "/mejores-areneros/mejores-kits-limpieza-sensores-arenero/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/solucion-error-luces-litter-robot-4.webp"
+}

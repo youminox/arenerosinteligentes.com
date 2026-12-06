@@ -1,0 +1,143 @@
+{
+  "slug": "petsafe-scoopfree-rastrillo-atascado-solucion",
+  "pillar": "configuracion-y-problemas",
+  "path": "/configuracion-y-problemas/petsafe-scoopfree-rastrillo-atascado-solucion/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "PetSafe ScoopFree rastrillo atascado solucion",
+  "title": "PetSafe ScoopFree: Qué hacer si el rastrillo se atasca o no completa el barrido",
+  "seoTitle": "PetSafe ScoopFree: Qué hacer si el rastrillo se atasca o no completa el barrido | arenerosinteligentes.com",
+  "metaDescription": "Soluciona el atasco del rastrillo en PetSafe ScoopFree: causas por exceso de sílice, heces blandas, sensores sucios y cómo resetear el motor de arrastre.",
+  "excerpt": "Guía técnica para desbloquear el carro motorizado de PetSafe ScoopFree cuando el rastrillo metálico se frena a mitad de recorrido, parpadea el LED rojo o no regresa al compartimento trasero.",
+  "quickAnswer": "Si el **rastrillo del PetSafe ScoopFree se atasca**, el **90 % de los casos** se debe a tres factores: **exceso de cristales de sílice** por encima de la línea recomendada, **heces blandas adheridas** a la base de cartón o plástico que superan el límite de corriente del motor de **12 V**, o **suciedad en los sensores infrarrojos laterales**. Desenchufa el equipo, retira el exceso de arena y limpia los raíles antes de pulsar el botón de ciclo manual.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Eye-level 35mm macro editorial photograph: close-up of a clean stainless steel rake bar inside an automatic crystal litter tray filled with crisp white and blue silica gel crystals, warm natural indoor daylight, sharp metallic texture, shallow depth of field. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Primer plano del rastrillo metálico limpio de una bandeja automática con cristales de sílice blancos y azules"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A diferencia de los robots de tambor rotatorio, el sistema lineal de [PetSafe ScoopFree con cristales de sílice](/resenas-areneros/petsafe-scoopfree-cristales/) utiliza un **peine metálico rígido** que barre longitudinalmente toda la bandeja hasta empujar los desechos sólidos bajo la trampilla abatible. Cuando ese rastrillo encuentra una resistencia superior a su umbral de seguridad, el microcontrolador corta la alimentación para no quemar el motor y activa el parpadeo de error."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué se bloquea el peine metálico en ScoopFree: diagnóstico de causas"
+    },
+    {
+      "type": "p",
+      "text": "El carro móvil se desplaza sobre dos guías laterales dentadas accionadas por un piñón plástico. Si escuchas un chasquido rítmico o ves que el rastrillo retrocede pocos centímetros y se detiene, el sistema está detectando **sobrecarga mecánica (overcurrent)** o una obstrucción en el haz óptico que vigila la entrada del gato."
+    },
+    {
+      "type": "table",
+      "caption": "Diagnóstico rápido según la posición donde se detiene el rastrillo de PetSafe ScoopFree",
+      "headers": [
+        "Síntoma / Posición de parada",
+        "Causa técnica más probable",
+        "Acción correctiva inmediata"
+      ],
+      "rows": [
+        [
+          "Se frena al inicio del recorrido tras 3-4 cm",
+          "Exceso de cristales de sílice amontonados delante del peine o rastrillo mal encajado",
+          "Nivela la cama de sílice a 4-5 cm máximo y verifica que los clips laterales del peine estén cerrados"
+        ],
+        [
+          "Se atasca en el centro con ruido de esfuerzo",
+          "Deposición blanda pegada al fondo de la bandeja o cristales saturados formando masa dura",
+          "Retira el bloqueo con pala desechable y reduce el temporizador de espera a 5 o 10 minutos"
+        ],
+        [
+          "No baja ni levanta la trampilla del compartimento",
+          "Acumulación de residuos sólidos bajo la solapa de cartón o imán de tope desplazado",
+          "Vacía o sustituye la bandeja desechable (o limpia la bandeja reutilizable) y limpia la bisagra"
+        ],
+        [
+          "Luz roja parpadeante sin movimiento del carro",
+          "Sensores infrarrojos laterales cubiertos de polvo de sílice o pelo felino",
+          "Limpia ambas lentes laterales con bastoncillo seco y reinicia el adaptador de corriente"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Protocolo paso a paso para liberar y recalibrar el carro motorizado"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Desconexión eléctrica segura",
+          "text": "Desenchufa el cable de 12 V de la pared antes de manipular el rastrillo. Nunca fuerces el peine hacia atrás con el motor energizado, ya que podrías mellar los dientes del piñón interno."
+        },
+        {
+          "name": "Limpieza de raíles y sensores ópticos",
+          "text": "Levanta el marco superior, retira los cristales atascados en las guías laterales con una brocha seca y pasa un paño de microfibra por las dos ventanas de los sensores infrarrojos situados en los laterales de la entrada."
+        },
+        {
+          "name": "Ajuste del volumen de sílice",
+          "text": "Comprueba que la capa de cristales no supere los 2 kg por recambio (unos 4,5 cm de altura). Si usas arena no original o aglomerante pesada, el rastrillo se bloqueará; recuerda por qué no debes mezclar formatos leyendo nuestra guía sobre si [se puede usar arena de sílice en arenero de tambor](/arenas-y-consumibles/se-puede-usar-arena-de-silice-en-arenero-tambor/)."
+        },
+        {
+          "name": "Ciclo de prueba en vacío",
+          "text": "Vuelve a encajar el marco superior comprobando que el rastrillo esté en su posición trasera inicial, enchufa el equipo y pulsa el botón manual de limpieza para verificar el barrido completo."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "El problema de las bandejas reutilizables y la humedad acumulada"
+    },
+    {
+      "type": "p",
+      "text": "Quienes sustituyen la bandeja desechable de cartón por la versión reutilizable de plástico ABS suelen experimentar atascos cuando la orina se estanca en las esquinas y cementa el gel de sílice en bloques duros. Aunque este sistema difiere de un cilindro giratorio —donde un bloqueo suele manifestarse como un [tambor detenido a mitad de giro](/configuracion-y-problemas/tambor-del-arenero-detenido-a-mitad-de-giro-que-hacer/)—, la solución preventiva es idéntica: remover manualmente la sílice cada 4 días para redistribuir los cristales secos hacia el centro."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "No lubriques los raíles del ScoopFree con aceites líquidos",
+      "text": "Aplicar aceite multiusos o grasa líquida sobre las guías laterales atrapa el polvo fino de sílice y crea una pasta abrasiva que desgasta los engranajes plásticos. Si el carro chirría, limpia en seco y usa únicamente un toque mínimo de lubricante seco de PTFE (teflón) fuera del alcance del gato."
+    },
+    {
+      "type": "h2",
+      "text": "Cómo ajustar el temporizador para evitar que las heces se peguen"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Temporizador de 5 minutos:** Ideal para gatos con heces firmes y casas con un solo felino; minimiza la deshidratación excesiva antes del barrido.",
+        "**Temporizador de 10 minutos:** El punto de equilibrio recomendado en la versión Crystal Pro para que el cristal absorba la humedad superficial sin que la deposición se suelde al fondo.",
+        "**Temporizador de 20 minutos:** Útil solo si tu gato suele volver a entrar al minuto siguiente, pero aumenta el riesgo de que la orina sature la zona central si no hay suficiente sílice."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas bandejas de repuesto originales de sílice o estás pensando en dar el salto a un arenero de tambor con aglomerante? Consulta las opciones disponibles y compara modelos en nuestras tarjetas de Amazon."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué el rastrillo de mi PetSafe ScoopFree se queda atascado justo delante de la trampilla trasera?",
+      "a": "Ocurre cuando el compartimento de desechos está lleno o cuando una deposición grande queda atrapada bajo la solapa móvil. Levanta la tapa trasera, vacía o sustituye la bandeja y asegúrate de que la solapa bascule libremente sin rozar con los cristales."
+    },
+    {
+      "q": "¿Puedo usar arena aglomerante normal en el PetSafe ScoopFree si el rastrillo se atasca con sílice?",
+      "a": "No. La arena aglomerante de bentonita o tofu forma bolas húmedas muy pesadas y densas que bloquean el motor lineal de 12 V del ScoopFree y se pegan entre las púas del peine. Este modelo está diseñado exclusivamente para cristales de sílice de baja densidad."
+    },
+    {
+      "q": "¿Cuántos parpadeos de luz roja indican fallo de motor frente a fallo de sensor?",
+      "a": "Un parpadeo rápido continuo suele indicar que el sensor infrarrojo está bloqueado o sucio (el equipo cree que el gato sigue dentro), mientras que una parada con intento de retroceso y luz fija o parpadeo lento tras chocar señala resistencia mecánica en el carro."
+    }
+  ],
+  "related": [
+    "/resenas-areneros/petsafe-scoopfree-cristales/",
+    "/arenas-y-consumibles/se-puede-usar-arena-de-silice-en-arenero-tambor/",
+    "/configuracion-y-problemas/tambor-del-arenero-detenido-a-mitad-de-giro-que-hacer/",
+    "/configuracion-y-problemas/error-sensor-torque-o-inclinacion-tambor/",
+    "/configuracion-y-problemas/como-comprobar-si-el-motor-del-arenero-funciona-bien/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/petsafe-scoopfree-rastrillo-atascado-solucion.webp"
+}

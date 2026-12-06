@@ -1,0 +1,122 @@
+{
+  "slug": "arenas-de-supermercado-compatibles-mercadona-lidl-costco",
+  "pillar": "arenas-y-consumibles",
+  "path": "/arenas-y-consumibles/arenas-de-supermercado-compatibles-mercadona-lidl-costco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "arena supermercado compatible arenero automatico",
+  "title": "Arenas de Supermercado en Areneros Inteligentes: Qué Mirar en el Saco Antes de Comprar",
+  "seoTitle": "Arenas de Supermercado en Areneros Inteligentes: Qué Mirar en el Saco Antes de Comprar | arenerosinteligentes.com",
+  "metaDescription": "Aprende qué criterios técnicos debe cumplir una arena de supermercado (Mercadona, Lidl, Costco, Walmart) para no atascar ni ensuciar tu arenero automático.",
+  "excerpt": "Guía técnica para leer la etiqueta de cualquier arena aglomerante de gran superficie y evitar barro gris, exceso de polvo en sensores y sobrecarga de motor.",
+  "quickAnswer": "Una **arena de supermercado es compatible con un arenero automático** solo si cumple cuatro requisitos en la etiqueta: **bentonita sódica** (evita sepiolita o bentonita cálcica), **grano fino de 0,5 a 2,0 mm**, **aglomeración rápida sin barro** y **bajo contenido en polvo**. Muchas marcas blancas económicas de Mercadona, Lidl o Carrefour usan arcillas cálcicas que forman **barro gris** en la lona y ciegan los **sensores ópticos**.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Eye-level 35mm editorial documentary photograph: an unbranded plain paper litter sack sitting next to a stainless steel fine mesh sifter showing the stark contrast between clean uniform fine litter granules and fine gray dust residue on a light studio table, crisp natural daylight. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Saco genérico sin marca junto a un tamiz metálico mostrando la diferencia entre grano fino limpio y polvo excesivo"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cuando te quedas sin sustrato en fin de semana o quieres ahorrar frente a los envíos online, es tentador coger una bolsa de **bentonita aglomerante de supermercado** (Mercadona, Lidl, Aldi, Costco o Walmart). Algunas funcionan sorprendentemente bien en robots como **Litter-Robot** o **PETKIT**, mientras que otras arruinan la lona interior en 48 horas. La clave no está en el precio del saco, sino en cuatro datos técnicos que puedes verificar antes de pasar por caja."
+    },
+    {
+      "type": "h2",
+      "text": "Los 4 filtros obligatorios en el saco de supermercado"
+    },
+    {
+      "type": "table",
+      "caption": "Criterios de selección en el lineal del supermercado para uso en robots autolimpiables",
+      "headers": [
+        "Criterio técnico",
+        "Qué buscar (APTO)",
+        "Qué descartar (PELIGRO)"
+      ],
+      "rows": [
+        [
+          "Tipo de mineral",
+          "100 % Bentonita sódica natural (Sodium Bentonite)",
+          "Sepiolita, atapulgita, cuarzo o bentonita cálcica grisácea"
+        ],
+        [
+          "Granulometría",
+          "Grano fino uniforme (0,5 - 2,0 mm) sin piedras gruesas",
+          "Grano grueso >3 mm o arena tipo gravilla blanca"
+        ],
+        [
+          "Nivel de polvo",
+          "Mención '99 % libre de polvo' o tamizado doble",
+          "Bolsas con polvo fino suelto visible en las costuras"
+        ],
+        [
+          "Fragancia y aditivos",
+          "Sin perfume o carbón activado neutro",
+          "Perfumes intensos a talco, lavanda o pineno"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "El problema de la bentonita cálcica barata: barro gris y sensores ciegos"
+    },
+    {
+      "type": "p",
+      "text": "Muchas arenas 'aglomerantes' de supermercado de menos de 3 euros no son bentonita sódica pura, sino arcillas cálcicas mezcladas con sepiolita. Al entrar en contacto con la orina, no forman una piedra seca sino una pasta pegajosa. Si alguna vez te has preguntado [por qué la arena de bentonita barata forma barro gris](/arenas-y-consumibles/por-que-la-arena-de-bentonita-barata-forma-barro-gris/), la respuesta está en esa baja capacidad de hinchamiento."
+    },
+    {
+      "type": "p",
+      "text": "Además, estas bolsas económicas rara vez pasan por procesos de aspiración de polvo en fábrica. Cada giro del tambor levanta una nube microscópica que se incrusta en los carriles y agrava el [peligro del polvo de arena en sensores láser e infrarrojos](/arenas-y-consumibles/peligro-polvo-arena-en-sensores-laser-infrarrojos/)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Cómo inspeccionar una marca blanca antes de llenar todo el tambor",
+      "text": "Antes de volcar 4 kilos de una arena nueva de supermercado en tu arenero inteligente, haz siempre la prueba en un vaso descrita en [el test de los 30 ml para probar si una arena es apta](/arenas-y-consumibles/prueba-de-aglomeracion-3-segundos-en-casa/). Ahorrarás tener que desmontar y lavar el tambor completo si resulta ser barro."
+    },
+    {
+      "type": "h2",
+      "text": "Cómo mejorar una arena de gran superficie aceptable (ej. Costco o Lidl)"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Controla la granulometría de salida:** Comprueba que los gránulos pasen holgadamente por la malla de tu robot revisando nuestra guía de [granulometría ideal para arenero automático](/arenas-y-consumibles/granulometria-ideal-arena-arenero-automatico/).",
+        "**Sube el temporizador de limpieza a 10 minutos:** Las arenas de supermercado suelen tardar algo más en sellar el centro del bolo que las marcas premium.",
+        "**Mezcla con un 30 % de tofu o bentonita profesional:** Si el saco de supermercado aglomera bien pero pesa demasiado o suelta algo de polvo, rebajarlo con micro-tofu mejora la ligereza del tambor."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Ten en cuenta también que las bentonitas minerales de supermercado son muy densas, así que vigila [cuánto pesa la bolsa llena del cajón](/arenas-y-consumibles/peso-real-bolsa-llena-cajon-arenero-inteligente/) para no desfondar bolsas finas al sacarlas."
+    },
+    {
+      "type": "cta",
+      "text": "¿Prefieres ir a lo seguro con bentonita sódica profesional 99,9 % libre de polvo diseñada específicamente para tamices automáticos? Consulta las marcas top en las tarjetas de Amazon de esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La arena aglomerante de Mercadona o Lidl sirve para un Petkit o Litter-Robot?",
+      "a": "Las versiones aglomerantes finas de bentonita pueden funcionar de forma puntual en emergencia, pero muchas unidades económicas sueltan bastante polvo y forman bolas más blandas tras varios días. Si la usas, sube el tiempo de espera a 10-12 minutos y limpia los sensores semanalmente."
+    },
+    {
+      "q": "¿Por qué las arenas grandes tipo 'Scoop Away' o packs de Costco a veces sobrecargan el motor?",
+      "a": "Porque son bentonitas de altísima densidad. Si llenas el tambor hasta la línea MAX con una arena muy pesada, el motor debe mover más de 6 kilos en cada giro. Deja siempre el nivel 1 cm por debajo de la marca MAX."
+    },
+    {
+      "q": "¿Puedo usar arena absorbente clásica (blanca de sepiolita) de supermercado aunque la mezcle con aglomerante?",
+      "a": "No. La sepiolita no aglomera: se empapa de orina, se deshace en migas húmedas que pasan por la rejilla y contamina toda la arena limpia del tambor con olor a amoníaco en un solo día."
+    }
+  ],
+  "related": [
+    "/arenas-y-consumibles/por-que-la-arena-de-bentonita-barata-forma-barro-gris/",
+    "/arenas-y-consumibles/granulometria-ideal-arena-arenero-automatico/",
+    "/arenas-y-consumibles/peligro-polvo-arena-en-sensores-laser-infrarrojos/",
+    "/arenas-y-consumibles/prueba-de-aglomeracion-3-segundos-en-casa/",
+    "/arenas-y-consumibles/peso-real-bolsa-llena-cajon-arenero-inteligente/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/arenas-de-supermercado-compatibles-mercadona-lidl-costco.webp"
+}

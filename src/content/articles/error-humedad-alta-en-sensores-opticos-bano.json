@@ -1,0 +1,127 @@
+{
+  "slug": "error-humedad-alta-en-sensores-opticos-bano",
+  "pillar": "configuracion-y-problemas",
+  "path": "/configuracion-y-problemas/error-humedad-alta-en-sensores-opticos-bano/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "condensacion en sensores arenero inteligente",
+  "title": "Vaho y Condensación en los Sensores del Arenero: Cómo Evitar Falsas Detecciones",
+  "seoTitle": "Vaho y Condensación en los Sensores del Arenero: Cómo Evitar Falsas Detecciones | arenerosinteligentes.com",
+  "metaDescription": "Elimina falsas detecciones y bloqueos por vaho y condensación en los sensores infrarrojos del arenero en el baño: limpieza óptica, ventilación y ubicación.",
+  "excerpt": "Por qué el vapor de la ducha empaña las lentes IR y láser ToF del arenero inteligente causando paradas falsas, y cómo proteger la óptica sin dañar el equipo.",
+  "quickAnswer": "El **vaho y la condensación en los sensores del arenero** empañan las ventanas acrílicas de los emisores **infrarrojos (IR)** y **láser ToF**, dispersando el haz de luz y haciendo creer al robot que **hay un gato dentro** o que el **cajón está lleno**. Para evitarlo, aleja el arenero al menos **1,5 metros de la ducha**, ventila o usa un deshumidificador tras ducharte y limpia las lentes semanalmente con **gamuza de microfibra seca**.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Eye-level 35mm editorial interior photograph: a bright modern bathroom with an open frosted window for ventilation and a clean white smart cat litter box positioned dryly in the corner far away from the glass shower enclosure, crisp natural daylight. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Baño luminoso con ventana abierta y un arenero inteligente seco lejos de la mampara de ducha"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Colocar el arenero automático en el cuarto de baño es una de las ubicaciones más cómodas por espacio y facilidad de limpieza, pero también la que más incidencias provoca en los sensores ópticos cuando hay ducha en la misma estancia. Cada vez que alguien se ducha con agua caliente, la humedad relativa supera el **85-95 %** y se condensa sobre las superficies frías de plástico y vidrio, exactamente igual que ocurre en el espejo del lavabo."
+    },
+    {
+      "type": "h2",
+      "text": "Cómo engaña el vaho a los sensores infrarrojos, láser y de cajón lleno"
+    },
+    {
+      "type": "p",
+      "text": "Cuando una película microscópica de gotitas de agua cubre la ventana del sensor superior o del túnel de residuos, la luz infrarroja o láser rebota prematuramente sobre el propio cristal empañado en lugar de viajar libremente. El resultado son alertas fantasma de *Gato detectado dentro durante 20 minutos*, ciclos abortados a mitad de giro o avisos falsos de depósito lleno. Si ya evaluaste los riesgos de [poner el arenero inteligente en el baño por la humedad del vapor](/hogar-y-ubicacion/poner-el-arenero-inteligente-en-el-bano-humedad-del-vapor/), estos son los síntomas concretos por tipo de sensor:"
+    },
+    {
+      "type": "table",
+      "caption": "Efecto de la condensación ambiental según el tipo de sensor del arenero",
+      "headers": [
+        "Tipo de sensor afectado",
+        "Síntoma tras ducharse",
+        "Solución preventiva"
+      ],
+      "rows": [
+        [
+          "Sensor infrarrojo (IR) de entrada",
+          "El ciclo se pausa constantemente pensando que el gato interrumpe el haz",
+          "Limpiar ventana acrílica en seco y abrir ventana o extractor 15 min"
+        ],
+        [
+          "Láser ToF (OmniSense / entrada)",
+          "Lectura errónea de distancia; marca cajón al 100 % o presencia falsa",
+          "Secar lente con microfibra óptica y alejar de la corriente de vapor"
+        ],
+        [
+          "Sensor óptico de líquido (CatGenie)",
+          "Pitido de error por gota condensada en el prisma",
+          "Revisar nuestra guía de [códigos de error y pitidos del CatGenie](/configuracion-y-problemas/catgenie-codigos-error-pitidos-desague/)"
+        ],
+        [
+          "Placa electrónica / Contactos",
+          "Corrosión lenta y fallos intermitentes de botones capacitivos",
+          "Mantener el equipo lejos de salpicaduras y usar deshumidificador"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Protocolo para limpiar las lentes y proteger el baño del vaho"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Seca las ventanas de los sensores sin productos agresivos",
+          "text": "Nunca uses alcohol fuerte, limpiacristales con amoníaco ni papel de cocina áspero: rayan el policarbonato óptico y agravan la dispersión de luz. Sigue el método correcto en [cómo limpiar las lentes de los sensores sin rayarlas](/limpieza-y-olores/como-limpiar-las-lentes-de-los-sensores-sin-rayarlas/)."
+        },
+        {
+          "name": "Ventila antes de que el aire se enfríe sobre el plástico",
+          "text": "Enciende el extractor del baño o abre la ventana antes de abrir la mampara de la ducha, evitando que la nube de vapor choque directamente contra la boca del arenero."
+        },
+        {
+          "name": "Controla la humedad dentro del cajón de residuos",
+          "text": "El contraste entre la arena tibia y el aire húmedo del baño genera gotas dentro de la bolsa; evita malos olores aplicando los trucos para la [humedad y condensación dentro del cajón de residuos](/limpieza-y-olores/humedad-y-condensacion-dentro-del-cajon-de-residuos-solucion/)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "No apliques sprays antivaho de coche o gafas en el arenero",
+      "text": "Los tratamientos antivaho comerciales contienen tensioactivos y siliconas que pueden resultar irritantes si el gato roza el marco y luego se lame, además de dejar una película grasienta que atrae el polvo fino de la arena aglomerante."
+    },
+    {
+      "type": "h2",
+      "text": "Qué arena resiste mejor un baño húmedo"
+    },
+    {
+      "type": "p",
+      "text": "Además de empañar la óptica, el vapor convierte el polvo de bentonita adherido a la lente en una pasta difícil de quitar y ablanda las arenas vegetales muy higroscópicas. Si tu baño no tiene ventana exterior, revisa qué sustrato aguanta mejor la humedad en nuestra guía sobre [qué arena usar en clima húmedo o ciudad costera](/arenas-y-consumibles/elegir-arena-segun-humedad-clima-ciudad-costera/)."
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas una gamuza de microfibra óptica o un deshumidificador compacto silencioso para el baño de tu arenero? Consulta las opciones recomendadas en las tarjetas de Amazon de esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mi arenero solo da error de sensor por la mañana después de que nos duchemos?",
+      "a": "Es el patrón clásico de condensación por vaho. El aire caliente y saturado de agua de la ducha se condensa sobre la lente fría del sensor infrarrojo o láser, bloqueando la lectura hasta que la habitación se seca y el agua se evapora."
+    },
+    {
+      "q": "¿Un deshumidificador pequeño ayuda realmente a evitar estos errores?",
+      "a": "Sí. Mantener la humedad relativa del baño por debajo del 60 % con un deshumidificador compacto o un buen extractor elimina por completo las falsas detecciones por vaho y alarga la vida útil de la electrónica interna."
+    },
+    {
+      "q": "¿Puede el vaho de la ducha dañar permanentemente el motor o la báscula?",
+      "a": "A largo plazo, la humedad constante por encima del 80 % puede oxidar conectores metálicos y las células de carga de la base. Colocar el arenero en el aseo de cortesía (sin ducha) o mantener una ventilación constante previene cualquier corrosión."
+    }
+  ],
+  "related": [
+    "/hogar-y-ubicacion/poner-el-arenero-inteligente-en-el-bano-humedad-del-vapor/",
+    "/limpieza-y-olores/como-limpiar-las-lentes-de-los-sensores-sin-rayarlas/",
+    "/limpieza-y-olores/humedad-y-condensacion-dentro-del-cajon-de-residuos-solucion/",
+    "/arenas-y-consumibles/elegir-arena-segun-humedad-clima-ciudad-costera/",
+    "/configuracion-y-problemas/catgenie-codigos-error-pitidos-desague/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/error-humedad-alta-en-sensores-opticos-bano.webp"
+}

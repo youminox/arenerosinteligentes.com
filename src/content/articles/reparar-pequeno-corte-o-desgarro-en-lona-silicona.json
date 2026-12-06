@@ -1,0 +1,135 @@
+{
+  "slug": "reparar-pequeno-corte-o-desgarro-en-lona-silicona",
+  "pillar": "repuestos-y-reparacion-diy",
+  "path": "/repuestos-y-reparacion-diy/reparar-pequeno-corte-o-desgarro-en-lona-silicona/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "reparar agujero lona interior arenero",
+  "title": "Pequeño Corte de Uñas en la Lona del Tambor: ¿Se Puede Parchear o Hay que Cambiarla?",
+  "seoTitle": "Pequeño Corte de Uñas en la Lona del Tambor: ¿Se Puede Parchear o Hay que Cambiarla? | arenerosinteligentes.com",
+  "metaDescription": "Aprende cómo reparar un agujero o corte en la lona interior del arenero: cuándo funciona un parche de silicona neutra segura y cuándo cambiar la alfombrilla.",
+  "excerpt": "Criterio práctico para evaluar rasguños felinos en la lona TPE o silicona del tambor, materiales seguros tras curado y límite exacto para evitar filtraciones de orina.",
+  "quickAnswer": "Solo puedes **reparar un agujero en la lona interior del arenero** si se trata de un **corte lineal pequeño (< 1,5 cm)** en la zona plana central, aplicando **silicona neutra 100 % pura** (tipo acuario, sin fungicidas) por la cara inferior y dejando curar 24-48 horas. Si el desgarro está en el **pliegue lateral de unión**, supera los **2 cm** o falta un trozo de goma, debes **cambiar la lona completa** para evitar filtraciones de orina hacia la placa electrónica.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Eye-level 35mm editorial documentary photograph: careful close-up inspection of a clean dark grey silicone inner drum liner resting flat under a bright workbench lamp, showing smooth flexible surface texture. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Inspección cuidadosa de una lona interior oscura limpia bajo luz de lámpara de trabajo"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Muchos gatos tienen la costumbre de escarbar con energía hasta llegar al fondo del tambor para tapar sus deposiciones. Con el paso de los meses, unas uñas afiladas pueden perforar o rasgar la alfombrilla impermeable. Antes de gastar 40 € en un recambio nuevo, conviene valorar si es posible **reparar el agujero de la lona interior del arenero** de forma segura y estanca o si el daño ya compromete la base eléctrica."
+    },
+    {
+      "type": "h2",
+      "text": "Cuándo se puede parchear y cuándo es obligatorio cambiar la lona"
+    },
+    {
+      "type": "p",
+      "text": "El problema de un corte en la lona no es solo estético: cada vez que el gato orina encima, el líquido se cuela por la fisura y queda estancado entre la goma y el plástico del cilindro, generando un olor imposible de quitar y riesgo de [filtración de orina debajo del tambor (causas y solución)](/limpieza-y-olores/filtracion-de-orina-debajo-del-tambor-causas-y-solucion/). Evalúa el desgarro según esta tabla:"
+    },
+    {
+      "type": "table",
+      "caption": "Criterio de decisión: reparación DIY vs sustitución de la lona interior",
+      "headers": [
+        "Tipo de daño",
+        "Ubicación",
+        "Decisión recomendada",
+        "Motivo técnico"
+      ],
+      "rows": [
+        [
+          "Pinchazo o corte fino (< 1,5 cm)",
+          "Centro plano de la lona",
+          "Reparable con silicona neutra",
+          "Poca tensión mecánica; el parche sella por debajo"
+        ],
+        [
+          "Desgarro largo (> 2 cm) o en forma de L",
+          "Cualquier zona",
+          "Cambiar lona completa",
+          "Al flexionar para soltar grumos, la grieta se reabre"
+        ],
+        [
+          "Grieta en el borde o labio de encaje",
+          "Perímetro / pestañas",
+          "Cambiar lona completa",
+          "Sufre tracción constante; el parche se despega rápido"
+        ],
+        [
+          "Goma porosa o acartonada",
+          "Superficie desgastada",
+          "Cambiar lona completa",
+          "Los grumos se pegan y el olor penetra en el material"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo hacer una reparación segura sin tóxicos para el gato"
+    },
+    {
+      "type": "p",
+      "text": "La mayoría de pegamentos de bricolaje o siliconas de baño contienen **antifúngicos tóxicos** y disolventes fuertes. Para que la reparación no irrite las almohadillas del gato ni sea ingerida si escarba, utiliza exclusivamente **silicona neutra pura apta para acuarios** (100 % silicona sin aditivos antimoho). Si ves que el daño no admite parche, consulta nuestra guía sobre [cómo cambiar la lona o alfombrilla interior del tambor](/configuracion-y-problemas/como-cambiar-la-lona-o-alfombrilla-interior-del-tambor/)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Desmonta la lona, lávala y sécala al 100 %",
+          "text": "Saca la alfombrilla del tambor, límpiala con jabón neutro y desengrasa la zona del corte por ambas caras con alcohol isopropílico."
+        },
+        {
+          "name": "Aplica el refuerzo por la cara inferior (oculta)",
+          "text": "Pega un pequeño trozo de goma fina o malla de fibra de vidrio sobre el revés de la lona usando una capa uniforme de silicona neutra de acuario, presionando para juntar los bordes del corte."
+        },
+        {
+          "name": "Sella suavemente la fisura superior y deja curar 48 h",
+          "text": "Rellena la micro-línea superior al ras sin dejar bultos que el gato pueda morder. Espera a que desaparezca por completo el olor a curado (24-48 h) antes de reinstalar."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Por qué falla la cinta americana o el cianocrilato",
+      "text": "La cinta adhesiva se despega con la humedad de la orina en 48 horas, y el pegamento instantáneo crea una costra rígida que se parte en cuanto la lona se curva boca abajo durante el ciclo de limpieza."
+    },
+    {
+      "type": "h2",
+      "text": "Cómo evitar que el gato vuelva a rasgar la lona nueva"
+    },
+    {
+      "type": "p",
+      "text": "Mantén siempre la capa de arena en el nivel recomendado (**entre la marca MIN y MAX**): si hay poca arena, el gato llega enseguida con las uñas al caucho. Además, recortar las puntas de las uñas delanteras cada 3-4 semanas alarga al doble la vida útil de cualquier lona."
+    },
+    {
+      "type": "cta",
+      "text": "¿El desgarro es demasiado grande o prefieres estrenar superficie antiadherente? Revisa las lonas de repuesto originales y la silicona neutra segura en las tarjetas de Amazon integradas en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Sirven los parches de reparación de cámaras de bicicleta?",
+      "a": "Funcionan temporalmente sobre caucho natural, pero en lonas modernas de TPE o silicona el pegamento vulcanizante de bicicleta no agarra bien y suele levantarse por los bordes."
+    },
+    {
+      "q": "¿Es peligroso que mi gato huela la silicona mientras cura?",
+      "a": "Mientras cura, la silicona libera vapores (ácido acético en la acética, alcohol/oxima en la neutra). Por eso debes dejar la lona curando fuera del arenero en un lugar ventilado durante 24-48 horas hasta que sea totalmente inodora."
+    },
+    {
+      "q": "¿Puedo poner un poco más de arena para que no llegue al agujero sin repararlo?",
+      "a": "No. La orina siempre desciende por gravedad hasta el fondo del tambor; si hay un agujero, tarde o temprano se filtrará hacia el plástico inferior."
+    }
+  ],
+  "related": [
+    "/configuracion-y-problemas/como-cambiar-la-lona-o-alfombrilla-interior-del-tambor/",
+    "/limpieza-y-olores/filtracion-de-orina-debajo-del-tambor-causas-y-solucion/",
+    "/repuestos-y-reparacion-diy/mejores-repuestos-lona-y-rejillas-arenero-amazon/",
+    "/repuestos-y-reparacion-diy/como-limpiar-contactos-metalicos-oxidados-por-orina/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/reparar-pequeno-corte-o-desgarro-en-lona-silicona.webp"
+}

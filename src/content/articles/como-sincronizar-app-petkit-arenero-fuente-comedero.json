@@ -1,0 +1,130 @@
+{
+  "slug": "como-sincronizar-app-petkit-arenero-fuente-comedero",
+  "pillar": "ecosistema-smart-pet",
+  "path": "/ecosistema-smart-pet/como-sincronizar-app-petkit-arenero-fuente-comedero/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "sincronizar app Petkit dispositivos",
+  "title": "Cómo Vincular tu Arenero, Fuente y Comedero en la App PETKIT Bajo el Mismo Gato",
+  "seoTitle": "Cómo Vincular tu Arenero, Fuente y Comedero en la App PETKIT Bajo el Mismo Gato | arenerosinteligentes.com",
+  "metaDescription": "Guía paso a paso para agrupar tu arenero, fuente y comedero en la App PETKIT bajo un mismo hogar y perfil de mascota, con puente Bluetooth-WiFi y familia.",
+  "excerpt": "Aprende a configurar correctamente la App PETKIT para que Pura Max 2, Eversweet y YumShare compartan el perfil de tu gato, puente WiFi y estadísticas unificadas.",
+  "quickAnswer": "Para vincular todos tus dispositivos en la **App PETKIT**, primero crea un único **Hogar y perfil de mascota** (con el peso real del gato), añade primero el equipo con **WiFi 2.4 GHz** (como **Pura Max 2** o **YumShare**) para que actúe como dispositivo maestro y luego enlaza la fuente **Eversweet** dentro del mismo hogar asignando cada aparato a la tarjeta del gato.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Clean overhead photorealistic view of a smartphone on a bright modern desk showing three sleek pet device icons neatly linked together in a unified smart home dashboard alongside a healthy cat resting nearby, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Smartphone mostrando tres dispositivos para gatos vinculados en armonía dentro de la misma aplicación"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Comprar varios dispositivos inteligentes de una misma marca no sirve de mucho si cada uno aparece en una pantalla aislada o si la fuente Bluetooth no logra enviar avisos cuando sales de casa. El objetivo de [sincronizar arenero, comedero y fuente en una sola App](/tecnologia-smart-pet/ecosistema-smart-pet-sincronizar-arenero-comedero-y-fuente-en-una-app/) es conseguir que los datos de alimentación, hidratación y eliminación confluyan en la **tarjeta de salud de tu gato**."
+    },
+    {
+      "type": "h2",
+      "text": "Orden correcto de emparejamiento: primero WiFi, después Bluetooth"
+    },
+    {
+      "type": "p",
+      "text": "Un detalle que pasa desapercibido es que muchas fuentes PETKIT (como **Eversweet Solo 2** o **Eversweet Max**) solo llevan radio **Bluetooth** para ahorrar energía. Para que puedas ver si falta agua o cuántas veces bebió tu gato desde la oficina, necesitan conectarse a través de un **dispositivo maestro con WiFi** (como un [PETKIT Pura Max 2](/resenas-areneros/petkit-pura-max-2/), un **Purobot** o un comedero **YumShare**) situado a menos de **5-8 metros** sin muros gruesos de hormigón de por medio."
+    },
+    {
+      "type": "table",
+      "caption": "Rol de cada dispositivo PETKIT dentro de la red doméstica unificada",
+      "headers": [
+        "Dispositivo PETKIT",
+        "Conectividad nativa",
+        "Función en el ecosistema",
+        "Distancia recomendada al router / hub"
+      ],
+      "rows": [
+        [
+          "Pura Max 2 / Purobot Ultra",
+          "WiFi 2.4 GHz + Bluetooth",
+          "Dispositivo maestro + báscula de referencia",
+          "Señal WiFi > -65 dBm"
+        ],
+        [
+          "YumShare / Fresh Element Solo",
+          "WiFi 2.4 GHz + Bluetooth",
+          "Dispositivo maestro + control de raciones",
+          "Señal WiFi > -65 dBm"
+        ],
+        [
+          "Eversweet Max / Solo 2",
+          "Bluetooth BLE",
+          "Nodo secundario (se enlaza al maestro WiFi)",
+          "A menos de 5-8 m del arenero o comedero"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo evitar perfiles duplicados y errores al compartir la cuenta"
+    },
+    {
+      "type": "p",
+      "text": "El fallo más común en casas con dos personas es que cada miembro crea su propia cuenta PETKIT y añade un dispositivo distinto en cada móvil. En lugar de eso, toda la casa debe colgar de **una cuenta principal** (un único «Hogar») desde la cual invitas al resto de miembros siguiendo el método de [cómo compartir el arenero inteligente con otro móvil de la familia](/configuracion-y-problemas/como-compartir-el-arenero-inteligente-con-otro-movil-de-la-familia/)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Usa el peso exacto del gato al crear su ficha",
+      "text": "Introduce en el perfil de mascota el peso real medido en la última visita veterinaria (con un decimal, por ejemplo **4.3 kg**). La App PETKIT utiliza ese valor inicial para asociar automáticamente las primeras visitas del arenero al gato correcto y calcular la recomendación diaria de croquetas en el comedero."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Crear el Hogar y la ficha completa del gato",
+          "text": "En la pestaña principal de la App PETKIT, registra nombre, fecha de nacimiento, estado de esterilización y peso exacto de cada gato."
+        },
+        {
+          "name": "Añadir primero el arenero y el comedero en WiFi 2.4 GHz",
+          "text": "Activa Bluetooth y ubicación en el móvil, vincula los equipos WiFi y asigna el perfil del gato en los ajustes de cada dispositivo."
+        },
+        {
+          "name": "Enlazar la fuente y activar la función de enlace maestro",
+          "text": "Añade la fuente Eversweet, entra en su menú de ajustes > Dispositivo asociado (Master Device) y selecciona el arenero o comedero más cercano."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Qué revisar si un dispositivo aparece desconectado dentro de la App"
+    },
+    {
+      "type": "p",
+      "text": "Si la fuente deja de reportar en remoto, comprueba que no hayas apagado por accidente el arenero o comedero que hace de puente, y verifica que ambos comparten la misma región de servidor en la cuenta PETKIT (por ejemplo, España/Europa)."
+    },
+    {
+      "type": "cta",
+      "text": "Explora nuestras reseñas de dispositivos compatibles del ecosistema PETKIT para completar tu hogar inteligente felino."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo vincular un dispositivo PETKIT comprado en otro país en la misma App?",
+      "a": "Ten precaución con las versiones regionales (por ejemplo unidades chinas frente a europeas): a menudo están bloqueadas por servidor regional y no aparecen en la misma cuenta europea."
+    },
+    {
+      "q": "¿Cuántos gatos puedo asociar a los dispositivos dentro de la misma App?",
+      "a": "Puedes crear múltiples perfiles de gato dentro de un mismo Hogar. Para que el arenero los distinga por peso sin errores, conviene que haya al menos 300-400 g de diferencia entre ellos (o usar Purobot Ultra con reconocimiento facial IA)."
+    },
+    {
+      "q": "¿Es necesario mantener el Bluetooth del móvil encendido siempre?",
+      "a": "Solo durante la configuración inicial o si no tienes ningún dispositivo WiFi que actúe de puente para la fuente. Con un Pura Max 2 o YumShare en casa, la nube se actualiza sin tu móvil cerca."
+    }
+  ],
+  "related": [
+    "/tecnologia-smart-pet/ecosistema-smart-pet-sincronizar-arenero-comedero-y-fuente-en-una-app/",
+    "/resenas-areneros/petkit-pura-max-2/",
+    "/configuracion-y-problemas/como-compartir-el-arenero-inteligente-con-otro-movil-de-la-familia/",
+    "/ecosistema-smart-pet/petkit-eversweet-max-fuente-resena/",
+    "/ecosistema-smart-pet/petkit-yumshare-dual-hopper-comedero-resena/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-sincronizar-app-petkit-arenero-fuente-comedero.webp"
+}

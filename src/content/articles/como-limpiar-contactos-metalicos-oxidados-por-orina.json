@@ -1,0 +1,129 @@
+{
+  "slug": "como-limpiar-contactos-metalicos-oxidados-por-orina",
+  "pillar": "repuestos-y-reparacion-diy",
+  "path": "/repuestos-y-reparacion-diy/como-limpiar-contactos-metalicos-oxidados-por-orina/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "limpiar contactos oxidados arenero automatico",
+  "title": "Cómo Limpiar Contactos Metálicos Sulfatados u Oxidados en la Base del Arenero",
+  "seoTitle": "Cómo Limpiar Contactos Metálicos Sulfatados u Oxidados en la Base del Arenero | arenerosinteligentes.com",
+  "metaDescription": "Aprende a limpiar contactos oxidados o sulfatados por orina en el arenero automático usando alcohol isopropílico al 99 % y recuperando los pines dorados.",
+  "excerpt": "Guía electrónica práctica para eliminar la sulfatación verdosa o blanca en pines de presión, conectores del desodorizador y tapas magnéticas sin dañar el baño de oro.",
+  "quickAnswer": "Para **limpiar contactos oxidados en un arenero automático**, desenchufa el equipo y frota suavemente los pines metálicos con un bastoncillo empapado en **alcohol isopropílico al 99 %** o **limpiador de contactos eléctricos de residuo cero**. Si existe costra verdosa por electrólisis con orina, neutralízala primero con un toque mínimo de vinagre blanco y aclara de inmediato con alcohol isopropílico; **nunca uses lija gruesa**, ya que arrancaría el baño de oro protector.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Eye-level 35mm macro documentary photograph: clean cotton swab gently cleaning tiny gold-plated spring-loaded contact pins recessed in a white plastic housing on a smart pet litter box base. Crisp studio lighting, sharp metallic detail. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Bastoncillo de algodón limpiando unos pequeños pines dorados de contacto eléctrico en carcasa blanca"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Muchos módulos desmontables del arenero inteligente —como el cabezal pulverizador de **PETKIT**, los sensores de la tapa superior o los conectores de la base en **Litter-Robot**— se comunican mediante pequeños **pines metálicos retráctiles (pogo pins)** o láminas de latón. Basta una gota de condensación o una salpicadura de orina con 12V presentes para que aparezca una costra blanca o verdosa por **sulfatación electrolítica**. Aprender a **limpiar contactos oxidados en un arenero automático** devuelve la conductividad en cinco minutos y evita falsas alarmas."
+    },
+    {
+      "type": "h2",
+      "text": "Síntomas típicos de un pin sulfatado en tu arenero"
+    },
+    {
+      "type": "p",
+      "text": "Cuando la resistencia eléctrica entre dos contactos sube por suciedad u óxido, la placa base interpreta que el accesorio ha sido retirado. Esto explica fallos muy frecuentes como [qué hacer si el desodorizador automático no pulveriza](/configuracion-y-problemas/que-hacer-si-el-desodorizador-automatico-no-pulveriza/) o el molesto [error de tapa o cilindro no instalado (sensor magnético o contacto)](/configuracion-y-problemas/error-tapa-o-cilindro-no-instalado-sensor-magnetico/)."
+    },
+    {
+      "type": "table",
+      "caption": "Guía de limpieza según el tipo de suciedad en los contactos metálicos",
+      "headers": [
+        "Aspecto del contacto",
+        "Causa",
+        "Producto recomendado",
+        "Qué evitar siempre"
+      ],
+      "rows": [
+        [
+          "Película gris mate o polvo fino",
+          "Polvo de bentonita y grasa ambiental",
+          "Alcohol isopropílico 99 % + bastoncillo",
+          "Agua del grifo o toallitas húmedas de bebé"
+        ],
+        [
+          "Costra azulada o verdosa (cobre oxidado)",
+          "Orina + humedad + corriente 5V/12V",
+          "Micro-gota de vinagre/limón + aclarado inmediato con alcohol 99 %",
+          "Dejar ácidos sin aclarar (siguen corroyendo)"
+        ],
+        [
+          "Pin retráctil (pogo pin) hundido y atascado",
+          "Resto seco dentro del muelle interior",
+          "Spray limpiacontactos residuo cero + presionar suavemente 10 veces",
+          "Aceite 3-en-1 o WD-40 clásico (aíslan y pegan polvo)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Procedimiento seguro paso a paso"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Desconecta el transformador de la pared",
+          "text": "Nunca limpies pines expuestos con tensión; un bastoncillo húmedo podría puentearte +12V con masa o señal de datos."
+        },
+        {
+          "name": "Limpia ambas caras del conector",
+          "text": "Humedece un bastoncillo de algodón (sin que gotee) en **alcohol isopropílico al 99 %** y frota tanto los pines con muelle de la base como las placas planas de la tapa o módulo."
+        },
+        {
+          "name": "Desbloquea los pines retráctiles",
+          "text": "Si un pin dorado no sobresale igual que sus vecinos, pulsa suavemente su punta con un palillo de madera tras aplicar spray limpiacontactos hasta que recupere el rebote del muelle."
+        },
+        {
+          "name": "Espera 3 minutos de evaporación completa",
+          "text": "El alcohol al 99 % y los limpiadores electrónicos se evaporan sin dejar humedad conductora. Vuelve a encajar el módulo y conecta la corriente."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "No uses papel de lija ni estropajo metálico",
+      "text": "Los pines dorados tienen un recubrimiento de micras de oro o níquel precisamente para resistir la corrosión. Si los rascas con lija o cuchilla dejarás el cobre crudo al aire y se volverán a oxidar en menos de dos semanas."
+    },
+    {
+      "type": "h2",
+      "text": "Prevenir nuevas oxidaciones desde la raíz"
+    },
+    {
+      "type": "p",
+      "text": "Si encontraste óxido verdoso en la base, significa que llegó líquido a una zona que debería estar seca. Revisa de inmediato la estanqueidad del tambor siguiendo nuestra guía sobre [filtración de orina debajo del tambor (causas y solución)](/limpieza-y-olores/filtracion-de-orina-debajo-del-tambor-causas-y-solucion/) y asegúrate de secar al 100 % las piezas tras cada lavado mensual antes de montarlas."
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas limpiador de contactos eléctricos de evaporación rápida, alcohol isopropílico al 99 % y bastoncillos de precisión? Revisa los kits recomendados en las tarjetas de Amazon integradas en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Sirve el alcohol sanitario de 70° o 96° de farmacia para limpiar los pines?",
+      "a": "Es mejor evitar el de 70° porque contiene un 30 % de agua y aditivos (cloruro de benzalconio) que dejan residuo y oxidan el metal. Si no tienes alcohol isopropílico al 99 %, el de 96° puro puede servir en una emergencia secando muy bien después."
+    },
+    {
+      "q": "¿Puedo usar una goma de borrar de lápiz sobre las placas planas?",
+      "a": "Sí, una goma de borrar blanca suave funciona sorprendentemente bien para pulir contactos planos ligeramente oscurecidos sin arrancar el baño metálico, siempre que luego retires las virutas y limpies con alcohol."
+    },
+    {
+      "q": "¿Qué hago si el pin dorado se ha partido o hundido para siempre?",
+      "a": "Si el muelle interno se rompió por corrosión, puedes comprar una placa de pines de repuesto o puentear temporalmente la altura con una microgota de estaño si tienes experiencia, aunque lo más limpio es sustituir el conector."
+    }
+  ],
+  "related": [
+    "/configuracion-y-problemas/que-hacer-si-el-desodorizador-automatico-no-pulveriza/",
+    "/configuracion-y-problemas/error-tapa-o-cilindro-no-instalado-sensor-magnetico/",
+    "/limpieza-y-olores/filtracion-de-orina-debajo-del-tambor-causas-y-solucion/",
+    "/repuestos-y-reparacion-diy/reparar-pequeno-corte-o-desgarro-en-lona-silicona/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-limpiar-contactos-metalicos-oxidados-por-orina.webp"
+}

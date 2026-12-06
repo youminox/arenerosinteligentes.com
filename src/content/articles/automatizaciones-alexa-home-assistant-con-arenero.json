@@ -1,0 +1,141 @@
+{
+  "slug": "automatizaciones-alexa-home-assistant-con-arenero",
+  "pillar": "ecosistema-smart-pet",
+  "path": "/ecosistema-smart-pet/automatizaciones-alexa-home-assistant-con-arenero/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "automatizaciones home assistant arenero inteligente",
+  "title": "Domótica Felina: 5 Automatizaciones Útiles con Home Assistant, Alexa y tu Arenero",
+  "seoTitle": "Domótica Felina: 5 Automatizaciones Útiles con Home Assistant, Alexa y tu Arenero | arenerosinteligentes.com",
+  "metaDescription": "5 automatizaciones prácticas con Home Assistant, Alexa y enchufes medidores para activar el purificador HEPA, extractor o avisos tras cada uso del arenero.",
+  "excerpt": "Cómo conectar tu arenero inteligente a Home Assistant o Alexa (nativamente o por consumo eléctrico) para automatizar ventilación, luces nocturnas y recordatorios.",
+  "quickAnswer": "Con **Home Assistant** o **Alexa** puedes automatizar la higiene felina usando **disparadores nativos** (integraciones de PETKIT, Litter-Robot o Tuya) o un **enchufe con medidor de potencia**: cuando el robot pasa de 2 W a >10 W (ciclo activo), enciendes el **purificador HEPA al máximo durante 10 minutos**, activas el extractor del baño y envías avisos si el cajón supera el 90 %.",
+  "readingMinutes": 9,
+  "image": {
+    "prompt": "Sleek wall-mounted smart home tablet displaying clean minimalist automation tiles in a bright modern hallway next to a smart air purifier and a white automatic cat litter box, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Panel domótico en tablet de pared controlando la ventilación automática de la zona del arenero"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "La verdadera magia del hogar conectado aparece cuando tus dispositivos dejan de ser islas y colaboran entre sí. Si ya diste el primer paso aprendiendo [cómo integrar tu arenero inteligente con Alexa o Google Home](/configuracion-y-problemas/como-integrar-tu-arenero-inteligente-con-alexa-o-google-home/), llevar esa lógica a **Home Assistant** —o a rutinas avanzadas con enchufes medidores— te permite eliminar olores en tiempo real sin tocar el móvil."
+    },
+    {
+      "type": "h2",
+      "text": "El truco universal: automatizar sin depender de la nube del fabricante"
+    },
+    {
+      "type": "p",
+      "text": "No todos los areneros ofrecen una integración oficial abierta para domótica. Sin embargo, **cualquier arenero automático del mercado** puede disparar automatizaciones si lo conectas a un enchufe inteligente con medidor de vatios (como **Shelly Plug S** o **Tapo P110**): en reposo consume **1-2 W**, pero en cuanto el tambor empieza a girar sube a **12-25 W**. Ese salto de potencia es el disparador local más fiable que existe."
+    },
+    {
+      "type": "table",
+      "caption": "5 automatizaciones prácticas de domótica felina y cómo configurarlas",
+      "headers": [
+        "Automatización",
+        "Disparador (Trigger)",
+        "Acción domótica",
+        "Beneficio real en casa"
+      ],
+      "rows": [
+        [
+          "1. Purificador HEPA turbo post-visita",
+          "Ciclo iniciado o consumo > 10 W",
+          "Subir purificador a modo Turbo 8 min y volver a Auto",
+          "Captura polvo y compuestos volátiles al instante"
+        ],
+        [
+          "2. Extractor de baño silencioso",
+          "Fin de ciclo de limpieza",
+          "Encender extractor 10 min (solo de 08:00 a 23:00)",
+          "Renueva el aire sin ruido nocturno"
+        ],
+        [
+          "3. Luz guía nocturna tenue",
+          "Sensor de movimiento PIR junto al robot",
+          "Encender tira LED cálida al 10 % durante 2 min",
+          "Ayuda a gatos senior con pérdida visual"
+        ],
+        [
+          "4. Aviso de cajón lleno en altavoz",
+          "Estado de papelera >= 90 % en Home Assistant",
+          "Anuncio TTS en Alexa/Google al llegar a casa",
+          "Evita olvidar el cambio de bolsa"
+        ],
+        [
+          "5. Alerta de ausencia prolongada",
+          "0 visitas registradas en > 24 h",
+          "Notificación crítica al móvil",
+          "Detecta obstrucción o gato encerrado en otra sala"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Por qué combinar estas reglas con purificación HEPA y sensores de aire"
+    },
+    {
+      "type": "p",
+      "text": "Subir la velocidad del purificador justo cuando el tambor gira —momento en que se remueve la arena y se abre la compuerta del cajón— multiplica su eficacia sin tener que soportar ruido de ventilador todo el día. Puedes comprobar en nuestro análisis si [un purificador de aire HEPA junto al arenero inteligente funciona](/limpieza-y-olores/purificador-de-aire-hepa-junto-al-arenero-inteligente-funciona/) y cómo medir los picos reales con [sensores de amoníaco y COV en areneros inteligentes](/tecnologia-smart-pet/sensores-de-amoníaco-y-cov-calidad-del-aire-en-areneros-inteligentes/)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Añade siempre una condición horaria de descanso",
+      "text": "Si automatizas extractores de baño, altavoces con avisos de voz o purificadores en modo Turbo, añade una condición para que **no se activen entre las 23:30 y las 07:30** (o pasen a modo silencio nocturno). Así mantienes la automatización sin despertarte a medianoche."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Elegir el método de lectura (integración o enchufe W)",
+          "text": "Instala la integración de tu marca en Home Assistant (PETKIT, Litter-Robot, Tuya) o conecta un enchufe Shelly/Tapo con lectura de potencia."
+        },
+        {
+          "name": "Definir el disparador con histéresis de 10 segundos",
+          "text": "Configura la regla para que se dispare cuando el consumo supere los 10 W durante al menos 10 segundos seguidos (evita falsos disparos por picos)."
+        },
+        {
+          "name": "Probar el temporizador de apagado automático",
+          "text": "Asegúrate de incluir la acción de retorno (volver el purificador a modo automático o apagar el extractor tras 8-10 minutos)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Errores habituales al automatizar el arenero con domótica"
+    },
+    {
+      "type": "p",
+      "text": "Evita crear bucles que lancen ciclos automáticos consecutivos si el sensor de peso rebota, y nunca vincules la desconexión del enchufe a rutinas de «apagar todo al salir de casa» o dejarás el robot inoperativo justo cuando más lo necesitas."
+    },
+    {
+      "type": "cta",
+      "text": "Empieza por un enchufe inteligente compatible con Home Assistant y Alexa para crear tu primera rutina automática de ventilación hoy mismo."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo lanzar un ciclo de limpieza del arenero con la voz desde Alexa?",
+      "a": "Depende de la marca: modelos con Skill oficial o integración Tuya/Smart Life permiten decir «Alexa, limpia el arenero», mientras que otros solo exponen lecturas o requieren Home Assistant como puente."
+    },
+    {
+      "q": "¿Es seguro automatizar que el arenero gire desde Home Assistant?",
+      "a": "Sí, porque los sensores infrarrojos y de peso locales del propio arenero siguen teniendo prioridad de hardware y detendrán el tambor si el gato entra, aunque el comando venga de domótica."
+    },
+    {
+      "q": "¿Qué protocolo es mejor para un sensor de presencia junto al arenero?",
+      "a": "Un sensor Zigbee de movimiento o presencia mmWave (como Aqara) responde en menos de medio segundo y su pila dura más de un año."
+    }
+  ],
+  "related": [
+    "/configuracion-y-problemas/como-integrar-tu-arenero-inteligente-con-alexa-o-google-home/",
+    "/limpieza-y-olores/purificador-de-aire-hepa-junto-al-arenero-inteligente-funciona/",
+    "/tecnologia-smart-pet/sensores-de-amoníaco-y-cov-calidad-del-aire-en-areneros-inteligentes/",
+    "/ecosistema-smart-pet/mejores-enchufes-inteligentes-con-medidor-para-mascotas/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/automatizaciones-alexa-home-assistant-con-arenero.webp"
+}

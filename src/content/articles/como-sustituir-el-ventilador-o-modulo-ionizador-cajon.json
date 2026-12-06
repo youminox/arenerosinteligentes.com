@@ -1,0 +1,121 @@
+{
+  "slug": "como-sustituir-el-ventilador-o-modulo-ionizador-cajon",
+  "pillar": "repuestos-y-reparacion-diy",
+  "path": "/repuestos-y-reparacion-diy/como-sustituir-el-ventilador-o-modulo-ionizador-cajon/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "ventilador modulo desodorizador arenero no gira",
+  "title": "El Extractor o Módulo Desodorizante del Cajón No Suena: Limpieza de Pelusa y Recambio",
+  "seoTitle": "El Extractor o Módulo Desodorizante del Cajón No Suena: Limpieza de Pelusa y Recambio | arenerosinteligentes.com",
+  "metaDescription": "¿El ventilador del módulo desodorizador del arenero no gira? Aprende a limpiar pelusa y pelo en las aspas de 5V y cuándo sustituir el módulo extractor.",
+  "excerpt": "Diagnóstico y limpieza de microventiladores de 5V/12V e ionizadores integrados en cajones de residuos, prevención de atascos por pelo felino y reemplazo USB o por conector.",
+  "quickAnswer": "Cuando el **ventilador del módulo desodorizador del arenero no gira** o emite un zumbido vibrante, en el 80 % de los casos se debe a **pelos de gato enrollados en el eje** y polvo de arena apelmazado en las aspas. Desmonta la rejilla protectora, retira la pelusa con pinzas de precisión y limpia con **aire comprimido**; si tras liberar el rotor sigue muerto al recibir **5V**, sustituye el ventilador axial estándar (habitualmente de **40x40 mm o 50x50 mm**).",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Eye-level 35mm macro documentary photograph: compact square white 5V brushless cooling fan module from a smart cat litter drawer, spotless and completely free of cat hair and dust around its clean ventilation grille on a light surface. Crisp studio daylight. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Pequeño módulo ventilador cuadrado limpio sin pelo de gato en sus rejillas de ventilación"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Muchos areneros inteligentes incorporan un pequeño extractor de aire o módulo purificador activo (iónico o con filtro de carbón forzado) detrás del cajón de residuos para generar presión negativa y evitar escapes de amoníaco. Al funcionar de forma continua en una zona llena de pelo y polvo mineral, es habitual que el **ventilador del módulo desodorizador del arenero no gire** pasados unos meses, haciendo que el olor vuelva a notarse en la habitación."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué se bloquea el ventilador del cajón"
+    },
+    {
+      "type": "p",
+      "text": "A diferencia de un ventilador de ordenador, este microextractor de **5V o 12V** aspira directamente partículas húmedas de amoníaco y polvo finísimo de bentonita. Esa mezcla se adhiere al borde de las aspas desequilibrando el rotor y enrollando pelos en el buje central. Para entender cómo gestiona la máquina la calidad del aire, consulta nuestro análisis sobre [sensores de amoníaco y COV y calidad del aire en areneros inteligentes](/tecnologia-smart-pet/sensores-de-amoníaco-y-cov-calidad-del-aire-en-areneros-inteligentes/) y cómo reducir el [olor al abrir la compuerta durante el giro](/limpieza-y-olores/olor-al-abrir-la-compuerta-durante-el-giro-como-reducirlo/)."
+    },
+    {
+      "type": "table",
+      "caption": "Diagnóstico de fallos en módulos extractores y desodorizadores activos",
+      "headers": [
+        "Síntoma del módulo",
+        "Causa más frecuente",
+        "Solución DIY"
+      ],
+      "rows": [
+        [
+          "Zumbido vibrante o ronroneo fuerte",
+          "Aspas sucias o pelo enrollado que desequilibra el eje",
+          "Desmontar, limpiar aspas con bastoncillo y aire comprimido"
+        ],
+        [
+          "No gira pero el LED de encendido luce",
+          "Rotor clavado por suciedad o bobina quemada por bloqueo",
+          "Limpiar eje; si no arranca al darle un toque, cambiar ventilador"
+        ],
+        [
+          "No enciende ni LED ni ventilador",
+          "Batería descargada (módulos USB) o fallo de alimentación 5V",
+          "Cargar por USB-C o revisar conector en placa"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Limpieza profunda de aspas y rejilla paso a paso"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Extrae el módulo del compartimento trasero o tapa",
+          "text": "Desconecta el arenero o apaga el módulo independiente. Retira los 2 o 4 tornillos pequeños que sujetan la rejilla plástica protectora."
+        },
+        {
+          "name": "Sujeta las aspas antes de soplar aire comprimido",
+          "text": "Muy importante: sujeta el rotor con un dedo mientras aplicas ráfagas cortas de **aire comprimido**. Si dejas que el aire haga girar el ventilador a velocidades extremas, puedes dañar los rodamientos o inducir corriente inversa hacia la placa."
+        },
+        {
+          "name": "Retira el pelo del eje con pinzas finas",
+          "text": "Pasa unas pinzas de depilar por debajo del centro del rotor para sacar el anillo de pelos ocultos y limpia las palas con un bastoncillo ligeramente humedecido en alcohol."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Cómo elegir un ventilador de repuesto si el motor murió",
+      "text": "Si tras limpiarlo el ventilador sigue sin girar, lee la etiqueta trasera del propio ventilador: indicará su tamaño exacto (ej. **4010 = 40x40x10 mm** o **5015**), su voltaje (**5V o 12V**) y su conector (**JST 2 pines**). Puedes comprar un reemplazo silencioso de doble rodamiento de bolas en Amazon por menos de 10 €."
+    },
+    {
+      "type": "h2",
+      "text": "Cuándo complementar con módulos USB independientes"
+    },
+    {
+      "type": "p",
+      "text": "Si tu modelo de arenero no tiene extractor de fábrica o su módulo propietario está descatalogado, puedes colocar un pequeño purificador recargable por USB o reforzar la filtración pasiva revisando nuestra selección de los [mejores desodorizadores y filtros de carbón para arenero](/mejores-areneros/mejores-desodorizadores-y-filtros-carbon-arenero/)."
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas botes de aire comprimido para limpieza electrónica o módulos desodorizadores USB compatibles? Consulta las opciones disponibles en las tarjetas de Amazon integradas en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Es seguro usar un módulo ionizador dentro del cajón del arenero?",
+      "a": "Solo si está certificado como «libre de ozono» (Zero Ozone). Los generadores de iones negativos puros neutralizan partículas sin emitir ozono irritante, a diferencia de los ozonizadores clásicos que deben evitarse cerca de gatos."
+    },
+    {
+      "q": "¿Puedo poner aceite en el eje del ventilador si hace ruido al girar?",
+      "a": "Si el ventilador es de casquillo (sleeve bearing) y suena seco, puedes levantar la pegatina trasera y aplicar una microgota de aceite de silicona o máquina de coser, volviendo a tapar con cinta; nunca uses aceite por fuera sobre las aspas."
+    },
+    {
+      "q": "¿Cada cuánto conviene limpiar la rejilla del extractor?",
+      "a": "Cada 2 o 3 meses en hogares con gatos de pelo largo, aprovechando la limpieza general del cajón de residuos."
+    }
+  ],
+  "related": [
+    "/tecnologia-smart-pet/sensores-de-amoníaco-y-cov-calidad-del-aire-en-areneros-inteligentes/",
+    "/limpieza-y-olores/olor-al-abrir-la-compuerta-durante-el-giro-como-reducirlo/",
+    "/mejores-areneros/mejores-desodorizadores-y-filtros-carbon-arenero/",
+    "/repuestos-y-reparacion-diy/como-limpiar-contactos-metalicos-oxidados-por-orina/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-sustituir-el-ventilador-o-modulo-ionizador-cajon.webp"
+}

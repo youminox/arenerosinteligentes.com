@@ -1,0 +1,120 @@
+{
+  "slug": "repuestos-filtros-y-tiras-sellado-litter-robot-petkit",
+  "pillar": "repuestos-y-reparacion-diy",
+  "path": "/repuestos-y-reparacion-diy/repuestos-filtros-y-tiras-sellado-litter-robot-petkit/",
+  "isPillar": false,
+  "isTransactional": true,
+  "llmAuthored": true,
+  "primaryKeyword": "tiras sellado repuesto litter robot petkit",
+  "title": "Kits de Tiras de Sellado y Escobillas Anti-Olor para Litter-Robot, Petkit y Catlink",
+  "seoTitle": "Kits de Tiras de Sellado y Escobillas Anti-Olor para Litter-Robot, Petkit y Catlink | arenerosinteligentes.com",
+  "metaDescription": "Compra kits de tiras de sellado, felpa antifugas y filtros anti-olor de repuesto para Litter-Robot, Petkit y Catlink. Medidas exactas y montaje fácil.",
+  "excerpt": "Guía de compra de tiras de felpa autoadhesiva, labios de silicona y filtros de carbón para devolver la estanqueidad anti-olor al tambor y cajón de tu arenero.",
+  "quickAnswer": "Los kits de **tiras de sellado de repuesto para Litter-Robot, Petkit y Catlink** devuelven el cierre hermético entre el globo giratorio y el cajón de residuos, bloqueando la salida de amoníaco y evitando que caiga arena fina a la base. Al comprar en Amazon, verifica el **grosor de la felpa (normalmente 5-7 mm)** y la calidad del **adhesivo 3M** para que no se despegue con la humedad.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Eye-level 35mm editorial documentary photograph: neat rolls of grey felt brush sealing strips and white silicone gasket seals arranged beside clean stainless steel scissors on a bright white workbench. Crisp daylight, studio product composition. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Rollos de tiras de sellado de felpa gris y silicona junto a una tijera limpia sobre mesa de trabajo"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Si tu arenero inteligente empezó siendo completamente inodoro y, tras un año de funcionamiento, notas olor a amoníaco alrededor de la base o polvo de bentonita bajo el globo, la culpa rara vez es del motor. El desgaste invisible ocurre en las **tiras de sellado de repuesto para Litter-Robot, Petkit y Catlink**: las escobillas de felpa se aplastan y los labios de silicona pierden elasticidad, dejando rendijas de 2 o 3 milímetros por donde escapan los gases del cajón."
+    },
+    {
+      "type": "h2",
+      "text": "Qué función cumple cada junta y cuándo toca reemplazarla"
+    },
+    {
+      "type": "p",
+      "text": "Cada arquitectura de tambor utiliza un sistema de estanqueidad distinto. En modelos de globo abierto superior como **Litter-Robot 3 y 4**, cuatro tiras de felpa (seal strips) rodean el hueco de caída de residuos y limpian el borde del globo en cada giro. En **PETKIT** o **CATLINK**, predominan los labios de silicona y juntas perimetrales en la trampilla del cajón. Puedes consultar el cuidado preventivo en nuestra guía de [mantenimiento de las tiras de sellado y felpa antifugas](/limpieza-y-olores/mantenimiento-de-las-tiras-de-sellado-y-felpa-antifugas/)."
+    },
+    {
+      "type": "table",
+      "caption": "Especificaciones de tiras de sellado y filtros por familia de arenero",
+      "headers": [
+        "Equipo",
+        "Tipo de junta / escobilla",
+        "Vida útil media",
+        "Síntoma claro de recambio"
+      ],
+      "rows": [
+        [
+          "Whisker Litter-Robot 4 / 3",
+          "Tiras de felpa densa (seal strips) + filtro de carbón",
+          "9 - 12 meses",
+          "Felpa despegada o aplastada; arena fina en el engranaje"
+        ],
+        [
+          "PETKIT Pura Max / Pura Max 2",
+          "Labio de sellado de silicona + junta de puerta N50",
+          "12 - 18 meses",
+          "Olor persistente con cajón cerrado o roces al girar"
+        ],
+        [
+          "CATLINK Scooper Pro-X / Young",
+          "Junta perimetral de goma espuma + filtro carbón",
+          "12 meses",
+          "Escape de polvo durante el ciclo de vaciado"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo elegir un kit compatible de calidad en Amazon"
+    },
+    {
+      "type": "p",
+      "text": "En Amazon encontrarás tanto packs oficiales de la marca como rollos de burlete de felpa técnica recortables a medida. Ten en cuenta que una junta demasiado gruesa o rígida aumenta la fricción contra el cilindro y puede disparar falsas alertas de sobrecarga del motor. Además, si sospechas que ya ha caído líquido por una junta rota, revisa las [causas y solución de la filtración de orina debajo del tambor](/limpieza-y-olores/filtracion-de-orina-debajo-del-tambor-causas-y-solucion/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Adhesivo acrílico de alta adherencia (tipo 3M VHB):** Los burletes baratos de ferretería usan cola caliente que se suelta en 2 semanas por el calor del motor y la humedad de la orina.",
+        "**Densidad de pelo equilibrada:** En Litter-Robot, la felpa debe tener **aproximadamente 6-7 mm de altura**; si supera los 9 mm, frena el globo.",
+        "**Aprovecha la limpieza profunda:** El mejor momento para pegar tiras nuevas es justo después de lavar la carcasa, siguiendo los pasos de [cómo limpiar el Litter-Robot 4 y su globo interior](/limpieza-y-olores/como-limpiar-el-litter-robot-4-y-su-globo-interior/)."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Prepara la superficie con alcohol isopropílico antes de pegar",
+      "text": "El plástico ABS de la base acumula grasa microscópica y polvo de bentonita. Antes de adherir cualquier tira nueva, retira todo el residuo del pegamento viejo, limpia el canal con **alcohol isopropílico** y deja secar 5 minutos. Así la junta durará más de un año sin despegarse."
+    },
+    {
+      "type": "h2",
+      "text": "Sustitución del filtro de carbón junto con las juntas"
+    },
+    {
+      "type": "p",
+      "text": "Cambiar las tiras de felpa sin renovar el filtro de carbón activado del cajón deja el trabajo a medias. Aprovecha el desmontaje para instalar una almohadilla de carbón nueva de al menos **5 mm de espesor**, asegurando que la rejilla del respiradero trasero no quede obstruida por bolsas mal dobladas."
+    },
+    {
+      "type": "cta",
+      "text": "¿Tu arenero ha perdido estanqueidad y deja escapar olor o arena? Encuentra kits de tiras de sellado, felpa antifugas y filtros de carbón compatibles en las tarjetas de Amazon integradas en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar burlete de puerta de ventana en lugar de las tiras originales del arenero?",
+      "a": "Solo si es burlete de felpa sintética de exactamente 6-7 mm de grosor con adhesivo de alta resistencia. Nunca uses burletes de espuma blanda porosa porque absorben la orina y multiplican el olor."
+    },
+    {
+      "q": "¿Cada cuánto se cambia el filtro de carbón del cajón además de las tiras?",
+      "a": "Las tiras de sellado duran alrededor de un año, mientras que los filtros de carbón activado se saturan cada 30 a 45 días en hogares de 1-2 gatos."
+    },
+    {
+      "q": "¿Por qué se despega la tira justo en la esquina de la compuerta?",
+      "a": "Suele ocurrir si un grumo grande roza el borde al caer o si se pegó sobre plástico húmedo. Cortar los extremos en ángulo recto y presionar 30 segundos al instalarlo evita que se levante."
+    }
+  ],
+  "related": [
+    "/limpieza-y-olores/mantenimiento-de-las-tiras-de-sellado-y-felpa-antifugas/",
+    "/limpieza-y-olores/filtracion-de-orina-debajo-del-tambor-causas-y-solucion/",
+    "/limpieza-y-olores/como-limpiar-el-litter-robot-4-y-su-globo-interior/",
+    "/repuestos-y-reparacion-diy/mejores-repuestos-lona-y-rejillas-arenero-amazon/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/repuestos-filtros-y-tiras-sellado-litter-robot-petkit.webp"
+}

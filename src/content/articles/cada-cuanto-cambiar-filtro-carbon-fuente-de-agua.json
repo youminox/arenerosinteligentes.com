@@ -1,0 +1,135 @@
+{
+  "slug": "cada-cuanto-cambiar-filtro-carbon-fuente-de-agua",
+  "pillar": "ecosistema-smart-pet",
+  "path": "/ecosistema-smart-pet/cada-cuanto-cambiar-filtro-carbon-fuente-de-agua/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "cada cuanto cambiar filtro fuente agua gatos",
+  "title": "Cada Cuánto Cambiar el Filtro de la Fuente de Agua de tu Gato según la Dureza del Agua",
+  "seoTitle": "Cada Cuánto Cambiar el Filtro de la Fuente de Agua de tu Gato según la Dureza del Agua | arenerosinteligentes.com",
+  "metaDescription": "Calendario exacto para cambiar el filtro de carbón activo y resina de tu fuente de agua para gatos según la dureza del agua, número de gatos y tipo de agua.",
+  "excerpt": "No todos los hogares necesitan cambiar el filtro el mismo día: aprende a ajustar el recambio de carbón y resina según la cal de tu ciudad y la carga de uso.",
+  "quickAnswer": "Como regla general, el **filtro de carbón y resina** de una fuente para gatos debe cambiarse cada **2 a 4 semanas**: cada **14-21 días** si usas agua del grifo muy dura (alta en cal) o tienes **2-3 gatos**, y cada **30 días** si usas agua filtrada/mineralización débil con un solo gato.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Clean rectangular white activated carbon and ion-exchange resin water fountain filter cartridges arranged neatly beside a sparkling clean stainless steel cat water fountain on a bright kitchen counter, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Filtros de carbón activo y resina dispuestos junto a una fuente de acero inoxidable limpia"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Los fabricantes suelen imprimir un genérico «cambiar cada 30 días» en la caja de los filtros, pero un cartucho en un piso de Barcelona o Valencia (agua muy dura, > 300 mg/L de carbonato cálcico) se satura mucho antes que en Madrid o Vigo (agua blanda). Mantener un filtro saturado reduce el caudal, altera el sabor del agua y frena los beneficios de la [importancia de combinar arenero inteligente y fuente de agua](/salud-e-higiene-felina/importancia-de-combinar-arenero-inteligente-y-fuente-de-agua/)."
+    },
+    {
+      "type": "h2",
+      "text": "Qué hace cada capa del filtro y cuándo pierde eficacia"
+    },
+    {
+      "type": "p",
+      "text": "Un filtro moderno de triple capa combina **algodón microporoso** (retiene pelos y partículas), **carbón activo de cáscara de coco** (adsorbe cloro, olores y compuestos orgánicos) y **resina de intercambio iónico** (reduce iones de calcio y magnesio responsables de la cal). Pasadas **3 o 4 semanas**, los poros del carbón quedan colmatados y la resina deja de ablandar el agua, pudiendo incluso acumular bacterias si no se renueva."
+    },
+    {
+      "type": "table",
+      "caption": "Calendario recomendado de cambio de filtro según dureza del agua y número de gatos",
+      "headers": [
+        "Tipo de agua utilizada",
+        "1 gato en casa",
+        "2-3 gatos en casa",
+        "Señal visual de cambio urgente"
+      ],
+      "rows": [
+        [
+          "Agua blanda o jarra filtrante (< 100 ppm)",
+          "Cada 28-30 días",
+          "Cada 21 días",
+          "Olor leve a estancado o tela amarillenta"
+        ],
+        [
+          "Agua media (100-200 ppm)",
+          "Cada 21-25 días",
+          "Cada 14-18 días",
+          "Película blanca en el borde del plato"
+        ],
+        [
+          "Agua dura / muy dura (> 250 ppm)",
+          "Cada 14-18 días",
+          "Cada 10-14 días",
+          "Caudal débil o incrustaciones de cal en la bandeja"
+        ],
+        [
+          "Agua embotellada mineralización débil",
+          "Cada 30 días",
+          "Cada 21-25 días",
+          "Acumulación de saliva o pelos en la malla"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Sincroniza el cambio de filtro con el mantenimiento de tu arenero"
+    },
+    {
+      "type": "p",
+      "text": "La forma más cómoda de no olvidar nunca los recambios es unificar el calendario higiénico de tu hogar. Por ejemplo, haz coincidir el cambio mensual del filtro de la fuente (y de la esponja de la bomba) con la jornada en que realizas la [limpieza profunda del arenero inteligente](/limpieza-y-olores/cada-cuanto-hacer-limpieza-profunda-del-arenero-inteligente/), aprovechando también para lavar el impulsor magnético."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Truco para alargar la vida del filtro en zonas con mucha cal",
+      "text": "Si vives en una zona de agua muy dura, rellena la fuente usando **agua pasada previamente por una jarra filtrante doméstica** (o agua embotellada de mineralización débil si tienes gatos con historial de cristales urinarios). Reducirás a la mitad la cal incrustada en la bomba y el filtro rendirá el mes entero sin perder caudal."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Remojar el filtro nuevo 5 minutos en agua limpia",
+          "text": "Antes de colocarlo en la fuente, sumerge el cartucho nuevo en un bol con agua fría para liberar el polvillo suelto de carbón activado."
+        },
+        {
+          "name": "Aclarar bajo el grifo a contracorriente",
+          "text": "Enjuaga suavemente el filtro cada 7 días cuando laves el depósito para retirar pelos pegados en la tela superior (sin usar jabón sobre el filtro)."
+        },
+        {
+          "name": "Reiniciar el contador en la App",
+          "text": "Tras cambiar el cartucho, pulsa «Restablecer filtro» en tu App PETKIT, Catlink o Petlibro para que la cuenta atrás vuelva a cero."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Por qué no debes olvidar también la esponja pre-filtro de la bomba"
+    },
+    {
+      "type": "p",
+      "text": "Además del cartucho superior de carbón y resina, casi todas las fuentes incluyen una pequeña espuma negra alrededor de la bomba. Aclárala cada semana y sustitúyela cada **30 a 45 días** para proteger el rotor magnético de pelos sueltos."
+    },
+    {
+      "type": "cta",
+      "text": "Ahorra comprando packs semestrales o anuales de filtros originales para tu fuente en Amazon y ten siempre recambios listos."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar la fuente sin filtro durante unos días si se me acabaron los recambios?",
+      "a": "Sí, de forma temporal (2-4 días) la fuente puede funcionar solo con la esponja de la bomba mientras llegan los filtros nuevos, siempre que laves el depósito cada 48 horas y uses agua filtrada o embotellada."
+    },
+    {
+      "q": "¿Es normal ver puntitos negros en el fondo el primer día tras cambiar el filtro?",
+      "a": "Es polvo inofensivo de carbón activo de cáscara de coco si no se remojó y aclaró suficiente antes de instalarlo. Aunque no es tóxico, conviene aclararlo bien hasta que salga el agua transparente."
+    },
+    {
+      "q": "¿Los filtros compatibles genéricos filtran igual que los originales?",
+      "a": "Algunos genéricos traen muy poca resina de intercambio o una malla demasiado tupida que frena la bomba. Si notas que el chorro pierde fuerza el primer día, vuelve al filtro original de la marca."
+    }
+  ],
+  "related": [
+    "/salud-e-higiene-felina/importancia-de-combinar-arenero-inteligente-y-fuente-de-agua/",
+    "/limpieza-y-olores/cada-cuanto-hacer-limpieza-profunda-del-arenero-inteligente/",
+    "/ecosistema-smart-pet/como-limpiar-bomba-inalambrica-fuente-de-agua-gatos/",
+    "/ecosistema-smart-pet/mejores-fuentes-agua-inteligentes-gatos-amazon/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/cada-cuanto-cambiar-filtro-carbon-fuente-de-agua.webp"
+}

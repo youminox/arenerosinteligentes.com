@@ -1,0 +1,141 @@
+{
+  "slug": "comprar-arenero-inteligente-segunda-mano-o-reacondicionado",
+  "pillar": "economia-y-ahorro-felino",
+  "path": "/economia-y-ahorro-felino/comprar-arenero-inteligente-segunda-mano-o-reacondicionado/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "comprar arenero inteligente segunda mano consejos",
+  "title": "Comprar un Arenero Inteligente de Segunda Mano o Reacondicionado: 7 Puntos a Revisar",
+  "seoTitle": "Comprar un Arenero Inteligente de Segunda Mano o Reacondicionado: 7 Puntos a Revisar | arenerosinteligentes.com",
+  "metaDescription": "Checklist de 7 puntos antes de comprar un arenero inteligente usado o reacondicionado: báscula, motor, juntas, desvinculación WiFi y desinfección.",
+  "excerpt": "Guía de inspección presencial en 7 pasos para evitar estafas o averías ocultas al comprar un arenero autolimpiable usado o reacondicionado.",
+  "quickAnswer": "Al **comprar un arenero inteligente de segunda mano**, nunca pagues sin verificar **7 puntos críticos**: que el dueño **desvincule el equipo de su app** delante de ti, que la **báscula marque un peso real al presionar**, que el **motor complete un giro sin ruidos ni errores**, que **no haya rastros de orina seca en la PCB base**, que la **lona interior no esté rajada**, que el **adaptador sea el original** y que puedas desinfectarlo a fondo con **limpiador enzimático**.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Eye-level 35mm editorial documentary photograph: person carefully inspecting the clean interior liner, rubber seals, and power cord of a pre-owned white smart cat litter box on a wooden floor in a bright apartment. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Persona inspeccionando las juntas, el interior limpio y el cable de un arenero inteligente de segunda mano"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Encontrar un Litter-Robot 4, un PETKIT Pura Max 2 o un Neakasa M1 a mitad de precio en portales de segunda mano o en la sección de reacondicionados es tentador. Muchos dueños los venden casi nuevos simplemente porque su gato no se adaptó o por una mudanza. Sin embargo, un robot sanitario combina electrónica sensible, piezas móviles y residuos biológicos: comprar a ciegas puede salir más caro que estrenar un modelo económico nuevo."
+    },
+    {
+      "type": "h2",
+      "text": "Los 7 puntos obligatorios que debes comprobar antes de pagar"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Desvinculación de la cuenta WiFi/BLE del propietario anterior",
+          "text": "Si el vendedor no elimina el dispositivo de su aplicación, muchas marcas bloquean el emparejamiento por seguridad. Comprueba in situ los [protocolos WiFi y Bluetooth BLE en el emparejamiento](/tecnologia-smart-pet/protocolos-wifi-y-bluetooth-ble-en-el-emparejamiento-del-arenero/) y asegúrate de que tu móvil lo detecta libre."
+        },
+        {
+          "name": "Giro completo del motor sin chasquidos ni error Overcurrent",
+          "text": "Enchúfalo, pulsa el botón de ciclo manual y escucha todo el recorrido. Un zumbido uniforme es normal; golpes secos, tirones o paradas anticipadas delatan un [fallo de sobrecarga del motor (Overcurrent)](/configuracion-y-problemas/fallo-de-sobrecarga-del-motor-overcurrent-en-arenero-automatico/) o dientes del engranaje desgastados."
+        },
+        {
+          "name": "Prueba de calibración de la báscula (celdas de carga)",
+          "text": "Pulsa tara/reset sobre suelo duro y coloca una botella de agua de 2 litros dentro del tambor. La app o la pantalla debe reflejar ~2,0 kg con estabilidad."
+        },
+        {
+          "name": "Inspección de la base por filtraciones de orina",
+          "text": "Levanta el tambor y huele la cuna inferior. Busca costras amarillentas o manchas verdosas cerca de tornillos y conectores: son señal inequívoca de filtración hacia la placa electrónica."
+        },
+        {
+          "name": "Estado de la lona TPE y las juntas de goma",
+          "text": "Palpa el fondo elástico del cilindro buscando arañazos profundos o cortes de uñas; cambiar una lona desgarrada cuesta entre 40 y 75 € según la marca."
+        },
+        {
+          "name": "Verificación del adaptador de corriente original",
+          "text": "Un cargador genérico con amperaje inferior provoca reinicios en mitad del ciclo y falsos fallos de motor."
+        },
+        {
+          "name": "Desinfección profunda y eliminación de feromonas previas",
+          "text": "Un gato nuevo puede rechazar el robot si huele a otro felino. Antes de presentárselo, sigue nuestra guía sobre [cómo usar limpiador enzimático en la lona y juntas del arenero](/limpieza-y-olores/como-usar-limpiador-enzimatico-en-la-lona-y-juntas-del-arenero/)."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Segunda mano vs Reacondicionado certificado vs Modelo nuevo económico",
+      "headers": [
+        "Modalidad de compra",
+        "Descuento habitual",
+        "Garantía real",
+        "Riesgo principal"
+      ],
+      "rows": [
+        [
+          "Particular (Wallapop / Marketplace)",
+          "35 % – 55 %",
+          "Nula (salvo factura original vigente)",
+          "Fallo oculto de placa, motor fatigado o dispositivo vinculado"
+        ],
+        [
+          "Reacondicionado Amazon / Oficial",
+          "15 % – 30 %",
+          "Devolución 30 días + garantía legal",
+          "Falta algún accesorio menor (pala o rollo inicial)"
+        ],
+        [
+          "Nuevo gama económica (~250-300 €)",
+          "0 % (cupones puntuales)",
+          "2 a 3 años completos",
+          "Menor capacidad de cajón o app más sencilla"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Desconfía de chollos con 'solo falta el cargador' o 'no probé la app'",
+      "text": "En areneros inteligentes usados, la excusa de no tener el cable suele ocultar una placa base quemada por lavado con manguera o un equipo bloqueado en la nube del dueño anterior."
+    },
+    {
+      "type": "h2",
+      "text": "Cuándo merece la pena ir a por uno nuevo de entrada"
+    },
+    {
+      "type": "p",
+      "text": "Si te piden más del **65 % del precio nuevo** por un robot con más de un año de uso y sin factura, no compensa asumir el desgaste de la lona y el motor. Por ese presupuesto puedes estrenar un modelo nuevo de gama media-económica con garantía íntegra y política de devolución de 30 días."
+    },
+    {
+      "type": "h3",
+      "text": "Documentación y factura para conservar la garantía restante"
+    },
+    {
+      "type": "p",
+      "text": "Si el equipo tiene menos de dos años, pide al vendedor la factura original en PDF (o el ticket regalo) para poder tramitar cualquier incidencia futura con el fabricante. Sin comprobante de compra, la mayoría de marcas solo ofrecen reparación de pago."
+    },
+    {
+      "type": "cta",
+      "text": "¿Prefieres estrenar equipo con garantía completa y 30 días de prueba sin riesgos? Compara los modelos nuevos más económicos en las tarjetas de Amazon de esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Es higiénico comprar un arenero de segunda mano si el dueño anterior tuvo otros gatos?",
+      "a": "Sí, siempre que el tambor y la lona estén intactos sin cortes y los laves a fondo con jabón neutro y limpiador enzimático o desinfectante seguro para mascotas (como ácido hipocloroso), dejando secar 24 horas al aire."
+    },
+    {
+      "q": "¿Los reacondicionados de Amazon Warehouse suelen venir sucios?",
+      "a": "La mayoría proceden de devoluciones dentro de los primeros 30 días (muchos ni siquiera llegaron a tener arena porque el gato se asustó), aunque siempre conviene revisar y desinfectar el tambor al recibirlo."
+    },
+    {
+      "q": "¿Qué pieza se desgasta antes en un arenero usado?",
+      "a": "La lona elástica del fondo (por las uñas del gato) y las tiras de felpa/goma que sellan la compuerta del cajón."
+    }
+  ],
+  "related": [
+    "/tecnologia-smart-pet/protocolos-wifi-y-bluetooth-ble-en-el-emparejamiento-del-arenero/",
+    "/configuracion-y-problemas/fallo-de-sobrecarga-del-motor-overcurrent-en-arenero-automatico/",
+    "/limpieza-y-olores/como-usar-limpiador-enzimatico-en-la-lona-y-juntas-del-arenero/",
+    "/economia-y-ahorro-felino/gama-economica-250-vs-gama-alta-700-en-areneros/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/comprar-arenero-inteligente-segunda-mano-o-reacondicionado.webp"
+}

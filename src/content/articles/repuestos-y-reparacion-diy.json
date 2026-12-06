@@ -1,0 +1,89 @@
+{
+  "slug": "repuestos-y-reparacion-diy",
+  "pillar": "repuestos-y-reparacion-diy",
+  "path": "/repuestos-y-reparacion-diy/",
+  "isPillar": true,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "repuestos y reparacion areneros inteligentes",
+  "title": "Repuestos y Reparación DIY de Areneros Inteligentes: Guía Técnica de Mantenimiento",
+  "seoTitle": "Repuestos y Reparación DIY de Areneros Inteligentes: Guía Técnica | arenerosinteligentes.com",
+  "metaDescription": "Aprende a diagnosticar y reparar tu arenero inteligente en casa: cambio de lona del tambor, limpieza de sensores Hall y láser, engranajes, fuentes 12V y recambios.",
+  "excerpt": "Manual de taller doméstico para alargar la vida útil de tu arenero automático: identificación de fallos mecánicos, repuestos compatibles en Amazon y mantenimiento preventivo.",
+  "quickAnswer": "El **85% de las averías** en un arenero inteligente tras el primer año de uso no requieren comprar un equipo nuevo: se resuelven sustituyendo piezas de desgaste (**lona interior del tambor, fuente de alimentación 12V, juntas de goma**) o limpiando **sensores Hall, células de carga y ventanas ópticas** con alcohol isopropílico.",
+  "readingMinutes": 9,
+  "image": {
+    "prompt": "Clean organized DIY workbench with precision screwdrivers, isopropyl alcohol bottle, multimeter, spare 12V power adapter and silicone sealing gaskets beside a disassembled clean cat litter drum shell, crisp technical studio lighting, photorealistic, zero text, zero letters, zero logos.",
+    "alt": "Herramientas y repuestos DIY para mantenimiento y reparación de areneros inteligentes"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Un arenero automático de gama media o alta es un electrodoméstico sometido a polvo mineral abrasivo, humedad de orina y cargas mecánicas diarias de varios kilos. Conocer dónde se desgastan sus componentes te permite ahorrar cientos de euros en reparaciones y evitar que un fallo menor deje el robot parado justo antes de un viaje."
+    },
+    {
+      "type": "h2",
+      "text": "Mapa de piezas de desgaste y vida útil estimada"
+    },
+    {
+      "type": "table",
+      "caption": "Componentes reemplazables y síntomas habituales de fallo",
+      "headers": ["Componente", "Vida útil media", "Síntoma de fallo", "Dificultad DIY"],
+      "rows": [
+        ["Lona / tapete interior", "12 a 24 meses", "Rotura por uñas, fugas por borde o mal olor persistente", "Baja (10-15 min)"],
+        ["Fuente de alimentación 12V", "24 a 36 meses", "Reinicios durante el giro o no enciende", "Muy baja (plug & play)"],
+        ["Imán y sensor efecto Hall", "36+ meses", "El tambor no encuentra posición home y gira de más", "Media (20 min)"],
+        ["Engranajes / motor DC", "3 a 5 años", "Chasquidos, error overcurrent o tambor atascado", "Media-Alta (30-45 min)"],
+        ["Juntas de goma / cepillos", "12 a 18 meses", "Escape de olor por la compuerta del cajón", "Baja (5-10 min)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Seguridad antes de abrir la base eléctrica"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Desconexión eléctrica y electrónica protegida",
+      "text": "Desenchufa siempre el adaptador de corriente antes de manipular la base. Nunca pulverices agua ni limpiadores enzimáticos directamente sobre placas PCB, motores o conectores; utiliza **alcohol isopropílico al 99%** y bastoncillos sin pelusa."
+    },
+    {
+      "type": "h2",
+      "text": "Diagnóstico rápido antes de pedir recambios"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Si el tambor se detiene a mitad de giro:** revisa primero un posible [fallo de sobrecarga del motor (overcurrent)](/configuracion-y-problemas/fallo-de-sobrecarga-del-motor-overcurrent-en-arenero-automatico/) por exceso de arena pesada.",
+        "**Si la lona está rasgada o despegada:** sigue nuestra guía para [cambiar la lona o alfombrilla interior del tambor](/configuracion-y-problemas/como-cambiar-la-lona-o-alfombrilla-interior-del-tambor/).",
+        "**Si marca errores falsos de presencia:** limpia la ventana óptica tal como explicamos en [peligro del polvo en sensores láser e infrarrojos](/configuracion-y-problemas/peligro-polvo-arena-en-sensores-laser-infrarrojos/)."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Consulta las guías paso a paso de este clúster o revisa las opciones de repuestos y kits de mantenimiento compatibles en Amazon."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Abrir la base del arenero anula la garantía oficial?",
+      "a": "Sí, desmontar la carcasa inferior con tornillos suele invalidar la garantía comercial del fabricante durante los primeros 1-2 años. Si tu equipo está en garantía vigente, tramita primero soporte técnico antes de intervenir."
+    },
+    {
+      "q": "¿Puedo usar un cargador 12V genérico si falla el original?",
+      "a": "Solo si coincide exactamente el voltaje (12V DC), la polaridad del conector (habitualmente centro positivo) y ofrece igual o mayor amperaje (A) que el original."
+    },
+    {
+      "q": "¿Con qué frecuencia conviene lubricar los engranajes o rieles del tambor?",
+      "a": "Solo se recomienda aplicar grasa seca de PTFE o silicona alimentaria en puntos especificados por el fabricante cada 12 meses, evitando grasas húmedas que atrapen polvo de bentonita."
+    }
+  ],
+  "related": [
+    "/configuracion-y-problemas/fallo-de-sobrecarga-del-motor-overcurrent-en-arenero-automatico/",
+    "/configuracion-y-problemas/como-cambiar-la-lona-o-alfombrilla-interior-del-tambor/",
+    "/configuracion-y-problemas/guia-de-mantenimiento-anual-para-prolongar-la-vida-del-motor/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/repuestos-y-reparacion-diy.webp"
+}

@@ -1,0 +1,129 @@
+{
+  "slug": "llegada-de-un-segundo-gato-nuevo-protocolo-arenero",
+  "pillar": "adaptacion-y-comportamiento",
+  "path": "/adaptacion-y-comportamiento/llegada-de-un-segundo-gato-nuevo-protocolo-arenero/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "presentar nuevo gato con arenero inteligente",
+  "title": "Llega un Segundo Gato a Casa: Cómo Compartir el Arenero Inteligente Sin Territorialidad",
+  "seoTitle": "Llega un Segundo Gato a Casa: Cómo Compartir el Arenero Inteligente Sin Territorialidad | arenerosinteligentes.com",
+  "metaDescription": "Protocolo paso a paso para presentar un segundo gato cuando ya tienes un arenero inteligente: cuarentena, bandeja provisional, olores y prevención de bloqueos.",
+  "excerpt": "Guía etológica para integrar a un nuevo felino en casa sin provocar marcaje, emboscadas en la entrada del robot ni rechazo del gato residente.",
+  "quickAnswer": "Al **presentar un nuevo gato cuando ya tienes un arenero inteligente**, nunca le obligues a usar el robot del residente desde el día 1. Mantén al recién llegado en **cuarentena sanitaria con una bandeja manual propia durante 7 a 14 días**; cuando convivan en la misma zona, conserva **un punto sanitario alternativo temporal** y ubica el robot en un sitio con **dos rutas de escape** para evitar emboscadas territoriales.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Warm sunlit home hallway photograph of two different colored cats calmly sniffing each other near an open doorway with a modern white automatic litter box visible in a spacious corner, peaceful atmosphere, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Dos gatos de distinto color olfateándose tranquilos en el umbral de puertas abiertas cerca de su estación sanitaria"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Si tu gato actual ya domina su robot sanitario y vas a adoptar un compañero, es tentador pensar que el nuevo simplemente imitará al primero. En etología felina, **presentar nuevo gato con arenero inteligente** de golpe suele desencadenar estrés territorial, cistitis idiopática o micciones fuera de lugar, porque el arenero es el recurso más cargado de información olfativa de la casa."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué un único arenero automático puede generar conflicto al principio"
+    },
+    {
+      "type": "p",
+      "text": "Aunque el tambor limpie los desechos tras cada uso, los bordes de entrada y el ambiente conservan las feromonas del gato residente. Si el nuevo entra asustado en una cabina cerrada con una única salida frontal, el residente puede tumbarse delante vigilando el acceso (bloqueo pasivo), un problema que analizamos en [cómo evitar que un gato bloquee a otro en el arenero multicat](/adaptacion-y-comportamiento/como-evitar-que-un-gato-bloquee-a-otro-en-el-arenero-multicat/)."
+    },
+    {
+      "type": "table",
+      "caption": "Fases de transición sanitaria al introducir un segundo gato en casa",
+      "headers": [
+        "Fase",
+        "Duración orientativa",
+        "Areneros activos",
+        "Objetivo conductual"
+      ],
+      "rows": [
+        [
+          "1. Cuarentena e intercambio de olores",
+          "Días 1 a 10",
+          "Robot (residente) + Bandeja manual (nuevo en su cuarto)",
+          "Descartar parásitos y evitar estrés inicial"
+        ],
+        [
+          "2. Convivencia supervisada",
+          "Días 11 a 25",
+          "Robot + 1 bandeja manual en zona distinta",
+          "Garantizar vía de escape y uso sin emboscadas"
+        ],
+        [
+          "3. Consolidación multicat",
+          "A partir del día 26",
+          "Robot principal (o 2 robots si hay tensión)",
+          "Ambos usan el equipo con pesos diferenciados en app"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Protocolo paso a paso para compartir el robot sin peleas"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Empieza con bandeja abierta en la habitación base",
+          "text": "Durante la cuarentena veterinaria inicial, el gato nuevo debe usar su propia bandeja manual con la misma arena que usará después en el robot, así asocia el sustrato sin miedo al motor."
+        },
+        {
+          "name": "Mezcla un poco de arena limpia usada al abrir puertas",
+          "text": "Cuando ya se vean con calma, coloca la bandeja manual en otro rincón diferente al robot y mezcla un puñado pequeño de arena limpia de la bandeja del nuevo dentro del robot (si está sano) para normalizar el olor compartido."
+        },
+        {
+          "name": "Apaga el giro automático las primeras 48 horas de contacto",
+          "text": "Mientras el gato nuevo investiga el robot, mantenlo en modo manual y sigue los pasos de [cómo enseñar a varios gatos a compartir el mismo arenero inteligente](/adaptacion-y-comportamiento/como-enseñar-a-varios-gatos-a-compartir-el-mismo-arenero-inteligente/)."
+        },
+        {
+          "name": "Configura perfiles de peso separados en la app",
+          "text": "Si ambos gatos difieren en al menos 500 gramos, crea el segundo perfil en la aplicación para vigilar que los dos entren con normalidad y ninguno esté reteniendo orina."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "¿Basta un solo arenero inteligente para dos gatos?",
+      "text": "Si los gatos se llevan bien, un robot autolimpiable suele cubrir perfectamente a dos gatos porque siempre ofrece arena limpia. Sin embargo, si existe rivalidad territorial o tu piso es de varias plantas, revisa [cuántos areneros inteligentes necesitas para 2, 3 o 4 gatos](/adaptacion-y-comportamiento/cuantos-areneros-inteligentes-necesito-para-2-3-o-4-gatos/) antes de retirar la segunda bandeja."
+    },
+    {
+      "type": "h2",
+      "text": "Dónde ubicar el robot para que ninguno sienta encerrona"
+    },
+    {
+      "type": "p",
+      "text": "Evita meter el arenero al fondo de un pasillo estrecho sin salida o dentro de un armario con una única puerta estrecha. Colocarlo en una pared abierta donde ambos gatos puedan ver quién se acerca reduce drásticamente el estrés territorial."
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas un difusor de feromonas calmantes Feliway Friends o un segundo arenero abierto tipo Neakasa M1 para facilitar la convivencia? Consulta a nuestro Asesor IA o revisa las opciones en Amazon."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué hago si el gato nuevo pesa menos de 1,5 kg y ya quiere entrar al robot?",
+      "a": "Si es un cachorro de menos de 1,5 kg (o del umbral mínimo de tu modelo), deja el robot desenchufado o en modo limpieza manual hasta que supere el peso de seguridad del fabricante."
+    },
+    {
+      "q": "¿Por qué mi gato residente empezó a orinar fuera justo cuando llegó el segundo gato?",
+      "a": "Es una respuesta clásica de estrés o marcaje territorial, no un fallo de la máquina. Mantén dos puntos sanitarios separados, usa difusor de feromonas y limpia las zonas marcadas con enzimático."
+    },
+    {
+      "q": "¿Cuánto tarda un gato adulto adoptado en acostumbrarse al arenero automático del residente?",
+      "a": "Entre 5 y 15 días una vez terminada la fase de presentación tranquila, siempre que mantengas una bandeja manual de respaldo hasta confirmar que usa el robot a diario."
+    }
+  ],
+  "related": [
+    "/adaptacion-y-comportamiento/como-enseñar-a-varios-gatos-a-compartir-el-mismo-arenero-inteligente/",
+    "/adaptacion-y-comportamiento/como-evitar-que-un-gato-bloquee-a-otro-en-el-arenero-multicat/",
+    "/adaptacion-y-comportamiento/cuantos-areneros-inteligentes-necesito-para-2-3-o-4-gatos/",
+    "/adaptacion-y-comportamiento/gato-rasca-o-muerde-la-lona-interior-del-tambor/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/llegada-de-un-segundo-gato-nuevo-protocolo-arenero.webp"
+}

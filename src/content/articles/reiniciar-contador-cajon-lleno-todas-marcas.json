@@ -1,0 +1,124 @@
+{
+  "slug": "reiniciar-contador-cajon-lleno-todas-marcas",
+  "pillar": "configuracion-y-problemas",
+  "path": "/configuracion-y-problemas/reiniciar-contador-cajon-lleno-todas-marcas/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "reiniciar contador cajon lleno arenero",
+  "title": "Cómo Reiniciar el Contador de Cajón Lleno tras Cambiar la Bolsa (Todas las Marcas)",
+  "seoTitle": "Cómo Reiniciar el Contador de Cajón Lleno tras Cambiar la Bolsa (Todas las Marcas) | arenerosinteligentes.com",
+  "metaDescription": "Aprende a resetear el porcentaje de cajón lleno en Litter-Robot, Petkit, Catlink y Neakasa tras cambiar la bolsa y qué hacer si el sensor sigue marcando 100%.",
+  "excerpt": "Procedimiento exacto por marca para poner a cero el indicador de residuos llenos después de sustituir la bolsa y calibrar la lectura óptica o por ciclos.",
+  "quickAnswer": "Para **reiniciar el contador de cajón lleno**, el método depende del sistema de medición de tu marca: en **Litter-Robot** debes pulsar el botón **Reset** (o confirmar en la app Whisker) tras vaciar el cajón; en **PETKIT** basta con abrir y cerrar el cajón o pulsar **Confirmar sustitución** en la app; y en **CATLINK** o **Neakasa** el contador se resetea automáticamente al detectar la apertura del cajón o mediante un ciclo de limpieza.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Eye-level 35mm editorial documentary photograph: a person's hand neatly tucking and smoothing a fresh white drawstring liner bag inside the pulled-out waste drawer of a smart cat litter box, clean modern home floor, soft natural daylight. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Mano colocando una bolsa limpia estirada dentro del cajón de residuos de un arenero inteligente"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cambiar la bolsa de residuos y descubrir en la aplicación que el depósito sigue marcando **100 % lleno** o que el LED azul parpadea bloqueando los ciclos automáticos es una incidencia habitual. Algunos robots miden el llenado mediante un **contador virtual de ciclos**, mientras que otros usan **sensores ópticos infrarrojos o láser ToF** que pueden quedar bloqueados si no se realiza el reseteo o si la bolsa nueva sobresale hacia arriba."
+    },
+    {
+      "type": "h2",
+      "text": "Cómo resetear el aviso de cajón lleno según el fabricante"
+    },
+    {
+      "type": "table",
+      "caption": "Método oficial de reinicio del contador de cajón lleno por marca y tecnología de detección",
+      "headers": [
+        "Marca / Modelo",
+        "Tipo de sensor de llenado",
+        "Cómo reiniciar tras cambiar la bolsa"
+      ],
+      "rows": [
+        [
+          "Litter-Robot 3 / Litter-Robot 4",
+          "IR DFI (LR3) / Láser OmniSense (LR4)",
+          "Pulsa el botón físico Reset (en LR4 actualiza al cerrar + pulsar Reset o ciclo)"
+        ],
+        [
+          "PETKIT Pura Max 2 / Purobot Ultra",
+          "Sensor Hall de apertura + contador + cámara (Ultra)",
+          "En la app pulsa 'Vaciar / Bolsa cambiada' o abre y cierra el compartimento >10 s"
+        ],
+        [
+          "CATLINK Scooper Young / Pro / Luxury",
+          "Sensor infrarrojo superior + microinterruptor",
+          "Extrae el cajón al menos 15 s y vuelve a encajarlo; confirma en App Catlink"
+        ],
+        [
+          "Neakasa M1 / M1 Lite",
+          "Contador de ciclos y sensor de apertura",
+          "Abre la tapa inferior, cambia la bolsa, cierra y ejecuta un ciclo o reset en App"
+        ],
+        [
+          "Tuya / Airrobo / Tonepie genéricos",
+          "Sensor IR lateral o contador de ciclos",
+          "Mantén pulsado el botón de ciclo 3-5 s o pulsa 'Restablecer bolsa' en Smart Life"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Por qué el indicador vuelve a marcar lleno inmediatamente después del reset"
+    },
+    {
+      "type": "p",
+      "text": "Si ya has pulsado Reset en el panel o confirmado el cambio en la aplicación y en la siguiente limpieza vuelve a saltar la alerta, el culpable suele ser físico, no de software. Revisa estos puntos siguiendo nuestra guía sobre el [error de cajón de residuos lleno cuando está vacío](/configuracion-y-problemas/error-cajon-de-residuos-lleno-cuando-esta-vacio/):"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Pliegues o asas de la bolsa levantadas:** Una bolsa abombada o con el cordón suelto hacia arriba interrumpe el haz infrarrojo en cuanto entra en el túnel de caída. Aprende la técnica exacta en [cómo colocar la bolsa en el cajón sin bloquear el sensor](/arenas-y-consumibles/como-colocar-bolsa-cajon-arenero-sin-bloquear-sensor-lleno/).",
+        "**Bolsas oscuras o muy brillantes en Litter-Robot 4:** Las bolsas negras opacas o muy reflectantes alteran la calibración del láser ToF en el LR4; utiliza siempre bolsas blancas o translúcidas claras.",
+        "**Polvo de bentonita pegado en la lente DFI:** En modelos con sensor óptico sobre la boca de caída, una película fina de polvo refleja el rayo IR como si hubiera un montículo de arena.",
+        "**Imán del cajón desprendido:** En modelos como PETKIT o Tonepie, si el pequeño imán del lateral del cajón se cae al lavar, el sensor Hall no detecta que sacaste el depósito."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "El truco de los 15 segundos de extracción",
+      "text": "Si cambias la bolsa en menos de 5 segundos mientras el arenero está en reposo profundo, algunos microcontroladores no registran la interrupción del interruptor magnético. Deja el cajón abierto entre 15 y 20 segundos mientras preparas la bolsa nueva para garantizar que la placa registre el evento de vaciado."
+    },
+    {
+      "type": "h2",
+      "text": "Bolsas recomendadas y control del peso del cajón"
+    },
+    {
+      "type": "p",
+      "text": "Usar bolsas demasiado grandes obliga a doblar el sobrante en los bordes, que es precisamente lo que tapa los sensores. Si buscas recambios ajustados y resistentes, consulta nuestra selección de [mejores bolsas de recambio compatibles para arenero inteligente](/mejores-areneros/mejores-bolsas-recambio-compatibles-arenero-inteligente/) y ten en cuenta [cuánto pesa la bolsa llena del cajón](/arenas-y-consumibles/peso-real-bolsa-llena-cajon-arenero-inteligente/) para no esperar demasiado si usas bentonita pesada."
+    },
+    {
+      "type": "cta",
+      "text": "¿Buscas bolsas de recambio translúcidas con cordón reforzado que no bloqueen los sensores ópticos? Revisa los packs compatibles mejor valorados en las tarjetas de Amazon de esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Es obligatorio pulsar Reset en Litter-Robot cada vez que cambio la bolsa?",
+      "a": "En Litter-Robot 3 sí es muy recomendable pulsar Reset tras vaciar el cajón para reiniciar el contador de ciclo y la báscula. En Litter-Robot 4 el láser OmniSense recalibra automáticamente el nivel tras el siguiente ciclo de limpieza, pero pulsar Reset actualiza la lectura al instante."
+    },
+    {
+      "q": "¿Qué hago si en la app de PETKIT sigue saliendo 'Cajón lleno' aunque la bolsa está vacía?",
+      "a": "Entra en los ajustes del dispositivo en la app PETKIT, busca el estado de los consumibles y pulsa manualmente 'Reiniciar' o 'Bolsa reemplazada'. Comprueba también que la tapa del contenedor cierre haciendo clic completo."
+    },
+    {
+      "q": "¿Puedo desactivar la alerta de cajón lleno si quiero apurar la bolsa un día más?",
+      "a": "En algunos modelos puedes silenciar la notificación push en la app, pero no conviene ignorar el bloqueo físico: si el montículo de residuos toca la compuerta inferior del tambor, el siguiente giro arrastrará heces por toda la carcasa."
+    }
+  ],
+  "related": [
+    "/configuracion-y-problemas/error-cajon-de-residuos-lleno-cuando-esta-vacio/",
+    "/arenas-y-consumibles/como-colocar-bolsa-cajon-arenero-sin-bloquear-sensor-lleno/",
+    "/mejores-areneros/mejores-bolsas-recambio-compatibles-arenero-inteligente/",
+    "/arenas-y-consumibles/peso-real-bolsa-llena-cajon-arenero-inteligente/",
+    "/configuracion-y-problemas/como-cambiar-de-cuenta-o-vender-arenero-desvincular/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/reiniciar-contador-cajon-lleno-todas-marcas.webp"
+}

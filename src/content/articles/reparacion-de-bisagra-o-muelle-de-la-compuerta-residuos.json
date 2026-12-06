@@ -1,0 +1,129 @@
+{
+  "slug": "reparacion-de-bisagra-o-muelle-de-la-compuerta-residuos",
+  "pillar": "repuestos-y-reparacion-diy",
+  "path": "/repuestos-y-reparacion-diy/reparacion-de-bisagra-o-muelle-de-la-compuerta-residuos/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "muelle compuerta cajon arenero roto",
+  "title": "La Compuerta del Cajón No Vuelve a Cerrar Sola: Ajuste de Muelle y Bisagras",
+  "seoTitle": "La Compuerta del Cajón No Vuelve a Cerrar Sola: Ajuste de Muelle y Bisagras | arenerosinteligentes.com",
+  "metaDescription": "¿Muelle de la compuerta del cajón del arenero roto o suelto? Aprende a reajustar el resorte de torsión y las bisagras para sellar el olor tras cada ciclo.",
+  "excerpt": "Guía mecánica para diagnosticar y reparar trampillas de residuos que quedan entreabiertas tras el giro del tambor: limpieza de ejes, recolocación del muelle y recambio.",
+  "quickAnswer": "Si la trampilla superior queda abierta tras el giro porque el **muelle de la compuerta del cajón del arenero está roto** o fuera de sitio, primero limpia la arena petrificada en los pasadores de la bisagra. Si el eje gira libre pero no tiene fuerza de retorno, una de las patas del **muelle de torsión metálico** se ha salido de su muesca plástica o se ha partido por corrosión; puedes volver a tensionarlo en su sitio o sustituirlo por un resorte de acero inoxidable de idéntico diámetro.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Eye-level 35mm macro documentary photograph: clean close-up detail of a small stainless steel torsion spring mounted on the plastic hinge pin of a cat litter waste drawer trapdoor flap. Crisp workshop lighting, clean grey and white plastic. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Detalle limpio de la bisagra con resorte metálico de la trampilla superior de un cajón de residuos"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "En modelos con trampilla mecánica de cierre automático —como la línea **PETKIT Pura Max**, **Purobot** y varios modelos **CATLINK**—, la compuerta del cajón de residuos permanece herméticamente cerrada en reposo y solo se abre unos segundos cuando una leva del tambor la empuja durante el volcado. Si al terminar el ciclo notas que la tapa se queda caída o entreabierta dejando escapar todo el olor, seguramente te enfrentas a un **muelle de compuerta de cajón de arenero roto**, desencajado o bloqueado por arena."
+    },
+    {
+      "type": "h2",
+      "text": "Diferencia entre atasco por suciedad y muelle desencajado"
+    },
+    {
+      "type": "p",
+      "text": "Antes de desmontar la bisagra, comprueba con el dedo si la trampilla está dura o completamente suelta. Muchas veces el problema empieza con grumos pegados en el marco, tal como detallamos en [cómo evitar que la compuerta del cajón se atasque con arena](/limpieza-y-olores/como-evitar-que-la-compuerta-del-cajon-se-atasque-con-arena/). Si la puerta no cierra bien, el [olor al abrir la compuerta durante el giro](/limpieza-y-olores/olor-al-abrir-la-compuerta-durante-el-giro-como-reducirlo/) se convierte en olor permanente en toda la casa."
+    },
+    {
+      "type": "table",
+      "caption": "Diagnóstico rápido del mecanismo de cierre de la trampilla",
+      "headers": [
+        "Comportamiento de la compuerta",
+        "Causa mecánica",
+        "Solución"
+      ],
+      "rows": [
+        [
+          "Se queda trabada a mitad de recorrido (rígida)",
+          "Bentonita húmeda seca dentro del eje de la bisagra",
+          "Desmontar pasador, lavar con agua tibia y secar"
+        ],
+        [
+          "Cae flácida sin ninguna resistencia",
+          "Muelle de torsión salido de su tope o partido",
+          "Recolocar pata del resorte o instalar muelle nuevo"
+        ],
+        [
+          "Cierra pero deja un hueco de 3-4 mm",
+          "Plástico de la tapa deformado o felpa despegada",
+          "Revisar tiras de sellado o alinear tope plástico"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo recolocar o cambiar el muelle de torsión paso a paso"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Extrae el tambor para acceder desde arriba",
+          "text": "Con el arenero desenchufado, retira la tapa y el cilindro. Verás la compuerta del cajón de residuos desde su cara superior."
+        },
+        {
+          "name": "Libera el pasador metálico de la bisagra",
+          "text": "Usa unos alicates de punta fina o un punzón pequeño para empujar el eje metálico lateralmente (algunos llevan un pequeño clip de retención). Sujeta la trampilla para que el muelle no salte."
+        },
+        {
+          "name": "Inspecciona el resorte y limpia el alojamiento",
+          "text": "Si el muelle está entero, limpia la arena del hueco. Si está partido por la humedad de la orina, mide el grosor del alambre (ej. **0,8-1,0 mm**), el diámetro interior y el ángulo entre patas para pedir un muelle de torsión inoxidable."
+        },
+        {
+          "name": "Monta con una vuelta de precarga",
+          "text": "Coloca el muelle en el eje apoyando una pata contra la carcasa fija y la otra contra la trampilla en sentido de cierre. Vuelve a introducir el pasador y verifica que cierra con un golpe suave y firme."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Aprovecha para revisar la felpa antifugas",
+      "text": "Ya que tienes la compuerta desmontada, comprueba las juntas del marco siguiendo el [mantenimiento de las tiras de sellado y felpa antifugas](/limpieza-y-olores/mantenimiento-de-las-tiras-de-sellado-y-felpa-antifugas/); una goma limpia garantiza que el muelle cierre al 100 % sin forzar el tambor."
+    },
+    {
+      "type": "h2",
+      "text": "Cómo comprobar la tensión final antes de cerrar el equipo"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Prueba de apertura manual:** Empuja la trampilla hacia abajo unos 45 grados y suéltala; debe regresar a su tope superior de forma inmediata y sin roces.",
+        "**Verificación de leva en el cilindro:** Comprueba que la pestaña plástica del tambor que empuja la compuerta no esté doblada ni gastada.",
+        "**Ciclo de prueba en vacío:** Monta el tambor sin arena y ejecuta un ciclo observando por el hueco del cajón que la puerta abre y cierra limpia."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas muelles de repuesto compatibles o un kit de herramientas de precisión con alicates de punta fina? Consulta las opciones disponibles en las tarjetas de Amazon integradas en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo lubricar la bisagra de la compuerta para que cierre más suave?",
+      "a": "Solo con un toque mínimo de lubricante seco PTFE o silicona seca tras lavarla. Nunca pongas aceite o grasa normal en la trampilla porque atrapará toda la arena que cae al cajón y la bloqueará en días."
+    },
+    {
+      "q": "¿Qué pasa si el tambor gira mientras la compuerta está atascada?",
+      "a": "Si la trampilla queda bloqueada en posición cerrada cuando el tambor intenta abrirla, el motor detectará sobrecorriente y detendrá el ciclo. Si queda abierta, los residuos caerán bien, pero el olor saldrá continuamente."
+    },
+    {
+      "q": "¿Se puede reparar si se rompió la pestaña plástica donde apoya el muelle?",
+      "a": "Sí, puedes perforar un micro-orificio de 1,5 mm justo al lado e insertar un pequeño tornillo o pasador metálico que sirva de nuevo tope para la pata del muelle."
+    }
+  ],
+  "related": [
+    "/limpieza-y-olores/como-evitar-que-la-compuerta-del-cajon-se-atasque-con-arena/",
+    "/limpieza-y-olores/olor-al-abrir-la-compuerta-durante-el-giro-como-reducirlo/",
+    "/limpieza-y-olores/mantenimiento-de-las-tiras-de-sellado-y-felpa-antifugas/",
+    "/repuestos-y-reparacion-diy/como-sustituir-el-ventilador-o-modulo-ionizador-cajon/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/reparacion-de-bisagra-o-muelle-de-la-compuerta-residuos.webp"
+}

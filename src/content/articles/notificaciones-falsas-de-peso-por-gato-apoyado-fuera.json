@@ -1,0 +1,119 @@
+{
+  "slug": "notificaciones-falsas-de-peso-por-gato-apoyado-fuera",
+  "pillar": "configuracion-y-problemas",
+  "path": "/configuracion-y-problemas/notificaciones-falsas-de-peso-por-gato-apoyado-fuera/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "peso falso gato apoyado borde arenero",
+  "title": "Por Qué la App Registra '1.2 kg' Cuando tu Gato Solo Mira Dentro del Arenero",
+  "seoTitle": "Por Qué la App Registra '1.2 kg' Cuando tu Gato Solo Mira Dentro del Arenero | arenerosinteligentes.com",
+  "metaDescription": "Descubre por qué la app marca pesos falsos de 1.2 kg cuando tu gato apoya solo las patas delanteras en el borde del arenero y cómo filtrar estas lecturas.",
+  "excerpt": "Explicación física de los pesajes parciales en básculas de areneros inteligentes cuando el felino curiosea apoyado en el escalón y cómo configurar la app para evitar falsas alertas.",
+  "quickAnswer": "La app registra **1,2 kg o pesos falsos** porque tu gato **apoya únicamente sus dos patas delanteras** en el escalón o borde frontal del arenero mientras mantiene las traseras en el suelo. Las **4 células de carga** suman solo esa fracción del peso corporal. Para evitarlo, coloca un **escalón externo independiente** (que no toque la base del robot) y activa el **filtrado de visitas cortas** en la aplicación.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Eye-level 35mm editorial lifestyle photograph: a curious tabby cat standing on a wooden floor and resting only its two front paws on the lower front rim of a sleek smart cat litter box while peeking inside, warm natural daylight. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Gato curioso apoyando solo sus dos patas delanteras en el escalón de entrada de un arenero inteligente"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Ver en el móvil una notificación de *Gato desconocido detectado: 1,3 kg* cuando tu único gato pesa 5 kg suele generar confusión o incluso susto si estás pendiente de su salud urinaria. Sin embargo, este comportamiento tiene una explicación puramente mecánica: el gato se ha acercado a inspeccionar, ha puesto las patas delanteras sobre el borde de entrada y el robot ha hecho exactamente lo que está programado para hacer."
+    },
+    {
+      "type": "h2",
+      "text": "La física del reparto de peso: por qué marca entre 1 y 2 kg"
+    },
+    {
+      "type": "p",
+      "text": "Para entenderlo, conviene recordar [cómo funcionan las 4 células de carga (strain gauge) de la báscula](/tecnologia-smart-pet/como-funcionan-las-4-celulas-de-carga-strain-gauge-de-la-bascula/). El chasis completo del arenero actúa como una plataforma de pesaje flotante. Cuando un gato de 4,5 kg apoya sus dos patas delanteras sobre el marco frontal o sobre un escalón enganchado al propio chasis, descarga entre el **25 % y el 40 % de su peso** sobre las células frontales (unos 1,1 a 1,8 kg), mientras el resto sigue en el suelo de la habitación."
+    },
+    {
+      "type": "table",
+      "caption": "Lecturas típicas de báscula según la postura del gato en la entrada",
+      "headers": [
+        "Postura del gato",
+        "Peso registrado en App (gato de 4,8 kg)",
+        "¿Dispara ciclo de limpieza?"
+      ],
+      "rows": [
+        [
+          "Solo apoya 2 patas delanteras < 5 s para oler",
+          "1,0 kg - 1,7 kg",
+          "Normalmente no (si el tiempo mínimo es >10 s)"
+        ],
+        [
+          "Apoya patas delanteras > 15 s mirando el tambor",
+          "1,2 kg - 1,9 kg",
+          "Sí en firmwares sin filtro de peso mínimo alto"
+        ],
+        [
+          "Pisa la rampa enganchada al chasis y da la vuelta",
+          "2,0 kg - 3,2 kg",
+          "Sí, suele confundir a la app al asignar perfil"
+        ],
+        [
+          "Entra con las 4 patas dentro del tambor",
+          "4,7 kg - 4,9 kg (peso real)",
+          "Sí, tras el tiempo de espera configurado"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo afectan estos pesajes falsos a hogares con varios gatos"
+    },
+    {
+      "type": "p",
+      "text": "Si convives con dos o tres felinos, las lecturas parciales de 1,5 kg o 2,3 kg pueden ensuciar las gráficas de tendencia semanal o asignarse por error al gato más pequeño. Si ya te cuesta entender [cómo distingue la app a dos gatos que pesan casi lo mismo](/configuracion-y-problemas/como-distingue-la-app-a-dos-gatos-que-pesan-casi-lo-mismo/), estos apoyos en el borde complican aún más el algoritmo de identificación."
+    },
+    {
+      "type": "h2",
+      "text": "4 soluciones prácticas para eliminar registros falsos de peso"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Usa un escalón o rampa independiente:** Si tu gato necesita ayuda para subir, no enganches la rampa al plástico del arenero; coloca una banqueta antideslizante o rampa autónoma separada 2 cm de la base para que no transmita peso a las células de carga.",
+        "**Activa el bloqueo de seguridad o filtro de duración mínima:** En apps como PETKIT o Whisker, los modelos recientes descartan visitas de menos de 10-15 segundos o pesos muy alejados del rango de tus perfiles.",
+        "**Descarta manualmente la lectura anómala:** Si tu aplicación permite reasignar o borrar registros atípicos en la gráfica de salud, elimina las entradas de 1,2 kg para no distorsionar la media mensual.",
+        "**Revisa si el problema es de apoyo en el suelo:** Si ves variaciones raras incluso cuando el gato está totalmente dentro, comprueba [por qué el arenero marca el peso incorrecto del gato](/configuracion-y-problemas/por-que-el-arenero-marca-peso-incorrecto-del-gato/) o aprende a [calibrar el arenero en suelos irregulares](/configuracion-y-problemas/calibrar-arenero-inteligente-en-suelos-irregulares/)."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Por qué es buena señal que el arenero detecte 1,2 kg al instante",
+      "text": "Aunque resulte molesto en las notificaciones, que el sistema registre incluso un apoyo ligero de 1,2 kg demuestra que las células de carga están bien taradas y son altamente sensibles. Esto garantiza que, si tu gato se asoma mientras el tambor está girando, la parada de seguridad actuará de inmediato."
+    },
+    {
+      "type": "cta",
+      "text": "¿Buscas una rampa independiente con bandeja atrapa-arena o un arenero con filtrado inteligente de pesaje como Petkit Pura Max 2 o Litter-Robot 4? Consulta las opciones en nuestras tarjetas de Amazon."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se puede configurar la app para que ignore cualquier peso inferior a 2 kg?",
+      "a": "Algunas aplicaciones permiten ocultar alertas de peso fuera del rango de tus gatos registrados o activar la opción de ignorar visitas breves, aunque por seguridad el sensor seguirá deteniendo el tambor si detecta cualquier cambio de peso durante el giro."
+    },
+    {
+      "q": "¿Las rampas oficiales que se encajan en la entrada provocan lecturas falsas?",
+      "a": "Sí, si la rampa cuelga del borde del arenero sin apoyar firme en el suelo (o apoya a medias), cada vez que el gato la pisa transmite parte de su peso a las células delanteras. Colocar la rampa apoyada de forma independiente en el suelo evita ese problema."
+    },
+    {
+      "q": "¿Puede el gato activar una limpieza inútil solo por apoyar las patas 3 segundos?",
+      "a": "En la mayoría de modelos actuales (como Pura Max 2 o Litter-Robot 4) el firmware exige una estancia mínima continua (de 10 a 15 segundos) antes de programar el ciclo de limpieza, precisamente para no gastar ciclos por simples curiosidades."
+    }
+  ],
+  "related": [
+    "/configuracion-y-problemas/por-que-el-arenero-marca-peso-incorrecto-del-gato/",
+    "/configuracion-y-problemas/como-distingue-la-app-a-dos-gatos-que-pesan-casi-lo-mismo/",
+    "/tecnologia-smart-pet/como-funcionan-las-4-celulas-de-carga-strain-gauge-de-la-bascula/",
+    "/configuracion-y-problemas/calibrar-arenero-inteligente-en-suelos-irregulares/",
+    "/configuracion-y-problemas/por-que-el-arenero-no-detecta-al-gato-al-entrar/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/notificaciones-falsas-de-peso-por-gato-apoyado-fuera.webp"
+}

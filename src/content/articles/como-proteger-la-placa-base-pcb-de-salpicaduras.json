@@ -1,0 +1,163 @@
+{
+  "slug": "como-proteger-la-placa-base-pcb-de-salpicaduras",
+  "pillar": "repuestos-y-reparacion-diy",
+  "path": "/repuestos-y-reparacion-diy/como-proteger-la-placa-base-pcb-de-salpicaduras/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "proteger placa electronica arenero de orina",
+  "title": "Cómo Proteger la Placa Electrónica Base de Salpicaduras al Limpiar tu Arenero",
+  "seoTitle": "Cómo Proteger la Placa Electrónica Base de Salpicaduras al Limpiar tu Arenero | arenerosinteligentes.com",
+  "metaDescription": "Aprende a proteger la placa electrónica (PCB) de tu arenero inteligente frente a orina y agua limpiando la base en seco y sellando juntas críticas.",
+  "excerpt": "Protocolo técnico de limpieza en seco de la base motorizada, sellado preventivo de uniones con silicona neutra y aislamiento de conectores para evitar cortocircuitos en la PCB.",
+  "quickAnswer": "Para **proteger la placa electrónica del arenero de orina** y agua, la base inferior **jamás debe sumergirse ni rociarse con agua a presión**: limpia exclusivamente con un **paño de microfibra apenas humedecido en alcohol isopropílico o limpiador enzimático** y seca al instante. Además, aplica **cinta selladora impermeable o cordón fino de silicona neutra** en las juntas perimetrales del alojamiento del tambor y protege las celdas de carga de la báscula frente a derrames laterales.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Eye-level 35mm editorial documentary photograph: person carefully wiping the dry lower motorized base of a modern white smart cat litter box using a clean dry microfiber cloth while the detachable drum sits rinsed apart in the background, bright modern laundry room with natural daylight, wooden countertop. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Persona limpiando en seco con paño de microfibra la base electrónica de un arenero inteligente con el tambor desmontado"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "La causa número uno de muerte prematura en un arenero autolimpiable no es el desgaste del motor ni la rotura del plástico, sino la corrosión electrolítica de la **placa de circuito impreso (PCB)** alojada en la base. La orina felina contiene urea, sales minerales y amoníaco altamente conductores que, al filtrarse por una junta mal asentada o combinarse con un lavado descuidado con manguera, sulfatan las pistas de cobre en cuestión de días. Si quieres evitar averías irreversibles en modelos como el [Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/), el **Litter-Robot 4** o el **Neakasa M1**, necesitas separar estrictamente el lavado húmedo del cilindro de la higiene en seco del chasis inferior."
+    },
+    {
+      "type": "h2",
+      "text": "Dónde se esconde la electrónica vulnerable y por qué entra líquido"
+    },
+    {
+      "type": "p",
+      "text": "En la mayoría de robots sanitarios de tambor rotatorio, la base alberga cuatro subsistemas críticos: la **placa madre con el módulo WiFi/BLE**, el **motor reductor de 12V/24V**, las **cuatro galgas extensiométricas (celdas de carga)** en las patas y los **sensores de efecto Hall** o infrarrojos que detectan la posición cero del cilindro. Cuando ocurre una [filtración de orina debajo del tambor](/limpieza-y-olores/filtracion-de-orina-debajo-del-tambor-causas-y-solucion/) o cuando el usuario rocía limpiador directamente sobre el hueco de los rodillos, el líquido desciende por gravedad hacia los conectores JST de la PCB y provoca lecturas erráticas de peso o fallos de sobrecorriente."
+    },
+    {
+      "type": "table",
+      "caption": "Zonas vulnerables de la base electrónica, nivel de riesgo y método de protección recomendado",
+      "headers": [
+        "Componente en la base",
+        "Grado de protección IP habitual",
+        "Riesgo ante orina o agua",
+        "Medida preventiva recomendada"
+      ],
+      "rows": [
+        [
+          "Placa base (PCB) y módulo WiFi",
+          "IPX0 (sin sellado en carcasa interna)",
+          "Sulfatación de pines y cortocircuito en 5V/12V",
+          "Limpieza exclusiva en seco; barniz dieléctrico opcional en reparaciones"
+        ],
+        [
+          "Celdas de carga (báscula en patas)",
+          "IPX2 (protección mínima contra goteo)",
+          "Deriva de peso constante o error de gato fantasma",
+          "No arrastrar la base sobre suelo húmedo; secar charcos al instante"
+        ],
+        [
+          "Sensores ópticos / infrarrojos",
+          "Ventana acrílica sellada",
+          "Opacidad por sarro de orina o humedad interna",
+          "Limpiar solo con bastoncillo seco o alcohol isopropílico al 99 %"
+        ],
+        [
+          "Conector de alimentación DC",
+          "Abierto en parte trasera",
+          "Óxido en el pin central y reinicios aleatorios",
+          "Desenchufar antes de limpiar y cubrir con tapón de silicona temporal"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Protocolo seguro para limpiar la base en seco sin dañar la PCB"
+    },
+    {
+      "type": "p",
+      "text": "Antes de tocar un solo paño, consulta nuestra guía sobre [cómo desmontar y lavar el tambor sin mojar la base](/limpieza-y-olores/como-desmontar-y-lavar-el-tambor-sin-mojar-la-base/). Mientras el cilindro se escurre en la bañera o terraza, aplica esta secuencia exacta sobre la unidad motorizada:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Desconexión eléctrica y descarga residual",
+          "text": "Desenchufa el transformador de corriente tanto de la pared como del puerto trasero del arenero y espera 30 segundos para que se descarguen los condensadores de la placa."
+        },
+        {
+          "name": "Aspirado de arena fina y polvo en carriles",
+          "text": "Utiliza una boquilla estrecha de aspirador o un pincel suave para retirar los granos de bentonita alojados alrededor del engranaje motriz y las guías del cajón; nunca soples con aire húmedo."
+        },
+        {
+          "name": "Desinfección controlada con paño casi seco",
+          "text": "Pulveriza limpiador enzimático neutro o alcohol isopropílico sobre un paño de microfibra limpio —nunca directamente sobre el plástico de la base— y repasa la cuna superior."
+        },
+        {
+          "name": "Limpieza óptica de sensores",
+          "text": "Pasa un bastoncillo de algodón ligeramente humedecido en alcohol isopropílico por los ojos infrarrojos o sensores de seguridad y seca con el extremo opuesto."
+        },
+        {
+          "name": "Reposo ventilado antes de rearmar",
+          "text": "Deja la base abierta durante 15 minutos en una estancia seca antes de volver a encajar el tambor y conectar el cable de alimentación."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Sellado preventivo de juntas con tiras impermeables"
+    },
+    {
+      "type": "p",
+      "text": "Si convives con un gato que orina contra las paredes laterales del tambor o de pie, el sellado de fábrica entre el borde inferior de la boca y la carcasa puede resultar insuficiente. Instalar **tiras selladoras impermeables de espuma EPDM o silicona autoadhesiva** de 2 a 3 mm de grosor en el labio perimetral del chasis crea una barrera física que desvía cualquier goteo hacia el exterior del alojamiento electrónico, facilitando además que el líquido quede retenido sobre una alfombrilla impermeable."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Nunca uses pistola de agua, ducha ni toallitas muy empapadas en la base",
+      "text": "Incluso si la ficha técnica indica que la cuna superior es lavable con paño húmedo, el agua que entra por los orificios de los tornillos o por la ranura del engranaje principal no tiene drenaje inferior. Si ya ocurrió un derrame accidental, no enciendas el robot: desenchufa, abre la tapa inferior si estás fuera de garantía y seca con ventilador frío durante 48 horas."
+    },
+    {
+      "type": "h3",
+      "text": "Cuidado con los suelos recién fregados y las patas con báscula"
+    },
+    {
+      "type": "p",
+      "text": "Muchas averías de placa base ocurren sin que el gato haya orinado fuera: basta con fregar el suelo del baño y volver a apoyar el arenero antes de que las baldosas estén secas. La humedad asciende por capilaridad a través de las patas de goma donde se alojan las galgas de peso, alterando la impedancia del circuito y provocando errores continuos de tara."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Usa siempre una alfombrilla de EVA impermeable debajo de toda la huella de la base**, no solo frente a la entrada, para aislar las cuatro patas de condensación o fregados.",
+        "**Revisa las juntas de goma del tambor cada 3 meses:** si están resecas o deformadas, sustitúyelas antes de que filtren humedad hacia el hueco del motor.",
+        "**Evita sprays desinfectantes con lejía o amoníaco:** sus vapores corroen las soldaduras sin plomo de la PCB y resecan las cintas adhesivas internas."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas tiras selladoras impermeables, paños de microfibra de alta absorción o limpiadores enzimáticos seguros para mantener la electrónica de tu arenero intacta? Consulta las recomendaciones disponibles en las tarjetas de Amazon de esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo aplicar spray dieléctrico o barniz tropicalizado sobre la placa base para impermeabilizarla?",
+      "a": "Solo si el arenero ya está fuera de garantía y sabes desmontar la carcasa sin romper pestañas. Se puede aplicar recubrimiento conformado (conformal coating) acrílico sobre la PCB evitando tapar conectores, botones táctiles, zumbadores y sensores ópticos, aunque para la mayoría de usuarios basta con limpieza en seco y sellado perimetral."
+    },
+    {
+      "q": "¿Qué hago si le cayó orina dentro de la base y el arenero ya no enciende?",
+      "a": "Desenchúfalo inmediatamente para frenar la electrólisis. Si está en garantía, documenta el caso sin abrir precintos; si ya venció, desmonta la tapa inferior, limpia los restos secos con alcohol isopropílico al 99 % y un cepillo antiestático, deja secar 48 horas y verifica si vuelve a encender."
+    },
+    {
+      "q": "¿El alcohol de farmacia de 70° sirve para limpiar los contactos de la placa electrónica?",
+      "a": "No es recomendable porque contiene un 30 % de agua y excipientes que dejan residuos conductores. Para limpiar sensores ópticos o zonas cercanas a la electrónica utiliza siempre alcohol isopropílico puro (99 %) de evaporación rápida y sin residuos."
+    },
+    {
+      "q": "¿Cada cuánto tiempo conviene revisar el hueco inferior de la base?",
+      "a": "Lo ideal es inspeccionar la cuna bajo el tambor cada 15 a 30 días coincidiendo con el cambio completo de arena. Detectar a tiempo unas pocas gotas secas o polvo acumulado evita que se forme una pasta conductora alrededor del engranaje."
+    }
+  ],
+  "related": [
+    "/limpieza-y-olores/como-desmontar-y-lavar-el-tambor-sin-mojar-la-base/",
+    "/limpieza-y-olores/filtracion-de-orina-debajo-del-tambor-causas-y-solucion/",
+    "/resenas-areneros/petkit-pura-max-2/",
+    "/repuestos-y-reparacion-diy/como-abrir-el-cajon-si-se-atasco-con-un-objeto/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-proteger-la-placa-base-pcb-de-salpicaduras.webp"
+}

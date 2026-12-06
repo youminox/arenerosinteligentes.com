@@ -1,0 +1,144 @@
+{
+  "slug": "gatos-ancianos-con-demencia-felina-y-arenero",
+  "pillar": "adaptacion-y-comportamiento",
+  "path": "/adaptacion-y-comportamiento/gatos-ancianos-con-demencia-felina-y-arenero/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "disfuncion cognitiva felina y transicion a caja robot",
+  "title": "Gatos Ancianos con Disfunción Cognitiva (Demencia) y Areneros Inteligentes: Guía de Ayuda",
+  "seoTitle": "Gatos Ancianos con Disfunción Cognitiva (Demencia) y Areneros Inteligentes: Guía de Ayuda | arenerosinteligentes.com",
+  "metaDescription": "Cómo adaptar una caja robot para gatos con disfunción cognitiva felina: ubicación fija, luz nocturna cálida, entrada baja de 13.5 cm y ciclos manuales.",
+  "excerpt": "El síndrome de disfunción cognitiva felina afecta a más del 50 % de los gatos mayores de 15 años. Aprende a adaptar el entorno, la iluminación y los ciclos del arenero automático para evitar desorientación nocturna.",
+  "quickAnswer": "Ante la **disfunción cognitiva felina y la transición a caja robot**, la regla de oro es mantener **ubicación inamovible**, **iluminación nocturna suave** y un **acceso bajo sin obstáculos** (como los **13.5 cm** del **MeoWant MW-SC01** o una rampa ancha). Además, conviene ampliar el retardo de giro a **20-30 minutos** o usar programación diurna para que el movimiento del tambor no desoriente al gato de noche.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Photorealistic editorial interior photo of a calm senior domestic cat approaching a low-entry self-cleaning smart litter box softly illuminated by a warm ambient nightlight in a quiet hallway, natural evening shadows, warm wood floor, crisp details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Gato senior tranquilo acercándose a un arenero inteligente de entrada baja iluminado suavemente por la noche"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A partir de los **11 a 15 años**, muchos gatos desarrollan el **Síndrome de Disfunción Cognitiva Felina (SDC)**, un deterioro neurodegenerativo comparable al alzhéimer humano que altera la memoria espacial, el ciclo sueño-vigilia y la orientación nocturna. En el hogar, uno de los primeros signos aparece junto a la bandeja sanitaria: el gato maúlla desorientado en el pasillo, olvida dónde estaba el baño o entra y sale sin recordar qué iba a hacer. Abordar la **disfunción cognitiva felina y la transición a caja robot** exige priorizar la previsibilidad sensorial por encima de la automatización agresiva."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué un gato con demencia senil se bloquea frente a un arenero nuevo"
+    },
+    {
+      "type": "p",
+      "text": "Un felino con deterioro cognitivo procesa con lentitud los cambios de volumen, olor y ruido. Si sustituyes de golpe su bandeja abierta por una esfera motorizada alta, su mapa mental se rompe. Además, la demencia suele convivir con pérdida auditiva, cataratas nucleares y dolor articular, por lo que conviene aplicar primero las pautas de nuestra [guía de adaptación para gatos senior con artrosis al arenero automático](/adaptacion-y-comportamiento/adaptacion-gatos-senior-mayores-con-artrosis-al-arenero-automatico/)."
+    },
+    {
+      "type": "h3",
+      "text": "El papel crítico de la orientación espacial y la luz crepuscular"
+    },
+    {
+      "type": "p",
+      "text": "Durante la madrugada se concentran la mayoría de episodios de confusión y vocalización en gatos con SDC. Colocar un punto de luz cálida de bajo consumo (entre **2200 K y 2700 K**) junto al umbral evita que la boca oscura del tambor parezca un hueco amenazante. Puedes revisar cómo ubicar el foco sin deslumbrar en nuestro artículo sobre [iluminación nocturna para que tu gato encuentre el arenero](/hogar-y-ubicacion/iluminacion-nocturna-para-que-tu-gato-encuentre-el-arenero/)."
+    },
+    {
+      "type": "table",
+      "caption": "Ajustes recomendados del arenero inteligente según la fase de disfunción cognitiva",
+      "headers": [
+        "Síntoma observado en casa",
+        "Impacto en el uso del arenero",
+        "Configuración técnica en la App",
+        "Adaptación física recomendada"
+      ],
+      "rows": [
+        [
+          "Desorientación nocturna y maullidos",
+          "No localiza la entrada en habitaciones a oscuras",
+          "Activar luz interior LED tenue si el modelo la incluye",
+          "Luz nocturna cálida con sensor crepuscular a 1 metro"
+        ],
+        [
+          "Olvida si ya usó la bandeja y reentra",
+          "Riesgo de sobresalto si el tambor empieza a girar",
+          "Retardo pre-ciclo de 20-30 min + modo No Molestar nocturno",
+          "Mantener arena a 4 cm con olor familiar las 2 primeras semanas"
+        ],
+        [
+          "Rigidez en cuartos traseros y duda al subir",
+          "Orina justo delante de la puerta del robot",
+          "Programar limpiezas solo en horario diurno supervisado",
+          "Elegir entrada de 13.5 cm (MeoWant MW-SC01) o rampa suave"
+        ],
+        [
+          "Ansiedad ante objetos cerrados",
+          "Rechazo a meter la cabeza dentro de cúpulas oscuras",
+          "Desactivar avisos sonoros y pitidos del panel",
+          "Priorizar modelos abiertos o de boca amplia sin cortina"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Protocolo paso a paso para introducir la caja robot sin confundir al gato"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Conserva la ubicación exacta del baño anterior",
+          "text": "Nunca aproveches la compra del robot para mover el arenero de habitación. Coloca la caja inteligente exactamente donde estaba la bandeja vieja y sitúa esta última pegada al lado durante 10 a 14 días."
+        },
+        {
+          "name": "Elige umbral bajo y rampa de pendiente suave",
+          "text": "En modelos como el MeoWant MW-SC01 (13.5 cm de entrada) el gato entra caminando. Si usas un tambor más alto, añade una rampa antideslizante estable siguiendo las opciones de nuestra comparativa de [mejores areneros de entrada baja para gatos mayores](/mejores-areneros/mejores-areneros-entrada-baja-gatos-mayores-senior/)."
+        },
+        {
+          "name": "Trabaja en modo manual y programa ciclos diurnos",
+          "text": "Durante las primeras tres semanas, mantén el giro automático desactivado y pulsa la limpieza desde la app solo cuando el gato esté descansando en otra estancia, lejos del sonido del motor."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Truco olfativo para reforzar la memoria espacial",
+      "text": "Traslada dos o tres cucharadas de arena usada limpia de grumos desde su bandeja antigua al tambor nuevo y evita arenas con perfumes intensos. Un olor neutro y familiar actúa como ancla cognitiva cuando el gato senior explora de noche."
+    },
+    {
+      "type": "h2",
+      "text": "Cómo aprovechar el registro de la App para el seguimiento geriátrico"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Control de visitas nocturnas:** un aumento repentino de entradas entre las 00:00 y las 06:00 puede indicar desorientación, pero también dolor articular o poliuria renal.",
+        "**Verificación de estancias largas sin resultado:** si entra varias veces seguidas y permanece más de dos minutos, revisa con el veterinario posible estreñimiento o infección urinaria.",
+        "**Báscula semanal integrada:** detectar una pérdida gradual de 150-200 g en un mes ayuda a ajustar dieta y medicación geriátrica a tiempo."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Buscas un arenero automático con entrada ultrabaja y funcionamiento silencioso para tu gato senior? Consulta nuestro Asesor IA o revisa las fichas de modelos accesibles disponibles en la web."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Es buena idea cambiar a un arenero inteligente si mi gato ya tiene síntomas avanzados de demencia?",
+      "a": "Solo si el cambio se hace de forma muy gradual, manteniendo su bandeja antigua al lado sin retirarla hasta que use el robot con total naturalidad durante al menos dos semanas seguidas. En fases muy avanzadas con desorientación severa, es preferible dejar el robot en modo de limpieza programada diurna o conservar una bandeja baja abierta fija."
+    },
+    {
+      "q": "¿Por qué mi gato anciano entra al arenero automático, se queda quieto mirando y sale sin hacer nada?",
+      "a": "En la disfunción cognitiva felina es frecuente que el gato olvide la secuencia motora o se distraiga con un estímulo nuevo (como el LED del panel o el reflejo del tambor). Apagar las luces de estado brillantes y mantener una rutina tranquila en la habitación reduce estos bloqueos."
+    },
+    {
+      "q": "¿Qué nivel de arena conviene dejar en el tambor para un gato senior desorientado?",
+      "a": "Entre 3.5 y 4 cm de arena aglomerante fina sin aroma. Proporciona una pisada firme que da seguridad al gato mayor y evita que se hunda al girar el cuerpo."
+    }
+  ],
+  "related": [
+    "/adaptacion-y-comportamiento/adaptacion-gatos-senior-mayores-con-artrosis-al-arenero-automatico/",
+    "/hogar-y-ubicacion/iluminacion-nocturna-para-que-tu-gato-encuentre-el-arenero/",
+    "/mejores-areneros/mejores-areneros-entrada-baja-gatos-mayores-senior/",
+    "/adaptacion-y-comportamiento/miedo-al-sonido-del-motor-vs-caida-de-arena/",
+    "/salud-e-higiene-felina/artritis-felina-y-reduccion-de-visitas-nocturnas/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/gatos-ancianos-con-demencia-felina-y-arenero.webp"
+}

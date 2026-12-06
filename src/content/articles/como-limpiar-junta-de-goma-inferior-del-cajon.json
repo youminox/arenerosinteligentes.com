@@ -1,0 +1,125 @@
+{
+  "slug": "como-limpiar-junta-de-goma-inferior-del-cajon",
+  "pillar": "limpieza-y-olores",
+  "path": "/limpieza-y-olores/como-limpiar-junta-de-goma-inferior-del-cajon/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "limpiar goma sellado cajon arenero",
+  "title": "Limpieza e Hidratación de las Juntas de Silicona del Cajón para un Sellado Hermético",
+  "seoTitle": "Limpieza e Hidratación de las Juntas de Silicona del Cajón para un Sellado Hermético | arenerosinteligentes.com",
+  "metaDescription": "Mantén el sellado hermético de tu arenero automático limpiando e hidratando las juntas de silicona y goma del cajón sin resecarlas. Evita fugas de olor.",
+  "excerpt": "Guía de mantenimiento para burletes de goma, tiras de silicona y felpas antifugas del cajón inferior para impedir que escape olor entre giros.",
+  "quickAnswer": "Para **limpiar la goma de sellado del cajón del arenero** sin resecarla, retira el polvo de arena con un pincel seco y pasa una **toallita neutra sin alcohol** por todo el perímetro. Nunca uses alcohol, lejía ni acetona sobre la silicona o el EPDM; cada 2 o 3 meses puedes hidratar el labio de goma con una gota mínima de **vaselina pura o silicona alimentaria** aplicada con papel y retirada en exceso.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Macro photograph of a clean gray silicone perimeter sealing gasket along the upper rim of a white automatic cat litter waste drawer, crisp indoor lighting, photorealistic detail, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Detalle de la junta perimetral de silicona gris limpia en el borde de un cajón de residuos"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Muchos robots sanitarios presumen de un cajón inferior sellado contra olores, pero al cabo de seis meses empiezan a dejar escapar un olor constante incluso recién cambiada la bolsa. Casi siempre el fallo no está en el filtro de carbón, sino en el polvo mineral acumulado sobre el burlete perimetral. Saber **limpiar goma sellado cajon arenero** devuelve la estanqueidad del cierre."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué una junta sucia o reseca rompe el sellado del cajón"
+    },
+    {
+      "type": "p",
+      "text": "La junta de goma o silicona que rodea la boca del cajón inferior (o la compuerta basculante superior) necesita un contacto continuo y elástico contra el chasis para bloquear el paso del aire cargado de amoníaco. Bastan unos pocos granos de bentonita aplastados en una esquina o un labio de goma agrietado por alcohol para crear una rendija de 1 mm por donde sube el olor, especialmente cuando el tambor gira, como analizamos en [olor al abrir la compuerta durante el giro y cómo reducirlo](/limpieza-y-olores/olor-al-abrir-la-compuerta-durante-el-giro-como-reducirlo/)."
+    },
+    {
+      "type": "table",
+      "caption": "Cuidado correcto según el tipo de sellado en el cajón de residuos",
+      "headers": [
+        "Tipo de junta",
+        "Limpieza semanal",
+        "Hidratación / Protección",
+        "Producto prohibido"
+      ],
+      "rows": [
+        [
+          "Silicona blanda perimetral",
+          "Toallita sin alcohol o paño húmedo",
+          "Cada 3 meses (capa microscópica de silicona pura)",
+          "Alcohol, lejía y disolventes"
+        ],
+        [
+          "Caucho EPDM negro",
+          "Brocha seca + agua tibia con jabón neutro",
+          "Vaselina neutra muy ligera y secado",
+          "Aceites esenciales y amoníaco"
+        ],
+        [
+          "Tiras de felpa / cepillo antifugas",
+          "Aspirador con boquilla estrecha",
+          "No aplicar grasas (atrapan polvo)",
+          "Mojar en exceso (despega adhesivo)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Rutina de limpieza e hidratación en 3 pasos"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Barre en seco los granos incrustados",
+          "text": "Con el cajón fuera, pasa un pincel suave o aspirador por el canal donde encaja la goma y por los carriles laterales. Si frotas con un paño mojado antes de quitar la arena, crearás lodo en las esquinas."
+        },
+        {
+          "name": "Limpia la goma con toallita neutra",
+          "text": "Desliza una toallita veterinaria sin alcohol (o paño con agua jabonosa neutra) pellizcando suavemente el labio de silicona para retirar la película grasa y el polvo fino."
+        },
+        {
+          "name": "Hidrata solo si notas rigidez y comprueba el cierre",
+          "text": "Si la goma tiene más de un año y se nota áspera, frota una gota mínima de aceite de silicona alimentaria en un papel y pásala por la junta, retirando todo residuo brillante para que no atrape arena. Verifica además que la compuerta superior cierre suave siguiendo los consejos de [cómo evitar que la compuerta del cajón se atasque con arena](/limpieza-y-olores/como-evitar-que-la-compuerta-del-cajon-se-atasque-con-arena/)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Atención a las tiras de felpa desgastadas",
+      "text": "En modelos que combinan goma con tiras de felpa adheridas (como Litter-Robot o ciertos clones), la felpa aplastada o despegada no se recupera limpiándola. Revisa nuestra guía sobre [mantenimiento de las tiras de sellado y felpa antifugas](/limpieza-y-olores/mantenimiento-de-las-tiras-de-sellado-y-felpa-antifugas/) para sustituirlas a tiempo."
+    },
+    {
+      "type": "h2",
+      "text": "Comprobación rápida de estanqueidad tras el montaje"
+    },
+    {
+      "type": "p",
+      "text": "Al volver a deslizar el cajón hasta el fondo, asegúrate de escuchar el clic limpio de encaje sin tener que empujar con fuerza. Si notas resistencia elástica excesiva, comprueba que la bolsa nueva no esté haciendo pliegues justo sobre el labio de silicona."
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas tiras de sellado de repuesto o toallitas neutras sin alcohol para mantener hermético el cajón de tu robot? Consulta a nuestro Asesor IA o revisa las opciones en Amazon."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar spray multiusos WD-40 para lubricar las gomas del cajón?",
+      "a": "No. El WD-40 tradicional es un derivado del petróleo con disolventes que hinchan y degradan muchas gomas y plásticos ABS, además de desprender un olor fuerte molesto para el gato."
+    },
+    {
+      "q": "¿Cómo sé si la junta de silicona del cajón ya está deformada y toca cambiarla?",
+      "a": "Cierra el cajón vacío con una linterna encendida dentro (en una habitación a oscuras): si ves fugas de luz por el borde superior o esquinas, o si la goma está ondulada y no recupera su forma, toca reemplazarla."
+    },
+    {
+      "q": "¿La bolsa de basura debe quedar por encima o por debajo de la junta de goma?",
+      "a": "Siempre bien remetida en sus clips o marco interior sin pellizcar la junta perimetral; si el plástico de la bolsa queda arrugado sobre la goma, rompe el sellado hermético."
+    }
+  ],
+  "related": [
+    "/limpieza-y-olores/mantenimiento-de-las-tiras-de-sellado-y-felpa-antifugas/",
+    "/limpieza-y-olores/como-evitar-que-la-compuerta-del-cajon-se-atasque-con-arena/",
+    "/limpieza-y-olores/olor-al-abrir-la-compuerta-durante-el-giro-como-reducirlo/",
+    "/limpieza-y-olores/control-olores-arenero-en-verano-ola-de-calor/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-limpiar-junta-de-goma-inferior-del-cajon.webp"
+}

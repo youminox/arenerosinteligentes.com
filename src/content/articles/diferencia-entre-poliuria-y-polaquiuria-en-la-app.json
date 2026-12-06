@@ -1,0 +1,143 @@
+{
+  "slug": "diferencia-entre-poliuria-y-polaquiuria-en-la-app",
+  "pillar": "salud-e-higiene-felina",
+  "path": "/salud-e-higiene-felina/diferencia-entre-poliuria-y-polaquiuria-en-la-app/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "poliuria vs polaquiuria gato en app arenero",
+  "title": "Poliuria vs Polaquiuria en la App del Arenero: Dos Síntomas Muy Distintos",
+  "seoTitle": "Poliuria vs Polaquiuria en la App del Arenero: Dos Síntomas Muy Distintos | arenerosinteligentes.com",
+  "metaDescription": "Distingue poliuria (mucha orina) de polaquiuria (muchas visitas con pocas gotas) en la App de tu arenero inteligente y qué datos llevar al veterinario.",
+  "excerpt": "Cómo interpretar correctamente los gráficos de frecuencia, duración y peso de tu arenero inteligente para diferenciar un aumento real de volumen urinario de visitas frecuentes improductivas.",
+  "quickAnswer": "En la App del arenero, la **poliuria** se refleja como **mayor volumen total de orina** (grumos mucho más grandes y pesados, mayor gasto de arena y consumo rápido del cajón), mientras que la **polaquiuria** aparece como **un pico de visitas muy frecuentes y a menudo prolongadas o repetidas en minutos** pero con grumos diminutos o inexistentes.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Clean photorealistic editorial scene of a smartphone on a bright wooden table showing two distinct clean usage bar patterns alongside a healthy alert tabby cat sitting calmly near a modern white smart litter box, soft natural daylight, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Smartphone mostrando dos patrones de uso distintos junto a un gato atento y un arenero inteligente"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cuando la aplicación de tu arenero inteligente empieza a registrar **8, 12 o 15 entradas en 24 horas**, el primer impulso suele ser pensar simplemente que «el gato está orinando mucho». Sin embargo, en clínica felina esa frase mezcla dos fenómenos opuestos que apuntan a órganos y urgencias completamente distintas: la **poliuria** y la **polaquiuria**."
+    },
+    {
+      "type": "h2",
+      "text": "Qué es la poliuria y cómo se ve en los datos del robot"
+    },
+    {
+      "type": "p",
+      "text": "La **poliuria** es un aumento real del volumen de orina producido por los riñones a lo largo del día. Un gato sano suele producir entre **20 y 45 ml/kg/día**; cuando supera los **50 ml/kg/día**, la diferencia física dentro del tambor es evidente. En la App verás un incremento moderado o alto de visitas (**4 a 7 al día** en lugar de 2-3), pero sobre todo notarás en el cajón **aglomerados enormes y pesados**, un descenso acelerado del nivel de arena y una necesidad mucho más frecuente de vaciar la bolsa."
+    },
+    {
+      "type": "p",
+      "text": "Este patrón suele ir acompañado de **polidipsia** (beber más agua) y aparece con frecuencia en cuadros metabólicos o renales. Si observas grumos gigantes de forma sostenida durante varios días, te resultará útil revisar cómo se comporta la [insuficiencia renal crónica y el aumento del volumen de orina](/salud-e-higiene-felina/insuficiencia-renal-cronica-y-aumento-del-volumen-de-orina-poliuria/) en los registros automáticos."
+    },
+    {
+      "type": "h2",
+      "text": "Qué es la polaquiuria y por qué puede indicar urgencia"
+    },
+    {
+      "type": "p",
+      "text": "La **polaquiuria** consiste en acudir muchas veces al arenero para expulsar **cantidades mínimas o apenas unas gotas**, normalmente por irritación, inflamación o espasmo de la vejiga y la uretra. En la telemetría de tu App verás **ráfagas de visitas separadas por pocos minutos** (por ejemplo, 5 entradas en 40 minutos), a menudo con tiempos de permanencia largos (**más de 90 segundos**) mientras el gato hace esfuerzo sin éxito."
+    },
+    {
+      "type": "table",
+      "caption": "Comparativa de telemetría en la App: poliuria frente a polaquiuria",
+      "headers": [
+        "Indicador observable",
+        "Poliuria (mucho volumen)",
+        "Polaquiuria (mucha frecuencia, poco volumen)"
+      ],
+      "rows": [
+        [
+          "Número de visitas en 24 h",
+          "Moderadamente alto (4 a 7/día)",
+          "Muy alto o en ráfagas (8 a 20+/día)"
+        ],
+        [
+          "Duración por visita en la App",
+          "Normal o algo larga (45-70 s) con salida tranquila",
+          "Muy corta por molestia o muy larga (> 90 s) con esfuerzo"
+        ],
+        [
+          "Tamaño de los grumos en el cajón",
+          "Muy grandes, húmedos y pesados",
+          "Diminutos (tamaño moneda) o nulos (visitas en blanco)"
+        ],
+        [
+          "Consumo de agua en fuente",
+          "Claramente aumentado",
+          "Normal o ligeramente reducido por estrés"
+        ],
+        [
+          "Nivel de urgencia clínica",
+          "Consulta veterinaria programada en días",
+          "Urgencia inmediata si es macho o no sale orina"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo cruzar la duración de visita con el peso del cajón"
+    },
+    {
+      "type": "p",
+      "text": "Los areneros con cámara IA o sensores de duración de estancia aportan una pista clave: la **cadencia**. Si tu gato entra 10 veces en una tarde pero al abrir el cajón solo hay un par de bolitas minúsculas de arena húmeda, estás ante polaquiuria o estranguria (micción dolorosa). En machos, este patrón obliga a descartar cuanto antes una [obstrucción uretral en gatos macho mediante la alerta de la App](/salud-e-higiene-felina/obstruccion-uretral-en-gatos-macho-la-alerta-vital-de-la-app/)."
+    },
+    {
+      "type": "p",
+      "text": "También es habitual que la inflamación vesical curse por brotes ligados al estrés ambiental. Para entender cómo evoluciona la inflamación de la vejiga en el historial semanal, consulta nuestra guía sobre [cómo detectar cistitis felina con un arenero inteligente](/salud-e-higiene-felina/como-detectar-cistitis-felina-con-arenero-inteligente/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Consulta siempre con un veterinario",
+      "text": "Aunque las gráficas de la App ayudan a describir con precisión lo que ocurre en casa, esta información **no sustituye el diagnóstico ni la consulta con un médico veterinario colegiado**. Si un gato entra repetidamente sin expulsar orina o maúlla en el tambor, acude a urgencias veterinarias de inmediato."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Revisar el intervalo entre visitas",
+          "text": "Comprueba en el historial diario si las entradas están repartidas de forma uniforme (típico de poliuria) o agrupadas en bloques de pocos minutos (típico de polaquiuria)."
+        },
+        {
+          "name": "Inspeccionar el cajón tras 24 horas",
+          "text": "Abre la papelera antes de cambiar la bolsa y observa si los grumos son voluminosos y pesados o diminutos y secos."
+        },
+        {
+          "name": "Anotar consumo de agua y exportar capturas",
+          "text": "Haz captura de pantalla de los últimos 7 días de visitas y compártela con tu veterinario indicando si el gato bebe más de lo habitual."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Explora nuestra selección de areneros inteligentes con telemetría avanzada de duración y cámara IA para detectar cambios urinarios desde el primer día."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puede un gato tener poliuria y polaquiuria al mismo tiempo?",
+      "a": "Sí, en algunos casos (por ejemplo, una infección urinaria secundaria a diabetes o enfermedad renal) el gato produce más volumen total de orina y además siente urgencia frecuente por inflamación de la vejiga."
+    },
+    {
+      "q": "¿Por qué la App marca una visita de 0 segundos o muy corta cuando el gato tiene polaquiuria?",
+      "a": "Algunos gatos con dolor vesical entran, apoyan las patas delanteras, sienten escozor al intentar orinar y salen enseguida, haciendo que el sensor registre múltiples entradas breves sin deposición."
+    },
+    {
+      "q": "¿El arenero inteligente mide exactamente los mililitros de orina?",
+      "a": "No mide mililitros directos de orina, pero sí registra el número de visitas, la duración de cada estancia y, en modelos con cámara o báscula de cajón, el incremento de peso de residuos tras el ciclo."
+    }
+  ],
+  "related": [
+    "/salud-e-higiene-felina/insuficiencia-renal-cronica-y-aumento-del-volumen-de-orina-poliuria/",
+    "/salud-e-higiene-felina/obstruccion-uretral-en-gatos-macho-la-alerta-vital-de-la-app/",
+    "/salud-e-higiene-felina/como-detectar-cistitis-felina-con-arenero-inteligente/",
+    "/salud-e-higiene-felina/uso-de-perlas-hidrofobicas-kit4cat-en-arenero-robot/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/diferencia-entre-poliuria-y-polaquiuria-en-la-app.webp"
+}

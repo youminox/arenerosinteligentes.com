@@ -1,0 +1,117 @@
+{
+  "slug": "diarrea-por-cambio-de-pienso-registro-en-app",
+  "pillar": "salud-e-higiene-felina",
+  "path": "/salud-e-higiene-felina/diarrea-por-cambio-de-pienso-registro-en-app/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "diarrea por cambio de comida gato arenero",
+  "title": "Cambio de Pienso y Heces Blandas: Cómo Ajustar tu Arenero Inteligente Durante la Transición",
+  "seoTitle": "Cambio de Pienso y Heces Blandas: Cómo Ajustar tu Arenero Inteligente Durante la Transición | arenerosinteligentes.com",
+  "metaDescription": "Cómo ajustar tu arenero inteligente si hay diarrea por cambio de comida en tu gato: sube el retardo a 15 min, usa bentonita rápida y vigila la transición.",
+  "excerpt": "Un cambio brusco de dieta altera las heces en 24-48 horas. Aprende a configurar el temporizador de aglomeración para proteger el tambor y saber cuándo volver atrás.",
+  "quickAnswer": "Si aparece **diarrea por cambio de comida en el gato y el arenero** automático empieza a mancharse, el ajuste técnico inmediato es subir el **temporizador de espera a 15 minutos** (con bentonita de secado rápido) para que la arena envuelva las heces blandas antes de girar, o activar el **modo manual** si son líquidas. En la App, vigila que no supere **3 días de transición blanda** ni aparezca apatía.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Photorealistic interior photo of a sleek cat food bowl in a tidy feeding area and a white smart self-cleaning litter box in a separate room zone while a hand holds a smartphone adjusting a cycle delay timer, soft natural daylight, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Cuenco de comida y arenero inteligente en zonas separadas mientras el dueño ajusta el temporizador en el móvil"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cambiar de marca de pienso, introducir una nueva proteína o pasar de dieta seca a húmeda suele provocar ajustes digestivos temporales. Cuando surge **diarrea por cambio de comida en el gato en el arenero** inteligente, el problema es doble: por un lado debes vigilar en la aplicación si se trata de una adaptación leve o de una intolerancia; por otro, evitar que un giro prematuro del tambor convierta una deposición pastosa en una mancha difícil de limpiar en el tamiz."
+    },
+    {
+      "type": "h2",
+      "text": "El ajuste clave del temporizador: pasa de 3-5 minutos a 15 minutos"
+    },
+    {
+      "type": "p",
+      "text": "Con heces normales firmes, muchos usuarios dejan el retardo en 3 o 5 minutos. Pero ante heces blandas, la bentonita necesita tiempo extra para absorber la humedad superficial y formar una costra seca que ruede limpia por la rejilla. Sigue las pautas de [tiempo de espera de aglomeración: 3, 5, 7 o 15 minutos](/arenas-y-consumibles/tiempo-de-espera-aglomeracion-3-5-7-o-15-minutos/) y, si ya se ha manchado la silicona, consulta [olor a heces blandas o diarrea en arenero automático: qué hacer](/limpieza-y-olores/olor-a-heces-blandas-o-diarrea-en-arenero-automatico-que-hacer/)."
+    },
+    {
+      "type": "table",
+      "caption": "Configuración recomendada del arenero según la respuesta digestiva al cambio de alimento",
+      "headers": [
+        "Estado de las heces",
+        "Frecuencia en App",
+        "Retardo de ciclo recomendado",
+        "Acción alimentaria sugerida"
+      ],
+      "rows": [
+        [
+          "Blandas moldeadas (transición leve)",
+          "1 a 2 veces al día",
+          "15 minutos (con bentonita fina rápida)",
+          "Mantener mezcla 75 % pienso antiguo / 25 % nuevo"
+        ],
+        [
+          "Pastosas sin forma clara",
+          "2 a 3 veces al día",
+          "20 minutos o limpieza manual supervisada",
+          "Frenar subida de pienso nuevo 3-4 días"
+        ],
+        [
+          "Acuosas o con moco/sangre",
+          ">3 visitas urgentes al día",
+          "Desactivar autogiro (evita ensuciar tambor)",
+          "Volver a dieta previa y consultar al veterinario"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Transición gradual en 10 días y lectura en la App"
+    },
+    {
+      "type": "p",
+      "text": "Para evitar picos bruscos en el historial de visitas, realiza cualquier cambio dietético en **7 a 10 días** (empezando con un 20-25 % del alimento nuevo). Ten en cuenta también que pasar de pienso seco a comida húmeda modifica de forma natural el volumen de orina y la textura fecal, como explicamos en [cómo afecta el cambio de pienso seco a comida húmeda en el arenero](/salud-e-higiene-felina/como-afecta-el-cambio-de-pienso-seco-a-comida-humeda-en-el-arenero/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Aviso veterinario obligatorio",
+      "text": "Esta información **no sustituye el diagnóstico ni la consulta con un médico veterinario colegiado**. Si la diarrea dura más de 48-72 horas, contiene sangre, provoca vómitos o afecta a un cachorro o gato senior, acude a tu clínica veterinaria para evitar deshidratación."
+    },
+    {
+      "type": "h2",
+      "text": "3 medidas prácticas para proteger tambor e higiene"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Mantén al menos 5 cm de bentonita de secado rápido:** evita que las heces blandas toquen el fondo de silicona.",
+        "**Espolvorea una capa extra tras cada limpieza manual:** ayuda a mantener seca la superficie mientras dura la transición.",
+        "**Vigila el peso en báscula cada 48 horas:** confirma que el gato no pierde líquidos ni masa durante el ajuste."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Quieres saber qué bentonitas aglomeran más rápido ante heces blandas y cómo ajustar los tiempos de tu App? Revisa nuestras guías de arenas compatibles."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuántos días es normal que haga caca blanda al cambiar de pienso?",
+      "a": "Una ligera variación durante 2 o 3 días de transición gradual puede entrar dentro de lo esperable, pero si persiste más allá de 72 horas o empeora a diarrea líquida, conviene detener el cambio y consultar al veterinario."
+    },
+    {
+      "q": "¿Debo apagar el arenero automático si mi gato tiene diarrea líquida?",
+      "a": "Sí, temporalmente es muy recomendable ponerlo en modo manual. Así evitas que el tambor gire sobre líquido sin aglomerar y esparza suciedad por las paredes y la rejilla."
+    },
+    {
+      "q": "¿La arena de tofu absorbe igual de bien las heces blandas que la bentonita?",
+      "a": "En general la bentonita microgranulada de calidad recubre y seca más rápido las heces blandas que los pellets largos de tofu."
+    }
+  ],
+  "related": [
+    "/limpieza-y-olores/olor-a-heces-blandas-o-diarrea-en-arenero-automatico-que-hacer/",
+    "/arenas-y-consumibles/tiempo-de-espera-aglomeracion-3-5-7-o-15-minutos/",
+    "/salud-e-higiene-felina/como-afecta-el-cambio-de-pienso-seco-a-comida-humeda-en-el-arenero/",
+    "/salud-e-higiene-felina/efecto-de-antibioticos-y-probioticos-en-el-arenero/",
+    "/salud-e-higiene-felina/color-de-la-orina-y-heces-que-indica-en-arena-clara/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/diarrea-por-cambio-de-pienso-registro-en-app.webp"
+}

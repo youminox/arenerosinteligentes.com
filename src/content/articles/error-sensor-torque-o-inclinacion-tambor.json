@@ -1,0 +1,131 @@
+{
+  "slug": "error-sensor-torque-o-inclinacion-tambor",
+  "pillar": "configuracion-y-problemas",
+  "path": "/configuracion-y-problemas/error-sensor-torque-o-inclinacion-tambor/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "error sensor inclinacion o torque arenero",
+  "title": "Error de Par Motor o Inclinación del Tambor: Por Qué Ocurre y Cómo Corregirlo",
+  "seoTitle": "Error de Par Motor o Inclinación del Tambor: Por Qué Ocurre y Cómo Corregirlo | arenerosinteligentes.com",
+  "metaDescription": "Resuelve el error de par motor (torque) o inclinación del tambor en tu arenero automático: causas por arena apelmazada, sobrecarga de peso y ajuste de carriles.",
+  "excerpt": "Explicación técnica del fallo de torque e inclinación en tambores rotatorios: cómo la arena húmeda pegada a un lateral desequilibra el par motor y dispara la parada antipellizco.",
+  "quickAnswer": "El **error de par motor (torque) o inclinación del tambor** salta cuando el microcontrolador detecta que el motor necesita **más amperios de lo normal** para girar o que el cilindro está **desequilibrado**. La causa más frecuente es **exceso de arena pesada** o una **masa de arena húmeda pegada en un lateral** del tambor que actúa como contrapeso excéntrico. Retira el bloque adherido, reduce el nivel por debajo de la línea MAX y limpia los rodillos de apoyo.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Eye-level 35mm editorial documentary photograph: interior view looking into a clean smart cat litter box drum showing fine clumping litter spread evenly below the maximum fill line on a smooth gray silicone liner, soft natural indoor lighting. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Interior de un cilindro de arenero mostrando la arena nivelada uniformemente debajo de la línea máxima"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Muchos usuarios se alarman al recibir en su móvil mensajes como *Motor Torque Error*, *Globe Tilt Fault* o *Anomalía de resistencia en el cilindro* en areneros como **Litter-Robot**, **PETKIT Pura Max** o **CATLINK**. A diferencia de una avería electrónica irreversible, en la mayoría de ocasiones este aviso es la respuesta normal del sistema de protección frente a un desequilibrio físico dentro del tambor."
+    },
+    {
+      "type": "h2",
+      "text": "Cómo detecta el arenero un fallo de par motor o inclinación"
+    },
+    {
+      "type": "p",
+      "text": "Los [motores brushless DC y su control de corriente antipellizco](/tecnologia-smart-pet/motores-brushless-dc-y-control-de-corriente-antipellizco/) monitorizan en tiempo real la intensidad eléctrica (en miliamperios) consumida durante todo el giro de 360 grados. Si un gato entra o si un obstáculo frena el tambor, la corriente sube de golpe y la placa invierte el giro. El problema surge cuando una carga mal repartida genera ese mismo pico de consumo sin que haya ningún gato dentro."
+    },
+    {
+      "type": "table",
+      "caption": "Causas mecánicas del error de torque e inclinación y su diagnóstico",
+      "headers": [
+        "Causa mecánica",
+        "Síntoma durante el giro",
+        "Corrección recomendada"
+      ],
+      "rows": [
+        [
+          "Plasta de bentonita pegada en un lateral de la lona",
+          "El tambor se frena justo al subir ese lateral (a las 9 o las 3 en punto)",
+          "Despega la masa con espátula de silicona y sube el tiempo de espera a 7-10 min"
+        ],
+        [
+          "Exceso de arena por encima de la línea MAX",
+          "Zumbido grave constante y error de torque al iniciar el volcado",
+          "Retira arena hasta quedar 1 cm por debajo de la marca MAX"
+        ],
+        [
+          "Tambor descarrilado de los rodillos traseros",
+          "Traqueteo rítmico y error de inclinación (Tilt)",
+          "Levanta la cubierta superior y asienta el aro del tambor en sus 4 guías"
+        ],
+        [
+          "Contrapeso inferior suelto o arena en los dientes",
+          "Golpe seco en la parte baja del giro",
+          "Aspira los dientes del engranaje exterior y revisa los rodamientos"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "El papel del exceso de arena y la bentonita de baja calidad"
+    },
+    {
+      "type": "p",
+      "text": "Cuando llenas el tambor por encima de lo indicado, no solo desperdicias sustrato limpio por la compuerta de desechos; también añades entre 1,5 y 2,5 kg extra que el engranaje debe levantar contra la gravedad. Si alguna vez te has preguntado [qué pasa si pones demasiada arena por encima de la línea MAX](/arenas-y-consumibles/linea-max-de-llenado-de-arena-que-pasa-si-pones-demasiada/), la consecuencia directa es este [fallo de sobrecarga del motor (overcurrent)](/configuracion-y-problemas/fallo-de-sobrecarga-del-motor-overcurrent-en-arenero-automatico/)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Detén el ciclo y apaga el equipo",
+          "text": "Desenchufa el cable de alimentación para liberar la tensión del motor antes de manipular el cilindro."
+        },
+        {
+          "name": "Inspecciona la lona interior y el tamiz",
+          "text": "Gira manualmente el tambor o retíralo para comprobar si hay aglomerados pegados al fondo o piedras grandes encajadas en las ranuras del tamiz."
+        },
+        {
+          "name": "Limpia las pistas de rodadura en la base",
+          "text": "Aspira los granos de arena sueltos que caen entre el engranaje blanco del tambor y los rodillos de plástico de la base."
+        },
+        {
+          "name": "Verifica el giro en vacío",
+          "text": "Antes de volver a echar arena nueva, realiza la prueba descrita en [cómo comprobar si el motor del arenero funciona bien](/configuracion-y-problemas/como-comprobar-si-el-motor-del-arenero-funciona-bien/)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Reduce el peso rotatorio con micro-tofu o mezcla 70/30",
+      "text": "Si tu gato orina en gran volumen y la bentonita pura forma bloques de casi medio kilo que fuerzan el tambor, prueba una arena vegetal de tofu en micro-pellets de 1,5 mm o una mezcla ligera: pesa casi la mitad que la bentonita tradicional y reduce drásticamente el par exigido al motor."
+    },
+    {
+      "type": "p",
+      "text": "Por último, si el tambor gira pero lo hace en dirección opuesta o se pasa del punto de parada, el problema no es de torque sino magnético; en ese caso revisa nuestra guía sobre qué hacer cuando [el arenero gira al revés y vacía toda la arena](/configuracion-y-problemas/arenero-gira-al-reves-y-vacia-toda-la-arena/)."
+    },
+    {
+      "type": "cta",
+      "text": "¿Buscas una arena aglomerante ligera que no sobrecargue el motor de tu robot? Consulta las opciones de tofu 1,5 mm y bentonita fina de alta densidad en las tarjetas de Amazon de esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿El error de torque significa que el motor de mi arenero se ha quemado?",
+      "a": "No necesariamente. De hecho, el aviso de torque o sobrecarga existe precisamente para cortar la corriente antes de que el motor se queme. Si al vaciar la arena el tambor gira suave, el motor está sano."
+    },
+    {
+      "q": "¿Por qué el error de inclinación aparece solo cuando el tambor vuelve a la posición inicial?",
+      "a": "Porque durante el retorno la arena limpia cae desde el bolsillo lateral de reserva. Si parte de la arena estaba húmeda y se quedó pegada arriba, el desequilibrio de peso frena el regreso."
+    },
+    {
+      "q": "¿Puedo echar spray de silicona en los carriles donde apoya el tambor?",
+      "a": "No es recomendable en la zona de los dientes del engranaje ni donde caiga polvo de arena, porque la silicona líquida retiene los granos y acelera el desgaste del plástico. Basta con mantener los rodillos limpios y secos."
+    }
+  ],
+  "related": [
+    "/configuracion-y-problemas/fallo-de-sobrecarga-del-motor-overcurrent-en-arenero-automatico/",
+    "/arenas-y-consumibles/linea-max-de-llenado-de-arena-que-pasa-si-pones-demasiada/",
+    "/tecnologia-smart-pet/motores-brushless-dc-y-control-de-corriente-antipellizco/",
+    "/configuracion-y-problemas/como-comprobar-si-el-motor-del-arenero-funciona-bien/",
+    "/configuracion-y-problemas/arenero-gira-al-reves-y-vacia-toda-la-arena/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/error-sensor-torque-o-inclinacion-tambor.webp"
+}

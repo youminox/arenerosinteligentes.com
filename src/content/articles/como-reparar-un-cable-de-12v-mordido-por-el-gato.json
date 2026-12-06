@@ -1,0 +1,130 @@
+{
+  "slug": "como-reparar-un-cable-de-12v-mordido-por-el-gato",
+  "pillar": "repuestos-y-reparacion-diy",
+  "path": "/repuestos-y-reparacion-diy/como-reparar-un-cable-de-12v-mordido-por-el-gato/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "reparar cable 12v mordido gato arenero",
+  "title": "Mi Gato Mordió el Cable del Arenero (12V): Cuándo Reparar con Termorretráctil y Cuándo Cambiar",
+  "seoTitle": "Mi Gato Mordió el Cable del Arenero (12V): Cuándo Reparar con Termorretráctil y Cuándo Cambiar | arenerosinteligentes.com",
+  "metaDescription": "Guía segura para reparar un cable de 12V mordido por tu gato en el arenero: cuándo empalmar con funda termorretráctil y cuándo cambiar el adaptador entero.",
+  "excerpt": "Criterio eléctrico para distinguir daños superficiales en la funda de un cable de baja tensión (12V DC) de cortocircuitos internos que exigen reemplazar el transformador.",
+  "quickAnswer": "Si necesitas **reparar un cable de 12V mordido por un gato en el arenero**, puedes sanearlo con **funda termorretráctil y conectores de soldadura/crimpado** únicamente en el tramo de **baja tensión (12V DC)** tras el transformador, siempre que los hilos de cobre estén limpios y no haya habido cortocircuito en el cargador. Si el mordisco ocurrió en el cable de **220V/110V antes del ladrillo**, junto al conector cilíndrico o dejó el adaptador sin voltaje, **cambia el transformador completo**.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Eye-level 35mm editorial documentary photograph: repaired and cleanly protected 12V DC power cable encased in a sleek black braided sleeve with an intact barrel connector resting on a clean white workbench. Crisp daylight, tidy technical scene. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Cable de 12V protegido con funda trenzada y conector intacto sobre mesa limpia"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Llegar a casa y encontrar el arenero apagado con marcas de colmillos en el cordón eléctrico es más común de lo que parece, especialmente con gatos jóvenes en fase de dentición o aburridos. Como casi todos los areneros automáticos trabajan en baja tensión tras el transformador, muchos usuarios se preguntan si es seguro **reparar el cable de 12V mordido por el gato** o si conviene tirar el cargador a la basura."
+    },
+    {
+      "type": "h2",
+      "text": "Frontera de seguridad: lado de 220V vs lado de 12V"
+    },
+    {
+      "type": "p",
+      "text": "Un adaptador de pared consta de dos tramos muy distintos. El enchufe y el cable grueso que entra al bloque transformador llevan corriente alterna de red (**110V-220V AC**, detallada en [compatibilidad de voltaje 110V-220V en el adaptador del arenero inteligente](/configuracion-y-problemas/compatibilidad-voltaje-110v-220v-adaptador-arenero-inteligente/)). Ese tramo **no se debe empalmar jamás** en casa por riesgo de electrocución o incendio. En cambio, el cable fino que sale del transformador hacia la base del arenero lleva **12V o 15V en corriente continua (DC)**, donde una reparación bien aislada es técnicamente segura si sigues las pautas de [seguridad eléctrica en casa con mascotas, enchufes y regletas](/hogar-y-ubicacion/seguridad-electrica-en-casa-con-mascotas-enchufes-y-regletas/)."
+    },
+    {
+      "type": "table",
+      "caption": "Cuándo reparar el cable mordido y cuándo sustituir el adaptador completo",
+      "headers": [
+        "Tipo de mordedura",
+        "Ubicación",
+        "Acción segura recomendada"
+      ],
+      "rows": [
+        [
+          "Solo cubierta exterior marcada, cobre intacto",
+          "Tramo medio de 12V DC",
+          "Aislar con doble capa de funda termorretráctil + funda anti-mordeduras"
+        ],
+        [
+          "Cable de cobre cortado limpio",
+          "Tramo medio de 12V DC (con transformador vivo)",
+          "Empalme soldado o conector termorretráctil respetando polaridad"
+        ],
+        [
+          "Corte a ras del conector DC o del transformador",
+          "A menos de 3 cm de las puntas",
+          "Reemplazar el adaptador de corriente completo"
+        ],
+        [
+          "Mordisco en cable de entrada de pared (220V)",
+          "Antes del bloque transformador",
+          "Prohibido reparar: sustituir el adaptador de inmediato"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo empalmar un cable de 12V con termorretráctil sin invertir polaridad"
+    },
+    {
+      "type": "p",
+      "text": "Nunca empalmes un cable de arenero retorciendo los hilos con cinta aislante normal: la cinta se despega con el tiempo y, si los dos polos llegan a tocarse cuando el gato mueva el cable, provocarás un cortocircuito. Además, es fundamental proteger el arreglo después aplicando lo aprendido en [cómo proteger el cable eléctrico del arenero si tu gato lo muerde](/configuracion-y-problemas/como-proteger-el-cable-electrico-del-arenero-si-tu-gato-lo-muerde/)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Identifica positivo y negativo antes de cortar",
+          "text": "Desenchufa el transformador. Fíjate en la línea blanca discontinua o letras impresas en uno de los dos hilos paralelos (normalmente positivo) para no cruzarlos al unir."
+        },
+        {
+          "name": "Corta la zona dañada y pela 8 mm de cada hilo",
+          "text": "Sanea por completo la parte mordida. Introduce dos trozos finos de tubo termorretráctil en cada cable individual y uno más ancho que cubra todo el empalme."
+        },
+        {
+          "name": "Une mediante conector termorretráctil con estaño o soldadura",
+          "text": "Aplica calor con pistola de aire o secador potente hasta que el tubo abrace herméticamente cada hilo por separado, y luego sella el conjunto con la funda exterior."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "El peligro oculto de invertir la polaridad en 12V",
+      "text": "Si unes el hilo positivo con el negativo por descuido, enviarás **-12V** a la placa base del arenero. Muchos equipos carecen de diodo de protección contra polaridad inversa en la entrada DC y pueden quemar su regulador al instante."
+    },
+    {
+      "type": "h2",
+      "text": "Blindaje definitivo tras el empalme"
+    },
+    {
+      "type": "p",
+      "text": "Un cable reparado con termorretráctil vuelve a ser atractivo para el gato si queda a la vista. Recubre todo el cordón desde el transformador hasta la clavija del arenero con una **malla trenzada PET o tubo corrugado anti-mordeduras** para que no vuelva a ocurrir."
+    },
+    {
+      "type": "cta",
+      "text": "¿Prefieres estrenar un adaptador de corriente 12V nuevo o añadir una funda trenzada anti-mordeduras definitiva? Revisa los repuestos recomendados en las tarjetas de Amazon integradas en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Si el gato mordió el cable mientras estaba enchufado, puede haberse estropeado el transformador?",
+      "a": "Si sus dientes unieron los dos hilos internos provocando un chispazo, el fusible interno del cargador puede haberse fundido. Compruébalo con un multímetro antes de perder tiempo empalmando."
+    },
+    {
+      "q": "¿Por qué a algunos gatos les atrae tanto morder el cable del arenero?",
+      "a": "El plástico PVC blando tiene una textura elástica similar a una presa pequeña, y la vibración imperceptible o el ligero calor del cable cerca de la pared despiertan su instinto de caza o alivio dental."
+    },
+    {
+      "q": "¿Es suficiente poner cinta aislante negra encima de una marca de diente sin cortar el cable?",
+      "a": "Solo si estás 100 % seguro de que no se ha dañado el aislante interior de los dos conductores. Aun así, es muy superior usar funda termorretráctil y cubrir todo el tramo con malla PET rígida."
+    }
+  ],
+  "related": [
+    "/configuracion-y-problemas/como-proteger-el-cable-electrico-del-arenero-si-tu-gato-lo-muerde/",
+    "/configuracion-y-problemas/compatibilidad-voltaje-110v-220v-adaptador-arenero-inteligente/",
+    "/hogar-y-ubicacion/seguridad-electrica-en-casa-con-mascotas-enchufes-y-regletas/",
+    "/repuestos-y-reparacion-diy/mejores-adaptadores-corriente-12v-repuesto-arenero/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-reparar-un-cable-de-12v-mordido-por-el-gato.webp"
+}

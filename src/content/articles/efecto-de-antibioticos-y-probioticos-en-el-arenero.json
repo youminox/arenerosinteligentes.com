@@ -1,0 +1,123 @@
+{
+  "slug": "efecto-de-antibioticos-y-probioticos-en-el-arenero",
+  "pillar": "salud-e-higiene-felina",
+  "path": "/salud-e-higiene-felina/efecto-de-antibioticos-y-probioticos-en-el-arenero/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "cambios en arenero tras antibioticos gato",
+  "title": "Antibióticos y Probióticos en Gatos: Cómo Vigilar la Recuperación en la App del Arenero",
+  "seoTitle": "Antibióticos y Probióticos en Gatos: Cómo Vigilar la Recuperación en la App del Arenero | arenerosinteligentes.com",
+  "metaDescription": "Cómo vigilar los cambios en el arenero tras antibióticos en tu gato: consistencia fecal, duración de visitas y ajustes de aglomeración durante el tratamiento.",
+  "excerpt": "Los antibióticos alteran la microbiota intestinal en 24-48 horas. Aprende a usar los registros del arenero inteligente y los probióticos veterinarios para monitorizar la recuperación.",
+  "quickAnswer": "Los **cambios en el arenero tras antibióticos en un gato** suelen manifestarse en **24 a 72 horas** como un aumento de visitas para defecar, estancias más largas por molestias abdominales y **heces blandas o pastosas**. Para vigilar la recuperación, observa la **duración por visita en la App**, revisa la escala fecal (o cámara IA en modelos como **Purobot Ultra**) y amplía el **retardo de giro a 15-20 minutos**.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Photorealistic interior photo of a peaceful domestic cat resting calmly beside a clean modern smart self-cleaning litter box with subtle interior lighting in a bright tidy home, warm natural daylight, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Gato descansando tranquilo junto a un arenero inteligente limpio durante su recuperación"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cuando un veterinario prescribe un ciclo de antibióticos para tratar una infección respiratoria, dental o urinaria, es muy habitual observar **cambios en el arenero tras antibióticos en el gato**. Al eliminar bacterias nocivas, el fármaco también reduce parte de la microbiota intestinal beneficiosa, provocando disbiosis temporal, fermentación acelerada y deposiciones más frecuentes o blandas."
+    },
+    {
+      "type": "h2",
+      "text": "Qué esperar día a día en la App durante el tratamiento"
+    },
+    {
+      "type": "p",
+      "text": "En condiciones normales, un gato adulto defeca **1 vez al día** (o cada 24-36 horas) con estancias breves. Durante la antibioterapia, el número total de visitas puede subir ligeramente por urgencia fecal o por intentos repetidos con pequeña cantidad de moco o heces blandas. Si dispones de un equipo con cámara integrada, puedes evaluar la evolución visual de cada deposición apoyándote en nuestra guía sobre [reconocimiento visual de heces por cámara IA y escala fecal](/salud-e-higiene-felina/reconocimiento-visual-de-heces-por-camara-ia-escala-fecal/)."
+    },
+    {
+      "type": "table",
+      "caption": "Evolución típica en el arenero durante tratamiento antibiótico y soporte probiótico",
+      "headers": [
+        "Fase del tratamiento",
+        "Patrón habitual en App",
+        "Consistencia esperada",
+        "Ajuste recomendado en el robot"
+      ],
+      "rows": [
+        [
+          "Días 1 a 3 de antibiótico",
+          "Posible subida de visitas cortas",
+          "Heces algo más blandas (puntuación 4-5)",
+          "Subir retardo de giro a 15 minutos para secar superficie"
+        ],
+        [
+          "Días 4 a 7 (con probiótico veterinario)",
+          "Frecuencia se estabiliza progresivamente",
+          "Empieza a recuperar forma (puntuación 3)",
+          "Revisar tamiz cada 2 días por si quedan restos"
+        ],
+        [
+          "Post-tratamiento (semana 2)",
+          "Retorno a 1 deposición/día y peso estable",
+          "Heces firmes bien formadas (puntuación 2)",
+          "Volver al retardo habitual de 7-10 minutos"
+        ],
+        [
+          "Señal de alarma (cualquier día)",
+          ">5 visitas líquidas, sangre o apatía",
+          "Diarrea acuosa persistente (puntuación 6-7)",
+          "Pausar autogiro si mancha el tambor y llamar al veterinario"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo evitar que las heces blandas manchen el tambor"
+    },
+    {
+      "type": "p",
+      "text": "El mayor inconveniente práctico de la disbiosis por antibióticos en un arenero rotatorio es que, si el tambor gira a los 3 minutos, las heces semilíquidas se aplastan contra la rejilla y las paredes de silicona. Aumenta el temporizador de espera a **15 o 20 minutos** para que la bentonita deshidrate y recubra la deposición antes de cribarla, y ten a mano las pautas de [olor a heces blandas o diarrea en arenero automático: qué hacer](/limpieza-y-olores/olor-a-heces-blandas-o-diarrea-en-arenero-automatico-que-hacer/). Si tu gato padece sensibilidad crónica, este mismo método te servirá de referencia junto a [gatos con enfermedad inflamatoria intestinal IBD y registro en app](/salud-e-higiene-felina/gatos-con-enfermedad-inflamatoria-intestinal-ibd-y-registro-en-app/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Aviso veterinario obligatorio",
+      "text": "Esta información **no sustituye el diagnóstico ni la consulta con un médico veterinario colegiado**. Nunca suspendas un antibiótico por tu cuenta ni administres probióticos humanos sin indicación clínica; si aparece diarrea acuosa, sangre o pérdida de apetito, contacta con tu veterinario."
+    },
+    {
+      "type": "h2",
+      "text": "Buenas prácticas al combinar antibióticos y probióticos"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Espacia la toma del probiótico:** muchos veterinarios recomiendan dar el probiótico felino 2 horas después del antibiótico para maximizar su supervivencia.",
+        "**Vigila el peso en báscula:** una diarrea intensa deshidrata rápido; la báscula del arenero te alerta si baja de peso.",
+        "**Vacía el cajón cada 2 días durante el tratamiento:** reduce olores intensos y fermentación en el depósito."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Quieres conocer los areneros con cámara IA capaces de registrar la consistencia fecal durante tratamientos médicos? Revisa nuestro análisis de modelos con monitorización visual."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Es normal que las heces huelan mucho más fuerte mientras toma antibióticos?",
+      "a": "Sí, el desequilibrio temporal de la flora bacteriana cambia la fermentación intestinal y genera un olor más penetrante, que remite al recuperar el equilibrio."
+    },
+    {
+      "q": "¿Cuánto tarda en normalizarse el tránsito tras acabar el antibiótico?",
+      "a": "Con soporte de probióticos específicos para gatos y dieta digestiva suave, las heces suelen recuperar su consistencia normal entre 3 y 7 días después de finalizar la pauta."
+    },
+    {
+      "q": "¿Debo cambiar la arena si mi gato tiene heces blandas por medicación?",
+      "a": "No hace falta cambiar de marca si ya usas bentonita aglomerante fina de calidad; basta con mantener un buen grosor de 5 cm y alargar el tiempo de espera antes del giro."
+    }
+  ],
+  "related": [
+    "/salud-e-higiene-felina/reconocimiento-visual-de-heces-por-camara-ia-escala-fecal/",
+    "/limpieza-y-olores/olor-a-heces-blandas-o-diarrea-en-arenero-automatico-que-hacer/",
+    "/salud-e-higiene-felina/gatos-con-enfermedad-inflamatoria-intestinal-ibd-y-registro-en-app/",
+    "/salud-e-higiene-felina/diarrea-por-cambio-de-pienso-registro-en-app/",
+    "/salud-e-higiene-felina/megacolon-en-gatos-y-seguimiento-del-estrenimiento/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/efecto-de-antibioticos-y-probioticos-en-el-arenero.webp"
+}

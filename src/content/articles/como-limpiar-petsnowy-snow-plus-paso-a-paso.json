@@ -1,0 +1,139 @@
+{
+  "slug": "como-limpiar-petsnowy-snow-plus-paso-a-paso",
+  "pillar": "limpieza-y-olores",
+  "path": "/limpieza-y-olores/como-limpiar-petsnowy-snow-plus-paso-a-paso/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "como limpiar PetSnowy Snow+ paso a paso",
+  "title": "Cómo Desmontar y Limpiar el PetSnowy Snow+ Paso a Paso (Cortina y Tambor)",
+  "seoTitle": "Cómo Desmontar y Limpiar el PetSnowy Snow+ Paso a Paso (Cortina y Tambor) | arenerosinteligentes.com",
+  "metaDescription": "Tutorial paso a paso para limpiar el PetSnowy Snow+ sin dañar la base ni el sistema TiO2: desmontaje de la cortina magnética, globo interior y secado.",
+  "excerpt": "Guía de mantenimiento profundo para PetSnowy SNOW+: extracción de la carcasa superior, lavado de la cortina magnética, limpieza del tambor y cuidado del módulo TiO2.",
+  "quickAnswer": "Para **limpiar el PetSnowy Snow+ paso a paso**, ejecuta primero el **vaciado total desde la app**, desenchufa el equipo, retira la **carcasa magnética superior y la cortina frontal lavable**, extrae el globo girando los seguros traseros y lava únicamente el tambor y la cortina con **agua tibia y limpiador enzimático**, dejando intacta la base electrónica y el módulo fotocatalítico **TiO2**.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Realistic home bathroom photograph of a disassembled white cylindrical automatic litter box drum resting on a soft bath mat being rinsed gently with a handheld showerhead and lukewarm water, clean bright daylight, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Tambor desmontado sobre una alfombrilla siendo enjuagado con ducha de mano y agua tibia"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "El **PetSnowy SNOW+** destaca por su diseño modular con tapa magnética, cortina de entrada y purificador fotocatalítico **TiO2**, pero esa misma integración exige saber qué piezas pueden ir bajo el grifo y cuáles deben limpiarse en seco. Seguir un orden claro para **limpiar PetSnowy Snow+ paso a paso** evita filtraciones hacia los contactos de la base y mantiene la lona interior libre de amoníaco."
+    },
+    {
+      "type": "h2",
+      "text": "Qué piezas del PetSnowy Snow+ se lavan con agua y cuáles van en seco"
+    },
+    {
+      "type": "table",
+      "caption": "Mapa de desmontaje y método de limpieza permitido por componente en PetSnowy Snow+",
+      "headers": [
+        "Componente",
+        "¿Admite agua directa?",
+        "Producto recomendado",
+        "Frecuencia recomendada"
+      ],
+      "rows": [
+        [
+          "Globo interior y tamiz desmontable",
+          "Sí (ducha tibia <40 °C)",
+          "Jabón neutro o limpiador enzimático",
+          "Cada 3 a 4 semanas"
+        ],
+        [
+          "Cortina magnética frontal",
+          "Sí (lavado a mano o ciclo suave frío)",
+          "Detergente neutro sin suavizante",
+          "Cada 2 semanas"
+        ],
+        [
+          "Carcasa superior magnética",
+          "Paño húmedo bien escurrido",
+          "Toallita veterinaria sin alcohol",
+          "Quincenal"
+        ],
+        [
+          "Base motorizada y módulo TiO2",
+          "No (prohibido mojar)",
+          "Brocha seca, aspirador y paño seco",
+          "Semanal / en cada vaciado"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Protocolo completo de desmontaje y lavado sin riesgos"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Vacía la arena desde la app y desconecta la corriente",
+          "text": "Pulsa la función de vaciado total en la app de PetSnowy para volcar el lecho restante al cajón inferior. Retira la bolsa sellada y desenchufa el cable de alimentación trasera antes de tocar ninguna pieza."
+        },
+        {
+          "name": "Retira la cubierta superior y la cortina magnética",
+          "text": "Levanta la carcasa superior imantada hacia arriba sin forzar pestañas. Desengancha la cortina frontal de su barra magnética y déjala en remojo con agua tibia y unas gotas de detergente neutro sin perfume."
+        },
+        {
+          "name": "Libera el globo interior y lávalo con enzimático",
+          "text": "Desbloquea los pestillos de sujeción del cilindro y extráelo en vertical como explicamos en la guía general sobre [cómo desmontar y lavar el tambor sin mojar la base](/limpieza-y-olores/como-desmontar-y-lavar-el-tambor-sin-mojar-la-base/). Aplica [limpiador enzimático en la lona y juntas del arenero](/limpieza-y-olores/como-usar-limpiador-enzimatico-en-la-lona-y-juntas-del-arenero/), deja actuar 10 minutos y aclara bien."
+        },
+        {
+          "name": "Limpia la zona del módulo TiO2 y las guías en seco",
+          "text": "Mientras el tambor escurre, aspira los granos caídos en el hueco del cajón y limpia con un paño seco la rejilla del módulo fotocatalítico y los contactos metálicos del chasis."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Nunca metas la cortina magnética en la secadora",
+      "text": "El calor de la secadora puede deformar la banda textil y debilitar el imán interno o despegar el dobladillo. Déjala secar colgada al aire libre; al ser tejido técnico ligero seca en menos de dos horas."
+    },
+    {
+      "type": "h2",
+      "text": "Secado rápido y montaje correcto antes de rellenar"
+    },
+    {
+      "type": "p",
+      "text": "El fallo más común tras lavar el PetSnowy es volver a echar bentonita cuando todavía queda humedad oculta detrás del tamiz o en los pliegues de la lona, lo que forma barro inmediato en el primer giro. Sigue los trucos de [cómo secar el tambor rápido después de lavarlo](/limpieza-y-olores/como-secar-el-tambor-rapido-despues-de-lavarlo/) con microfibra absorbente y ventilación cruzada."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Comprueba el bloque desodorizante Robert:** Revisa si la fragancia del compartimento frontal ha perdido intensidad y cámbiala cada 30 días.",
+        "**Verifica el asiento de la tapa:** Al colocar la carcasa superior, asegúrate de que los imanes encajen planos para que el sensor Hall no marque puerta abierta.",
+        "**Calibra la arena tras montar:** Rellena hasta la marca óptima y pulsa reset en la app antes de que entre el gato."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas limpiador enzimático seguro para mascotas o bolsas compatibles con el sellado automático de PetSnowy? Consulta a nuestro Asesor IA o revisa los recambios disponibles en Amazon."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se puede meter la cortina del PetSnowy Snow+ en la lavadora?",
+      "a": "Es preferible lavarla a mano con agua tibia y jabón neutro para proteger los imanes integrados, aunque si usas lavadora hazlo dentro de una bolsa de malla en programa frío y sin centrifugado fuerte."
+    },
+    {
+      "q": "¿Cómo se limpia el sistema TiO2 del PetSnowy?",
+      "a": "El módulo fotocatalítico de dióxido de titanio no lleva consumibles húmedos ni se lava bajo el grifo. Basta con aspirar el polvo de su rejilla con un cepillo suave y pasar un paño seco cada mes."
+    },
+    {
+      "q": "¿Cuánto tarda en secarse el tambor del PetSnowy tras lavarlo?",
+      "a": "Secando primero el interior con dos toallas de microfibra y dejándolo boca arriba en una estancia ventilada, suele estar completamente seco en 45 a 60 minutos."
+    }
+  ],
+  "related": [
+    "/limpieza-y-olores/como-desmontar-y-lavar-el-tambor-sin-mojar-la-base/",
+    "/limpieza-y-olores/como-usar-limpiador-enzimatico-en-la-lona-y-juntas-del-arenero/",
+    "/limpieza-y-olores/como-secar-el-tambor-rapido-despues-de-lavarlo/",
+    "/limpieza-y-olores/como-lavar-cortinas-magneticas-y-puertas-arenero/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-limpiar-petsnowy-snow-plus-paso-a-paso.webp"
+}

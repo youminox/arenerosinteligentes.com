@@ -88,5 +88,32 @@
     "primaryKeyword": "tecnología de sensores en areneros inteligentes",
     "description": "Cómo funcionan los radares mmWave, sensores TOF, células de carga, cámaras IA con reconocimiento facial felino, Alexa y ecosistema Smart Pet.",
     "icon": "cpu"
+  },
+  {
+    "slug": "ecosistema-smart-pet",
+    "name": "Ecosistema Smart Pet",
+    "short": "Smart Pet",
+    "isTransactional": true,
+    "primaryKeyword": "ecosistema smart pet gatos",
+    "description": "Fuentes de agua inteligentes, comederos automáticos WiFi, purificadores HEPA, cámaras y domótica felina sincronizada con tu arenero.",
+    "icon": "cpu"
+  },
+  {
+    "slug": "repuestos-y-reparacion-diy",
+    "name": "Repuestos y Reparación DIY",
+    "short": "Repuestos DIY",
+    "isTransactional": false,
+    "primaryKeyword": "repuestos y reparacion areneros inteligentes",
+    "description": "Guías técnicas de diagnóstico y reparación casera: motores, sensores Hall, lona del tambor, juntas, fuentes de 12V y recambios compatibles.",
+    "icon": "wrench"
+  },
+  {
+    "slug": "economia-y-ahorro-felino",
+    "name": "Economía y Ahorro Felino",
+    "short": "Economía y ROI",
+    "isTransactional": false,
+    "primaryKeyword": "costo y ahorro arenero inteligente",
+    "description": "Cálculo real de amortización (ROI), consumo eléctrico anual en kWh, gasto mensual de arena y bolsas por país y estrategias de ahorro.",
+    "icon": "calculator"
   }
 ]

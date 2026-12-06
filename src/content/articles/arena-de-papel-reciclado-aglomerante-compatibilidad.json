@@ -1,0 +1,117 @@
+{
+  "slug": "arena-de-papel-reciclado-aglomerante-compatibilidad",
+  "pillar": "arenas-y-consumibles",
+  "path": "/arenas-y-consumibles/arena-de-papel-reciclado-aglomerante-compatibilidad/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "arena de papel en arenero automatico",
+  "title": "¿Sirve la Arena de Papel Reciclado para un Arenero Inteligente Autolimpiable?",
+  "seoTitle": "¿Sirve la Arena de Papel Reciclado para un Arenero Inteligente Autolimpiable? | arenerosinteligentes.com",
+  "metaDescription": "Descubre si la arena de papel reciclado funciona en un arenero automático: por qué los pellets largos atascan el tamiz y qué micro-gránulos sí son compatibles.",
+  "excerpt": "Análisis de compatibilidad de los distintos formatos de papel reciclado en robots autolimpiables: diferencias entre pellets de celulosa no aglomerantes y micro-gránulos.",
+  "quickAnswer": "La **arena de papel reciclado estándar en pellets** **NO sirve** para un arenero inteligente de tambor porque **no aglomera** y su tamaño grueso (4-6 mm) **atasca la rejilla tamizadora**, tirando toda la celulosa limpia al cajón. Solo son compatibles las fórmulas muy específicas de **papel reciclado en micro-gránulo aglomerante** (con goma guar o almidón añadido), aunque su retención de olor es inferior a la bentonita o al tofu.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Eye-level 35mm editorial documentary photograph: side-by-side comparison on a clean white surface showing large cylindrical gray paper pellets next to fine micro-granulated clumping litter beside a clean plastic litter sifting grid, bright natural indoor light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Comparativa visual entre pellets largos incompatibles y microgránulos finos compatibles con rejilla de arenero"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Muchos veterinarios recomiendan la arena de papel reciclado tras una cirugía o cuando un gato sufre problemas respiratorios severos, ya que prácticamente no genera polvo ni partículas abrasivas. Sin embargo, al intentar usarla dentro de un robot autolimpiable (como Litter-Robot, Petkit o Catlink), la mayoría de usuarios se encuentra con un bloqueo inmediato del tambor o con la pérdida total del sustrato en el primer giro."
+    },
+    {
+      "type": "h2",
+      "text": "Pellets de papel tradicionales vs micro-gránulo de papel aglomerante"
+    },
+    {
+      "type": "p",
+      "text": "El error más común es asumir que toda la arena de papel es igual. El 90 % de las bolsas de papel reciclado que se venden en tiendas de mascotas son **pellets cilíndricos gruesos no aglomerantes**. Al igual que explicamos en [por qué nunca usar pellets de madera de pino en el tambor](/arenas-y-consumibles/por-que-nunca-usar-pellets-de-madera-pino-en-tambor/), los cilindros de celulosa tienen un diámetro y longitud superiores a las ranuras del tamiz."
+    },
+    {
+      "type": "table",
+      "caption": "Compatibilidad de los formatos de arena de papel en areneros automáticos rotatorios",
+      "headers": [
+        "Formato de arena de papel",
+        "Tamaño habitual",
+        "¿Aglomera la orina?",
+        "Compatibilidad con robot"
+      ],
+      "rows": [
+        [
+          "Pellets de papel reciclado estándar",
+          "5 - 8 mm diámetro x 15 mm largo",
+          "No (se hincha y deshace en pasta)",
+          "Incompatible: atasca el tamiz y cae al cajón"
+        ],
+        [
+          "Copos o virutas de celulosa prensada",
+          "Irregular (6 - 12 mm)",
+          "No (absorbe sin compactar)",
+          "Incompatible: no pasa por la rejilla"
+        ],
+        [
+          "Micro-gránulo aglomerante de papel (con goma guar)",
+          "1,5 - 2,5 mm",
+          "Sí (aglomeración suave)",
+          "Compatible solo con rejilla gruesa/universal"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Qué ocurre si acabas de operar a tu gato y necesitas usar papel"
+    },
+    {
+      "type": "p",
+      "text": "Si tu veterinario te ha pedido usar papel reciclado durante 10 o 14 días tras una esterilización o cirugía en las patas para evitar que los granos finos se peguen a los puntos, **no eches pellets de papel en el tambor automático**. Revisa nuestras indicaciones sobre si [gatas esterilizadas o recién operadas pueden usar arenero automático](/adaptacion-y-comportamiento/gatas-esterilizadas-o-recien-operadas-pueden-usar-arenero-automatico/): durante la convalecencia lo más seguro es usar una bandeja abierta temporal con papel y mantener el robot apagado."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "El riesgo de la pulpa húmeda en los engranajes",
+      "text": "Cuando los pellets de papel no aglomerantes se mojan con orina y el tambor gira, la celulosa empapada se convierte en una pulpa densa que se pega al fondo de la lona y puede colarse por las rendijas hacia el cajón o bloquear los dientes del tamiz."
+    },
+    {
+      "type": "h2",
+      "text": "Alternativas suaves sin polvo si quieres mantener el arenero automático activo"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Micro-gránulo de papel aglomerante con rejilla gruesa:** Si encuentras una fórmula específica de papel fino aglomerante, asegúrate de montar la malla adecuada siguiendo [cómo elegir tamiz de rejilla fina o gruesa en el arenero inteligente](/arenas-y-consumibles/como-elegir-tamiz-rejilla-fina-o-gruesa-en-arenero-inteligente/).",
+        "**Micro-tofu de 1,5 mm sin fragancia:** Ofrece prácticamente cero polvo en suspensión y una textura limpia que no se adhiere a las almohadillas.",
+        "**Arena de hierba (Grass Litter):** Ligera, blanda y biodegradable, con mucha mejor aglomeración que el papel; puedes ver nuestro análisis en [arena de hierba en areneros inteligentes](/arenas-y-consumibles/arena-de-hierba-grass-litter-en-areneros/)."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Buscas arenas suaves libres de polvo para recuperación postoperatoria o micro-tofu 1,5 mm compatible con tu robot? Consulta las opciones disponibles en las tarjetas de Amazon."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Existe algún arenero automático que sí funcione con pellets grandes de papel reciclado?",
+      "a": "Solo algunos modelos de rastrillo con púas muy separadas o areneros diseñados específicamente para pellets de madera/papel no aglomerantes. En los robots de tambor rotatorio estándar (Litter-Robot, Petkit, Catlink, Neakasa) los pellets grandes no pasan por el tamiz."
+    },
+    {
+      "q": "¿Por qué la arena de papel huele antes que la de bentonita o tofu?",
+      "a": "Porque la celulosa absorbe el líquido pero no encapsula químicamente el amoníaco ni forma una costra mineral sellada. En un cajón cerrado el olor se intensifica a partir del segundo o tercer día."
+    },
+    {
+      "q": "¿Puedo triturar los pellets de papel en casa para hacerlos más finos?",
+      "a": "No sirve de nada: aunque reduzcas el tamaño del pellet, el papel puro sin aglutinante (como goma guar) seguirá sin formar bolas sólidas al mojarse y se deshará en barro de celulosa dentro del tambor."
+    }
+  ],
+  "related": [
+    "/arenas-y-consumibles/por-que-nunca-usar-pellets-de-madera-pino-en-tambor/",
+    "/arenas-y-consumibles/como-elegir-tamiz-rejilla-fina-o-gruesa-en-arenero-inteligente/",
+    "/adaptacion-y-comportamiento/gatas-esterilizadas-o-recien-operadas-pueden-usar-arenero-automatico/",
+    "/arenas-y-consumibles/arena-de-hierba-grass-litter-en-areneros/",
+    "/arenas-y-consumibles/prueba-de-aglomeracion-3-segundos-en-casa/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/arena-de-papel-reciclado-aglomerante-compatibilidad.webp"
+}

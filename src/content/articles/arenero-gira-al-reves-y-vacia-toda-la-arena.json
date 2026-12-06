@@ -1,0 +1,131 @@
+{
+  "slug": "arenero-gira-al-reves-y-vacia-toda-la-arena",
+  "pillar": "configuracion-y-problemas",
+  "path": "/configuracion-y-problemas/arenero-gira-al-reves-y-vacia-toda-la-arena/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "arenero automatico tira toda la arena al girar",
+  "title": "Mi Arenero Gira en Sentido Contrario y Tira Toda la Arena Limpia: Solución",
+  "seoTitle": "Mi Arenero Gira en Sentido Contrario y Tira Toda la Arena Limpia: Solución | arenerosinteligentes.com",
+  "metaDescription": "Soluciona por qué tu arenero automático gira al revés y vacía toda la arena limpia: diferencia entre Clean y Empty, imán Hall invertido y bloqueo de botones.",
+  "excerpt": "Diagnóstico rápido cuando el tambor gira en sentido inverso o vuelca toda la arena limpia al cajón: pulsación accidental de vaciado, imanes Hall desplazados y reasentamiento del cilindro.",
+  "quickAnswer": "Si tu **arenero automático gira al revés y tira toda la arena limpia**, existen dos causas principales: se activó por error el **modo Vaciado (Empty)** en lugar de Limpieza (ya sea desde la app o por una pata del gato sobre el botón físico), o el **sensor magnético Hall** no detecta el punto cero del tambor tras haberlo lavado y montado sin alinear sus marcas. Activa el **bloqueo infantil** y verifica el encaje del cilindro.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Eye-level 35mm editorial documentary photograph: a clean white automatic cat litter box drum being carefully aligned and seated onto the toothed drive gear track of its electronic base unit on a bright wooden floor, natural indoor lighting. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Tambor de arenero siendo encajado correctamente sobre los carriles de la base electrónica"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Pocas cosas dan más rabia que llegar a casa y descubrir el tambor del arenero completamente pelado y los **4 o 5 kilos de arena limpia** desperdiciados dentro de la bolsa del cajón de residuos. Antes de pensar en un fallo electrónico grave de la placa base, conviene distinguir entre una orden de vaciado involuntaria y una pérdida de referencia posicional del cilindro."
+    },
+    {
+      "type": "h2",
+      "text": "¿Giro inverso intencionado (Modo Vaciado) o fallo de posición?"
+    },
+    {
+      "type": "p",
+      "text": "En la mayoría de areneros de tambor rotatorio (como **Litter-Robot**, **CATLINK** o **Tonepie**), el mecanismo de tamizado gira en un sentido para pasar la arena por la rejilla y en el **sentido contrario** para vaciar todo el contenido por la boca de descarga hacia el cajón. Por eso es vital conocer la [diferencia entre el botón Clean y el botón Empty](/configuracion-y-problemas/diferencia-entre-boton-clean-y-boton-empty-cuidado-al-pulsarlo/): muchos gatos curiosos pisan los botones superiores al saltar encima de la cúpula y disparan el vaciado completo."
+    },
+    {
+      "type": "table",
+      "caption": "Diagnóstico según el comportamiento del tambor al tirar la arena",
+      "headers": [
+        "Comportamiento observado",
+        "Causa técnica real",
+        "Cómo solucionarlo"
+      ],
+      "rows": [
+        [
+          "Gira directo hacia la descarga y vacía todo en 1 ciclo",
+          "Activación accidental del botón Empty / Dump",
+          "Activa el bloqueo infantil en la app o en el panel físico"
+        ],
+        [
+          "Gira más allá del tope tras haber lavado el tambor",
+          "Tambor mal asentado o imán Hall fuera de su alojamiento",
+          "Retira la cúpula, alinea la marca 'Home' del cilindro y encaja"
+        ],
+        [
+          "Tira solo la mitad de la arena limpia en cada limpieza",
+          "Exceso de arena por encima de MAX o rejilla tamizadora mal puesta",
+          "Revisa los clips de la rejilla y baja el nivel de arena"
+        ],
+        [
+          "Oscila sin parar buscando el centro y acaba volcando",
+          "Sensor Hall sucio o imán de neodimio desprendido",
+          "Comprueba que los imanes del aro del tambor sigan en su sitio"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo funcionan los imanes Hall y qué pasa si se mueven al lavar"
+    },
+    {
+      "type": "p",
+      "text": "El motor del arenero no tiene ojos; sabe dónde está la posición horizontal de reposo y dónde debe detener el giro gracias a los [sensores Hall magnéticos que leen la posición del tambor](/tecnologia-smart-pet/sensores-hall-magneticos-como-sabe-el-arenero-la-posicion-del-tambor/). Cuando desmontas el cilindro para lavarlo en la bañera, pueden ocurrir dos cosas: que vuelvas a apoyarlo girado 90 grados respecto al engranaje, o que alguno de los pequeños imanes encastrados en el plástico se haya soltado."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Desenchufa y retira el tambor de la base",
+          "text": "Quita la cubierta superior y levanta el cilindro con cuidado."
+        },
+        {
+          "name": "Revisa los imanes de posicionamiento y la rejilla",
+          "text": "Comprueba que la rejilla tamizadora interior esté fijada con todos sus pestillos y que no falte ningún imán en los huecos perimetrales del tambor."
+        },
+        {
+          "name": "Alinea el tambor en posición Home antes de encender",
+          "text": "Coloca el cilindro perfectamente horizontal sobre los rodillos, encaja la tapa superior y enchufa el equipo para que ejecute su calibración inicial de retorno."
+        },
+        {
+          "name": "Activa el bloqueo infantil de botones",
+          "text": "Para evitar que tu gato vuelva a pulsar el botón de vaciado con la pata, configura ya el [bloqueo de los botones físicos del arenero](/configuracion-y-problemas/como-bloquear-los-botones-fisicos-del-arenero-bloqueo-infantil/)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Atención a la polaridad si pegaste un imán suelto",
+      "text": "Si al limpiar se cayó uno de los imanes del aro del tambor y lo volviste a pegar con la cara invertida (polo Norte donde iba el Sur), el sensor Hall puede ignorar la parada y hacer que el tambor siga girando o invierta el recorrido. Si no estás seguro, prueba la orientación acercando el imán antes de usar pegamento."
+    },
+    {
+      "type": "p",
+      "text": "Si tras alinear el tambor y bloquear los botones el cilindro sigue haciendo esfuerzos anómalos o parando fuera de punto, revisa también las posibles causas de [error de par motor o inclinación del tambor](/configuracion-y-problemas/error-sensor-torque-o-inclinacion-tambor/)."
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas una rejilla tamizadora de repuesto o arena aglomerante de grano fino que pase rápido por el tamiz sin desperdiciarse? Consulta las opciones en nuestras tarjetas de Amazon."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mi gato siempre pisa el botón de vaciado cuando sube al arenero?",
+      "a": "Muchos modelos colocan los botones táctiles capacitivos en la parte superior frontal, justo donde los gatos curiosean o apoyan las patas al saltar. Activar el Child Lock (bloqueo infantil) desde la app anula los botones físicos sin afectar al ciclo automático."
+    },
+    {
+      "q": "¿Puedo recuperar la arena limpia que cayó en la bolsa del cajón?",
+      "a": "Solo si acababas de poner una bolsa nueva y limpia en el cajón de residuos sin heces ni orina previa. Si la bolsa ya contenía desechos, es más higiénico desecharla para no contaminar el tambor."
+    },
+    {
+      "q": "¿Qué pasa si el tambor gira al revés nada más enchufar el arenero?",
+      "a": "Algunos modelos realizan un giro corto de autodiagnóstico al recibir corriente. Si en ese chequeo inicial gira demasiado y tira arena, significa que al montarlo no lo dejaste en la posición horizontal Home."
+    }
+  ],
+  "related": [
+    "/configuracion-y-problemas/diferencia-entre-boton-clean-y-boton-empty-cuidado-al-pulsarlo/",
+    "/tecnologia-smart-pet/sensores-hall-magneticos-como-sabe-el-arenero-la-posicion-del-tambor/",
+    "/configuracion-y-problemas/como-bloquear-los-botones-fisicos-del-arenero-bloqueo-infantil/",
+    "/configuracion-y-problemas/error-sensor-torque-o-inclinacion-tambor/",
+    "/configuracion-y-problemas/como-comprobar-si-el-motor-del-arenero-funciona-bien/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/arenero-gira-al-reves-y-vacia-toda-la-arena.webp"
+}

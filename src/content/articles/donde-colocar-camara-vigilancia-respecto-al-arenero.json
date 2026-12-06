@@ -1,0 +1,134 @@
+{
+  "slug": "donde-colocar-camara-vigilancia-respecto-al-arenero",
+  "pillar": "ecosistema-smart-pet",
+  "path": "/ecosistema-smart-pet/donde-colocar-camara-vigilancia-respecto-al-arenero/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "donde poner camara vigilar arenero gato",
+  "title": "Dónde Colocar una Cámara Exterior para Vigilar el Arenero sin Molestar al Gato",
+  "seoTitle": "Dónde Colocar una Cámara Exterior para Vigilar el Arenero sin Molestar al Gato | arenerosinteligentes.com",
+  "metaDescription": "Aprende dónde colocar tu cámara WiFi respecto al arenero automático: ángulo lateral de 45°, distancia mínima, evitar reflejos IR de 850 nm y privacidad.",
+  "excerpt": "Guía práctica de emplazamiento para vigilar el arenero inteligente con una cámara externa: cómo lograr visibilidad del interior sin intimidar al gato ni deslumbrarlo de noche.",
+  "quickAnswer": "Coloca la cámara exterior en un **plano elevado lateral (a 1.2 - 1.8 m de altura y unos 1.5 - 2 m de distancia)** formando un **ángulo diagonal de 35° a 45°** hacia la entrada del arenero. Así ves quién entra y si el tambor gira bien sin apuntar luces LED ni infrarrojos de 850 nm directamente a los ojos del gato.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Discreet compact white WiFi security camera mounted neatly on a high shelf corner angled diagonally downward toward the entrance of a modern white smart cat litter box on the floor below, bright clean home interior, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Cámara discreta en esquina alta de estantería enfocando en ángulo diagonal la entrada de un arenero inteligente"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Instalar una cámara WiFi frente al arenero para vigilarlo en vacaciones o identificar qué gato entra puede volverse en tu contra si el animal siente que un «ojo» con luces LED parpadeantes lo vigila a medio metro de distancia. Los gatos necesitan sentirse seguros y sin amenazas frontales mientras eliminan; una mala ubicación puede provocar que empiecen a orinar fuera del tambor."
+    },
+    {
+      "type": "h2",
+      "text": "Ángulo, altura y distancia óptimos para vigilar sin intimidar"
+    },
+    {
+      "type": "p",
+      "text": "Evita poner la cámara en el suelo justo delante de la boca de entrada o a la altura de la cara del gato. El punto ideal es **elevado y en diagonal (entre 35° y 45° respecto al eje frontal)**, a una distancia de **1.5 a 2.5 metros**. Desde ahí consigues tres cosas a la vez: reconoces el patrón del pelaje de cada gato al acercarse, ves la pantalla o LED de estado del robot y compruebas si el tambor queda en su posición horizontal correcta tras girar."
+    },
+    {
+      "type": "table",
+      "caption": "Evaluación de ubicaciones habituales para una cámara frente al arenero",
+      "headers": [
+        "Ubicación de la cámara",
+        "Visibilidad del tambor y gato",
+        "Comodidad del gato",
+        "Recomendación"
+      ],
+      "rows": [
+        [
+          "Estantería o pared lateral elevada (1.5 m, ángulo 45°)",
+          "Alta (ves entrada, LED y entorno)",
+          "Excelente (pasa totalmente desapercibida)",
+          "Ubicación ideal"
+        ],
+        [
+          "En el suelo a < 80 cm frente a la puerta",
+          "Media (solo ves silueta de cerca)",
+          "Mala (intimida, riesgo de golpes y mordeduras)",
+          "Evitar"
+        ],
+        [
+          "Encima de la propia carcasa del arenero",
+          "Nula hacia la entrada (solo ves el suelo)",
+          "Regular (vibra al girar el tambor)",
+          "No sirve para ver el interior"
+        ],
+        [
+          "Esquina opuesta del cuarto (3-4 m)",
+          "Buena para vista general en vacaciones",
+          "Excelente",
+          "Muy buena si la cámara es 2K/4K"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cuidado con los LED infrarrojos de 850 nm y los reflejos en el plástico"
+    },
+    {
+      "type": "p",
+      "text": "Muchas cámaras económicas usan emisores nocturnos de **850 nm** que brillan con un aro de puntos rojos en la oscuridad. Además de llamar la atención de gatos asustadizos, si apuntas de frente al plástico blanco brillante del arenero, el infrarrojo rebota y «quema» la imagen dejando la entrada ilegible. Puedes conocer la diferencia técnica en nuestro artículo sobre [visión nocturna infrarroja IR 940 nm en cámaras de areneros](/tecnologia-smart-pet/vision-nocturna-infrarroja-ir-940nm-en-camaras-de-areneros/)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Apaga los LED de estado y el seguimiento motorizado ruidoso",
+      "text": "En los ajustes de la cámara, **desactiva el LED indicador frontal** (azul/verde) y, si tu gato es miedoso, desactiva también el **seguimiento automático de movimiento (Auto-Tracking)** para que el cabezal no gire con zumbido mecánico justo cuando el gato entra al baño."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Cuida la privacidad doméstica:** Si el arenero está en un baño de uso humano, orienta el encuadre hacia abajo cubriendo únicamente el suelo y el robot, o consulta nuestras pautas sobre [consumo de datos WiFi y privacidad de la cámara del arenero](/configuracion-y-problemas/consumo-de-datos-wifi-y-privacidad-de-la-camara-del-arenero/).",
+        "**Úsala como respaldo en viajes:** Antes de salir varios días, verifica el ángulo nocturno siguiendo el checklist de [cómo preparar el arenero inteligente para vacaciones o fin de semana](/hogar-y-ubicacion/como-preparar-arenero-inteligente-vacaciones-fin-de-semana/)."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Fijar la cámara en alto (1.2-1.8 m) en ángulo diagonal",
+          "text": "Apóyala en una balda o soporte de pared evitando cables colgantes al alcance de las patas del gato."
+        },
+        {
+          "name": "Probar la visión nocturna a oscuras antes de viajar",
+          "text": "Apaga las luces de la habitación y comprueba en el móvil que el plástico del robot no genera reflejos blancos que tapen la entrada."
+        },
+        {
+          "name": "Configurar zonas de privacidad si comparte espacio",
+          "text": "Dibuja máscaras negras en la App sobre puertas o espejos cercanos para grabar exclusivamente el área del arenero."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Consulta nuestra comparativa de cámaras WiFi 360° con infrarrojos invisibles de 940 nm para elegir el modelo más discreto para tu hogar."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo pegar una cámara con imán directamente al lateral del arenero?",
+      "a": "No es buena idea: las vibraciones del motor durante el ciclo de limpieza pueden mover la imagen, hacer caer la cámara o distorsionar las lecturas de la báscula integrada en la base."
+    },
+    {
+      "q": "¿Es mejor grabar en continuo o solo por detección de movimiento?",
+      "a": "Para vigilar el arenero suele bastar la grabación por detección de mascota/movimiento (ahorra espacio en la microSD y facilita encontrar cada visita), dejando la grabación continua solo si estás investigando un problema médico puntual."
+    },
+    {
+      "q": "¿Cuánto ancho de banda consume una cámara vigilando el arenero?",
+      "a": "Si graba en tarjeta microSD local, apenas consume internet salvo cuando abres el vídeo en directo desde fuera de casa (entre 1.5 y 4 Mbps en calidad 2K)."
+    }
+  ],
+  "related": [
+    "/tecnologia-smart-pet/vision-nocturna-infrarroja-ir-940nm-en-camaras-de-areneros/",
+    "/configuracion-y-problemas/consumo-de-datos-wifi-y-privacidad-de-la-camara-del-arenero/",
+    "/hogar-y-ubicacion/como-preparar-arenero-inteligente-vacaciones-fin-de-semana/",
+    "/ecosistema-smart-pet/mejores-camaras-vigilancia-gatos-360-wifi/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/donde-colocar-camara-vigilancia-respecto-al-arenero.webp"
+}

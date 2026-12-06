@@ -1,0 +1,123 @@
+{
+  "slug": "cuanta-agua-debe-beber-un-gato-ml-por-kilo",
+  "pillar": "salud-e-higiene-felina",
+  "path": "/salud-e-higiene-felina/cuanta-agua-debe-beber-un-gato-ml-por-kilo/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "cuanta agua debe beber un gato al dia ml",
+  "title": "Cuánta Agua Debe Beber tu Gato (ml/kg) y Cómo Comprobarlo en los Grumos del Arenero",
+  "seoTitle": "Cuánta Agua Debe Beber tu Gato (ml/kg) y Cómo Comprobarlo en los Grumos del Arenero | arenerosinteligentes.com",
+  "metaDescription": "Calcula cuánta agua debe beber un gato al día en ml/kg (45-60 ml/kg) y aprende a comprobar su hidratación real según el tamaño de los grumos en el arenero.",
+  "excerpt": "La fórmula veterinaria de hidratación felina incluye el agua de la comida húmeda y del bebedero. Descubre cómo cruzar esos mililitros con el volumen de orina en tu arenero automático.",
+  "quickAnswer": "Para saber **cuánta agua debe beber un gato al día en ml**, la referencia veterinaria estándar es de **45 a 60 ml por kilogramo de peso corporal al día** (contando tanto el agua bebida como la aportada por la comida húmeda). En un gato de **4 kg**, equivale a **180–240 ml diarios**, lo que se refleja en el arenero inteligente como **2 a 4 grumos compactos de 5 a 7 cm** de diámetro.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Photorealistic interior photo of a healthy domestic cat drinking from a sleek stainless steel smart pet water fountain connected to an app, placed on a clean wooden floor in a bright sunlit kitchen, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Gato bebiendo en una fuente de agua inteligente de acero inoxidable"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Los gatos descienden de felinos del desierto y conservan un impulso de sed naturalmente bajo. Por eso, calcular **cuánta agua debe beber un gato al día en ml** resulta fundamental para prevenir cristales urinarios, estreñimiento y sobrecarga renal. La buena noticia es que no necesitas adivinarlo: el equilibrio hídrico de tu gato deja una huella directa en dos dispositivos conectados —la fuente inteligente y los grumos del cajón de tu arenero automático—."
+    },
+    {
+      "type": "h2",
+      "text": "La fórmula práctica: 45 a 60 ml por kilo y día"
+    },
+    {
+      "type": "p",
+      "text": "La mayoría de manuales de medicina interna felina sitúan las necesidades hídricas diarias de mantenimiento entre **45 y 60 ml/kg/día** (alrededor de 50 ml/kg como media orientativa). Un detalle clave es que este total suma **todo el líquido ingerido**: si tu gato come **150 g de comida húmeda al día** (que contiene un 75-80 % de agua), ya está incorporando unos **115 ml** en el plato, por lo que beberá menos de la fuente que un gato alimentado solo con pienso seco (10 % humedad). Puedes profundizar en este contraste leyendo [cómo afecta el cambio de pienso seco a comida húmeda en el arenero](/salud-e-higiene-felina/como-afecta-el-cambio-de-pienso-seco-a-comida-humeda-en-el-arenero/)."
+    },
+    {
+      "type": "table",
+      "caption": "Tabla orientativa de hidratación diaria (ml/día) y reflejo esperado en el arenero inteligente",
+      "headers": [
+        "Peso del gato",
+        "Objetivo hídrico total (50 ml/kg)",
+        "Si come solo pienso seco (agua extra)",
+        "Reflejo normal en el cajón del arenero"
+      ],
+      "rows": [
+        [
+          "3.0 kg",
+          "135 – 180 ml/día",
+          "~135 – 160 ml desde bebedero",
+          "2 a 3 grumos medianos (4.5 – 5.5 cm)"
+        ],
+        [
+          "4.0 kg",
+          "180 – 240 ml/día",
+          "~180 – 215 ml desde bebedero",
+          "2 a 4 grumos estándar (5.5 – 6.5 cm)"
+        ],
+        [
+          "5.0 kg",
+          "225 – 300 ml/día",
+          "~225 – 270 ml desde bebedero",
+          "3 a 4 grumos grandes (6.0 – 7.5 cm)"
+        ],
+        [
+          "6.5 kg (raza grande)",
+          "290 – 390 ml/día",
+          "~290 – 350 ml desde bebedero",
+          "3 a 4 grumos muy voluminosos (7.0 – 8.5 cm)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo comprobar la hidratación real en los grumos y en la fuente"
+    },
+    {
+      "type": "p",
+      "text": "Al vaciar la bolsa del arenero inteligente cada dos o tres días, observa el tamaño y peso de las bolas aglomeradas. Grumos **pequeños, duros y escasos** (apenas 1 o 2 bolas diminutas al día) advierten de deshidratación subclínica, muy habitual en meses fríos como explicamos en [por qué la hidratación en invierno baja y cómo vigilarla en la app](/salud-e-higiene-felina/por-que-la-hidratacion-en-invierno-baja-y-como-vigilarla-en-la-app/). Por el contrario, una fuente de acero inoxidable con medición de consumo te permite cruzar lo que entra con lo que sale, siguiendo las recomendaciones de [importancia de combinar arenero inteligente y fuente de agua](/salud-e-higiene-felina/importancia-de-combinar-arenero-inteligente-y-fuente-de-agua/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Aviso veterinario obligatorio",
+      "text": "Esta información **no sustituye el diagnóstico ni la consulta con un médico veterinario colegiado**. Si tu gato empieza a beber de forma compulsiva (polidipsia) o deja de orinar pese a beber, acude a consulta veterinaria para descartar enfermedad renal, diabetes o hipertiroidismo."
+    },
+    {
+      "type": "h2",
+      "text": "Trucos sencillos para alcanzar los ml/kg diarios"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Añade una cucharada de agua tibia a la comida húmeda:** crea un caldo ligero muy apetecible sin esfuerzo.",
+        "**Separa la fuente del comedero y del arenero:** muchos gatos beben más cuando el agua está en una zona de paso distinta a la comida.",
+        "**Usa fuentes de acero inoxidable o cerámica:** evitan olores a plástico y mantienen el agua más fresca."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Quieres combinar tu arenero inteligente con una fuente de agua conectada que mida los mililitros diarios de tu gato? Consulta nuestras recomendaciones de ecosistema Smart Pet."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Es malo que mi gato beba muy poco de la fuente si come latas todos los días?",
+      "a": "No necesariamente. Si recibe varias tomas de comida húmeda (con ~80 % de agua) y produce 2 o 3 grumos de orina grandes y claros al día en el arenero, es normal que apenas se acerque al bebedero."
+    },
+    {
+      "q": "¿Cuántos ml de orina contiene aproximadamente un grumo de 6 cm?",
+      "a": "Dependiendo de la capacidad de absorción de la bentonita o del tofu, una bola compacta de 5.5 a 6.5 cm suele corresponder a unos 25 a 40 ml de orina."
+    },
+    {
+      "q": "¿Cuándo debo preocuparme por un exceso de agua bebida?",
+      "a": "Superar de forma sostenida los 80-100 ml/kg/día (acompañado de grumos gigantes y cajón lleno en la mitad de tiempo) es un signo clásico de polidipsia que requiere análisis veterinario."
+    }
+  ],
+  "related": [
+    "/salud-e-higiene-felina/importancia-de-combinar-arenero-inteligente-y-fuente-de-agua/",
+    "/salud-e-higiene-felina/como-afecta-el-cambio-de-pienso-seco-a-comida-humeda-en-el-arenero/",
+    "/salud-e-higiene-felina/por-que-la-hidratacion-en-invierno-baja-y-como-vigilarla-en-la-app/",
+    "/salud-e-higiene-felina/cristales-estruvita-vs-oxalato-calcio-en-orina-gato/",
+    "/salud-e-higiene-felina/seguimiento-enfermedad-renal-cronica-estadios-iris/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/cuanta-agua-debe-beber-un-gato-ml-por-kilo.webp"
+}

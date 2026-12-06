@@ -1,0 +1,139 @@
+{
+  "slug": "como-preparar-cuidadores-y-familia-con-app-smart-pet",
+  "pillar": "ecosistema-smart-pet",
+  "path": "/ecosistema-smart-pet/como-preparar-cuidadores-y-familia-con-app-smart-pet/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "compartir app mascotas con cuidador vacaciones",
+  "title": "Cómo Dar Acceso Temporal al Cuidador de tus Gatos en las Apps de Arenero y Comedero",
+  "seoTitle": "Cómo Dar Acceso Temporal al Cuidador de tus Gatos en las Apps de Arenero y Comedero | arenerosinteligentes.com",
+  "metaDescription": "Aprende a compartir la app de mascotas con un cuidador en vacaciones de forma segura: permisos temporales, alertas de cajón lleno y control sin dar tu clave.",
+  "excerpt": "Protocolo paso a paso para conceder acceso de invitado al cat-sitter en aplicaciones como PETKIT, Whisker y CATLINK, protegiendo tu privacidad y evitando bloqueos remotos.",
+  "quickAnswer": "Para **compartir la app de tus mascotas con un cuidador en vacaciones** sin entregar tu contraseña personal ni arriesgarte a desconfiguraciones, utiliza la función nativa de **«Compartir dispositivo / Miembro invitado»** mediante su propio correo electrónico. Así recibirá las alertas de **cajón lleno o atasco**, podrá ejecutar ciclos manuales y podrás **revocar su acceso en un clic** en cuanto regreses a casa.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Eye-level 35mm editorial documentary photograph: two people in a bright modern living room reviewing a smart pet mobile application together on a smartphone while a calm tabby cat sits comfortably beside them on the sofa. Warm natural indoor lighting, authentic lifestyle scene. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Dos personas revisando juntas la aplicación de mascotas en un smartphone junto a un gato tranquilo"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Salir de viaje dejando a tus gatos al cuidado de un cat-sitter o un familiar exige coordinar dos frentes: las visitas presenciales y la supervisión remota. Si entregas tus credenciales maestras, el cuidador puede borrar sin querer el historial clínico de peso o desconectar el WiFi. Aprender a **compartir la app de tus mascotas con un cuidador en vacaciones** mediante permisos granulares garantiza que la persona encargada sepa exactamente cuándo cambiar la bolsa o rellenar la tolva, mientras tú mantienes el control total."
+    },
+    {
+      "type": "h2",
+      "text": "Qué permisos necesita el cuidador y cuáles debes restringir"
+    },
+    {
+      "type": "p",
+      "text": "Un error frecuente es dar acceso de administrador completo cuando solo se requiere operación básica. Al igual que cuando configuramos [cómo compartir el arenero inteligente con otro móvil de la familia](/configuracion-y-problemas/como-compartir-el-arenero-inteligente-con-otro-movil-de-la-familia/), la diferencia con un cuidador externo está en la temporalidad: no necesita modificar los perfiles de peso de los gatos ni borrar dispositivos, sino únicamente operar y recibir avisos críticos."
+    },
+    {
+      "type": "table",
+      "caption": "Matriz de permisos recomendados por aplicación para un cat-sitter temporal",
+      "headers": [
+        "Plataforma / Marca",
+        "Método de invitación",
+        "Qué puede hacer el invitado",
+        "Cómo revocar al volver"
+      ],
+      "rows": [
+        [
+          "PETKIT (Pura Max 2 / Purobot / Fresh Element)",
+          "Compartir dispositivo vía ID/Email de cuenta PETKIT",
+          "Ver alertas, iniciar limpieza manual, dispensar ración",
+          "Ajustes > Compartir > Eliminar miembro"
+        ],
+        [
+          "Whisker (Litter-Robot 4)",
+          "Invitación de usuario en la misma ubicación del hogar",
+          "Ver nivel de cajón/arena, lanzar ciclo o resetear báscula",
+          "Eliminar perfil desde Gestión de Usuarios"
+        ],
+        [
+          "CATLINK (Scooper / Feeder)",
+          "Compartir hogar (Shared Home) con cuenta secundaria",
+          "Control remoto, notificaciones de atasco y peso",
+          "Expulsar miembro desde Ajustes del Hogar"
+        ],
+        [
+          "Tuya / Smart Life (Genéricos)",
+          "Compartir dispositivo (Share Device) individual",
+          "Ejecutar limpieza y leer avisos de estado",
+          "Deslizar y revocar acceso al dispositivo"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Preparación previa antes de entregar las llaves"
+    },
+    {
+      "type": "p",
+      "text": "La tecnología falla justo cuando estás a 800 kilómetros si no dejas un plan de respaldo físico. Antes de irte, revisa nuestra guía sobre [cómo preparar el arenero inteligente para vacaciones o fin de semana](/hogar-y-ubicacion/como-preparar-arenero-inteligente-vacaciones-fin-de-semana/) y comprueba el [checklist de autonomía para saber cuántos días puede funcionar solo el arenero](/hogar-y-ubicacion/checklist-de-autonomia-cuantos-dias-puede-funcionar-solo-el-arenero/)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Crea la cuenta del cuidador con 48 h de antelación",
+          "text": "Pídele que descargue la app, cree su usuario gratuito y verifique delante de ti que recibe las notificaciones push de un ciclo de prueba."
+        },
+        {
+          "name": "Deja bolsas, arena y manual de 1 página a la vista",
+          "text": "Coloca un rollo de bolsas extra junto al arenero y anota qué hacer si salta una luz roja: nunca forzar el tambor con la mano, sino pulsar Reset tras vaciar el cajón."
+        },
+        {
+          "name": "Instala una cámara interior apuntando al equipo",
+          "text": "Si el arenero no lleva cámara integrada, una cámara WiFi barata enfocada a la entrada del tambor y al comedero te permitirá confirmar visualmente que no hay atascos antes de pedirle al cuidador que haga una visita extra."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Enchufe inteligente de rescate para bloqueos de firmware",
+      "text": "Conecta el adaptador de 12V del arenero a un **enchufe inteligente WiFi** independiente (solo en modelos cuyo firmware vuelva a modo reposo seguro al recuperar la corriente). Si el equipo queda bloqueado en un error fantasma sin gato dentro y la cámara confirma que el tambor está despejado, podrás reiniciar la alimentación a distancia."
+    },
+    {
+      "type": "h2",
+      "text": "Qué revisar el día que regresas a casa"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Revoca el acceso temporal:** Entra en la sección de dispositivos compartidos y elimina al cuidador si ya no va a acudir.",
+        "**Comprueba el nivel de arena y la calibración:** Si el cuidador añadió arena nueva y olvidó pulsar el botón de **Reset/Tarar**, las lecturas de peso podrían marcar 1-2 kg de más hasta que recalibres.",
+        "**Revisa el historial de alertas:** Confirma si hubo interrupciones del sensor antipellizco o cambios bruscos en el peso de alguno de los gatos."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Preparando tus próximas vacaciones? Completa tu kit de autonomía con cámaras WiFi de interior, enchufes inteligentes y bolsas de recambio en las tarjetas de Amazon integradas en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuántos usuarios invitados puedo añadir a la vez en apps como PETKIT o Whisker?",
+      "a": "La mayoría permite compartir cada dispositivo con entre 5 y 10 cuentas secundarias de forma simultánea, más que suficiente para familiares y un cat-sitter."
+    },
+    {
+      "q": "¿El cuidador puede ver las grabaciones de la cámara si el arenero tiene IA integrada?",
+      "a": "Depende del nivel de permiso; en muchos modelos el acceso compartido incluye el feed de vídeo del tambor. Si el arenero está en tu baño o dormitorio, orienta la cámara hacia una pared neutra o desactiva temporalmente la grabación exterior."
+    },
+    {
+      "q": "¿Qué pasa si se va el WiFi de casa durante mis vacaciones?",
+      "a": "El arenero seguirá ejecutando sus ciclos automáticos de limpieza por sensores físicos locales sin ningún problema, aunque dejará de enviar notificaciones a tu móvil y al del cuidador hasta que vuelva la conexión."
+    }
+  ],
+  "related": [
+    "/configuracion-y-problemas/como-compartir-el-arenero-inteligente-con-otro-movil-de-la-familia/",
+    "/hogar-y-ubicacion/como-preparar-arenero-inteligente-vacaciones-fin-de-semana/",
+    "/hogar-y-ubicacion/checklist-de-autonomia-cuantos-dias-puede-funcionar-solo-el-arenero/",
+    "/ecosistema-smart-pet/collares-gps-para-gatos-que-salen-al-jardin/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-preparar-cuidadores-y-familia-con-app-smart-pet.webp"
+}

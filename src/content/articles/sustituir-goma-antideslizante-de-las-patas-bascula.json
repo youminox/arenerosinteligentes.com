@@ -1,0 +1,129 @@
+{
+  "slug": "sustituir-goma-antideslizante-de-las-patas-bascula",
+  "pillar": "repuestos-y-reparacion-diy",
+  "path": "/repuestos-y-reparacion-diy/sustituir-goma-antideslizante-de-las-patas-bascula/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "patas goma sensor peso arenero perdidas",
+  "title": "Se Ha Caído una Goma de las Patas del Arenero: Por Qué Descalibra el Peso y Cómo Reponerla",
+  "seoTitle": "Se Ha Caído una Goma de las Patas del Arenero: Por Qué Descalibra el Peso y Cómo Reponerla | arenerosinteligentes.com",
+  "metaDescription": "¿Patas de goma del sensor de peso del arenero perdidas? Descubre por qué descalibran la báscula, cómo reponer el taco de silicona y nivelar la base.",
+  "excerpt": "Explicación mecánica de por qué la ausencia de un simple taco antideslizante de 2 mm anula la precisión de las células de carga y cómo reponerlo con altura idéntica.",
+  "quickAnswer": "Si tienes **patas de goma del sensor de peso del arenero perdidas**, la base apoya de forma asimétrica (cojeando sobre tres puntos reales) y **descalibra por completo las 4 células de carga**, generando lecturas erráticas o bloqueos de seguridad. Para solucionarlo, mide el espesor exacto de las gomas restantes (normalmente **3 a 5 mm**) y coloca un **taco de silicona o caucho de idéntica altura y dureza**, o sustituye las cuatro a la vez antes de recalibrar.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Eye-level 35mm editorial documentary photograph: underside of a clean white smart cat litter box base showing four perfectly level charcoal silicone anti-slip foot pads over the corner weight sensors. Crisp studio daylight. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Base de arenero volteada mostrando sus cuatro apoyos de goma perfectamente nivelados"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Al arrastrar el arenero por el suelo para barrer detrás, es muy fácil que uno de los pequeños discos de goma pegados bajo las esquinas se desprenda y acabe en la aspiradora. A simple vista parece un detalle estético sin importancia, pero descubrirás enseguida que unas **patas de goma del sensor de peso del arenero perdidas** vuelven loca a la aplicación: registra pesos irreales, no detecta cuándo entra el gato o interrumpe los ciclos sin motivo."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué 3 milímetros de goma arruinan la medición de peso"
+    },
+    {
+      "type": "p",
+      "text": "Para entender este fallo hay que recordar [cómo funcionan las 4 células de carga (strain gauge) de la báscula](/tecnologia-smart-pet/como-funcionan-las-4-celulas-de-carga-strain-gauge-de-la-bascula/). El equipo suma la fuerza vertical que recae sobre las cuatro patas. Si falta un taco de **3 o 4 mm**, esa esquina queda ligeramente suspendida en el aire o bascula como una mesa coja: las otras tres patas cargan más peso del real y, en cuanto el gato se mueve hacia el lado cojo, la lectura oscila bruscamente. Por eso el firmware interpreta una anomalía y falla incluso tras seguir [cómo calibrar la báscula y sensor de peso del arenero](/configuracion-y-problemas/como-calibrar-bascula-sensor-peso-arenero/)."
+    },
+    {
+      "type": "table",
+      "caption": "Impacto de un apoyo defectuoso sobre la báscula inteligente y solución correcta",
+      "headers": [
+        "Problema en la pata",
+        "Efecto en la lectura",
+        "Solución recomendada"
+      ],
+      "rows": [
+        [
+          "Falta 1 goma (diferencia de 3-4 mm)",
+          "Base coja; variación de +/- 1,5 kg al moverse el gato",
+          "Reponer taco de idéntica altura o cambiar los 4"
+        ],
+        [
+          "Goma aplastada o deformada",
+          "Deriva lenta de peso tras cada giro del tambor",
+          "Sustituir el juego completo por silicona firme"
+        ],
+        [
+          "Falta goma + tornillo inferior roza suelo",
+          "La carcasa toca suelo y puentea la célula de carga",
+          "Reponer goma de inmediato para devolver recorrido libre"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo reponer las gomas y nivelar la base en 5 minutos"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Mide el diámetro y grosor de una pata intacta",
+          "text": "Voltea la base vacía con cuidado sobre una toalla. Con una regla milimetrada o pie de rey, mide el diámetro (habitualmente **20 a 30 mm**) y el espesor exacto del taco."
+        },
+        {
+          "name": "Elige goma firme o silicona (nunca fieltro blando)",
+          "text": "Si pones un fieltro adhesivo de patas de silla, se comprimirá de forma desigual y se empapará si friegas el suelo. Compra tacos autoadhesivos de **silicona o caucho EPDM firme**."
+        },
+        {
+          "name": "Cambia las cuatro si no encuentras el grosor exacto",
+          "text": "Si las gomas originales miden 3,5 mm y solo consigues topes de 4 mm, retira los otros tres tacos viejos y pon los cuatro nuevos iguales. Así garantizas un plano paralelo perfecto."
+        },
+        {
+          "name": "Coloca sobre suelo duro y ejecuta Reset/Tara",
+          "text": "Apoya el arenero en baldosa o tarima firme, confirma que no cabecea al presionar las esquinas en diagonal y pulsa el botón de calibración de peso."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Nunca arrastres el arenero lleno por el suelo",
+      "text": "Para mover el equipo, levántalo siempre unos centímetros agarrando la base inferior. Arrastrarlo cargado con 6 kg de arena arranca las gomas autoadhesivas y somete las patas de las células de carga a fuerzas laterales que pueden doblarlas."
+    },
+    {
+      "type": "h2",
+      "text": "Comprobación final de estabilidad y tara"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Prueba de diagonal:** Presiona alternativamente las esquinas opuestas de la base; no debe haber ningún balanceo ni clic contra el suelo.",
+        "**Suelo rígido obligatorio:** Asegúrate de que las cuatro patas nuevas apoyen directamente sobre baldosa o madera firme, nunca sobre alfombras.",
+        "**Calibración en vacío:** Pulsa Reset con el tambor cargado de arena pero sin gato dentro y comprueba en la app que el peso marca 0 kg en reposo."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas tacos de goma de silicona de repuesto o una alfombrilla rígida niveladora para tu arenero? Revisa las opciones disponibles en las tarjetas de Amazon integradas en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo poner una moneda o un trozo de cartón debajo de la pata que cojea?",
+      "a": "Como solución de emergencia de un día puede estabilizar la base, pero el metal resbala y el cartón se aplasta con la humedad del fregado. Reemplázalo cuanto antes por un taco de silicona adhesiva firme."
+    },
+    {
+      "q": "¿Qué pasa si el tornillo oculto debajo de la goma está suelto?",
+      "a": "Muchas patas llevan la goma tapando el tornillo central de la célula de carga. Antes de pegar el taco nuevo, comprueba que ese tornillo esté firme (sin apretar en exceso para no pasar la rosca plástica)."
+    },
+    {
+      "q": "¿Las alfombrillas atrapa-arena blandas hacen el mismo efecto negativo que una goma perdida?",
+      "a": "Sí. Si metes el borde de una alfombrilla de goma EVA esponjosa debajo de una o dos patas, las células de carga miden mal el peso. La alfombrilla debe llegar justo hasta delante de las patas, nunca debajo."
+    }
+  ],
+  "related": [
+    "/configuracion-y-problemas/como-calibrar-bascula-sensor-peso-arenero/",
+    "/tecnologia-smart-pet/como-funcionan-las-4-celulas-de-carga-strain-gauge-de-la-bascula/",
+    "/repuestos-y-reparacion-diy/como-sustituir-celulas-de-carga-bascula-arenero/",
+    "/repuestos-y-reparacion-diy/vida-util-media-de-un-arenero-inteligente-anos/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/sustituir-goma-antideslizante-de-las-patas-bascula.webp"
+}

@@ -1,0 +1,141 @@
+{
+  "slug": "como-rellenar-arena-sin-levantar-nube-de-polvo",
+  "pillar": "arenas-y-consumibles",
+  "path": "/arenas-y-consumibles/como-rellenar-arena-sin-levantar-nube-de-polvo/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "rellenar arena sin polvo en arenero cerrado",
+  "title": "Cómo Rellenar el Arenero Inteligente sin Levantar Polvo ni Descalibrar la Báscula",
+  "seoTitle": "Cómo Rellenar el Arenero Inteligente sin Levantar Polvo ni Descalibrar la Báscula | arenerosinteligentes.com",
+  "metaDescription": "Aprende a rellenar arena sin polvo en tu arenero cerrado sin ensuciar los sensores ópticos ni alterar las células de carga de peso de tu gato.",
+  "excerpt": "Protocolo práctico de vertido con cuchara dosificadora, pausa previa del equipo y calibración posterior para proteger las vías respiratorias del gato y las ópticas.",
+  "quickAnswer": "Para **rellenar arena sin polvo en un arenero cerrado** sin descalibrar los sensores, **pausa el equipo** o activa el modo mantenimiento antes de empezar, vierte la arena con una **cuchara dosificadora a menos de 10 cm del lecho** (nunca desde el saco en alto) y ejecuta una **calibración de nivel o tara** en la app tras nivelar el tambor.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Realistic close-up photograph of a hand using a matte scoop to gently pour dust-free clumping cat litter inside the round opening of a modern smart litter box, clean indoor daylight, photorealistic details, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Cuchara dosificadora vertiendo arena suavemente dentro de la boca de un arenero inteligente"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Volcar un saco de 10 kg directamente sobre la boca de un robot sanitario es la forma más rápida de provocar dos averías evitables: cubrir de finos las lentes infrarrojas superiores y generar picos bruscos en las células de carga de la base. Saber **rellenar arena sin polvo en arenero cerrado** protege tanto el sistema respiratorio de tu gato como la precisión de la báscula que registra su peso diario."
+    },
+    {
+      "type": "h2",
+      "text": "Qué estropea el polvo en suspensión dentro de un robot cerrado"
+    },
+    {
+      "type": "p",
+      "text": "En una bandeja descubierta, la nube de polvo se dispersa por la habitación. Dentro de una esfera semicerrada, el flujo de aire queda atrapado y deposita partículas micrométricas de arcilla o sílice sobre los emisores ópticos, las rejillas de ventilación del filtro y los carriles de plástico donde rueda el tambor. Además, la inhalación repetida agrava cuadros de rinitis y bronquitis felina, un riesgo que analizamos a fondo al estudiar el [impacto del polvo de sílice cristalina en los pulmones del gato](/salud-e-higiene-felina/impacto-del-polvo-de-silice-cristalina-en-los-pulmones-del-gato/)."
+    },
+    {
+      "type": "table",
+      "caption": "Comparativa de métodos de reposición según polvo generado y riesgo de error en sensores",
+      "headers": [
+        "Método de llenado",
+        "Polvo en suspensión",
+        "Riesgo para sensores TOF/IR",
+        "Impacto en células de carga",
+        "Veredicto"
+      ],
+      "rows": [
+        [
+          "Volcado directo desde el saco",
+          "Muy alto",
+          "Alto (cubre lentes y radar)",
+          "Falsos avisos de presencia/peso",
+          "Desaconsejado"
+        ],
+        [
+          "Jarra medidora desde el borde",
+          "Medio",
+          "Moderado",
+          "Requiere nivelado manual posterior",
+          "Aceptable con pausa previa"
+        ],
+        [
+          "Cuchara dosificadora a ras de lecho",
+          "Mínimo",
+          "Nulo",
+          "Estable tras calibración en app",
+          "Recomendado"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Protocolo en 4 pasos para rellenar sin polvo y sin falsos pesajes"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Bloquea o pausa el ciclo en la app",
+          "text": "Antes de introducir la mano o la cuchara, activa el modo pausa o espera a que el tambor esté en reposo. Así evitas que los sensores de movimiento interpreten tu brazo como un gato y disparen un ciclo automático."
+        },
+        {
+          "name": "Dosifica con cuchara profunda desde abajo",
+          "text": "Llena una pala cerrada o jarra de 500 ml fuera del tambor, introdúcela hasta quedar a unos 5-10 cm de la superficie y desliza la arena suavemente para que caiga por deslizamiento y no por impacto."
+        },
+        {
+          "name": "Respeta la línea MAX del tambor",
+          "text": "Distribuye la arena de lado a lado sin formar montaña en el centro. Sobrepasar la marca provoca derrames en el primer giro, tal como explicamos al revisar [qué pasa si superas la línea MAX de llenado de arena](/arenas-y-consumibles/linea-max-de-llenado-de-arena-que-pasa-si-pones-demasiada/)."
+        },
+        {
+          "name": "Nivela y calibra la báscula",
+          "text": "Ejecuta un ciclo de nivelado o pulsa el botón de calibración/reset para que el microprocesador tome el nuevo peso base de la arena como cero antes de la próxima visita."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "El truco de los últimos 500 gramos del saco",
+      "text": "El fondo de cualquier saco de bentonita concentra hasta el 70 % del polvo fino fracturado durante el transporte. No lo viertas nunca directo dentro del arenero inteligente; pásalo antes por un colador de cocina viejo sobre el cubo de basura o deséchalo."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué la app marca peso erróneo si rellenas con el tambor encendido"
+    },
+    {
+      "type": "p",
+      "text": "Las cuatro patas de goma de un robot sanitario alojan galgas extensiométricas que miden variaciones de gramos en tiempo real. Si añades 1,2 kg de arena sin reiniciar la referencia ni nivelar el lecho, el sistema puede interpretar ese incremento como un gato de 1,2 kg o desajustar el porcentaje de arena restante en pantalla. Para dejar las mediciones finas de nuevo, sigue nuestra guía de [calibración de nivel de arena en la app tras rellenar](/configuracion-y-problemas/calibracion-de-nivel-de-arena-en-la-app-tras-rellenar/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Apoya el arenero sobre suelo rígido:** Nunca lo coloques sobre alfombras gruesas o tatamis blandos, ya que amortiguan la carga y falsean la tara.",
+        "**No apoyes el saco sobre el techo del robot:** Poner 10 kg encima de la carcasa mientras sirves puede deformar la lectura de los sensores superiores y forzar las patas.",
+        "**Elige arenas 99,9 % libres de polvo:** Los granulados tamizados dobles o el tofu triturado de buena calidad reducen drásticamente las partículas finas."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas una pala dosificadora ergonómica o arena tamizada libre de polvo para cuidar los sensores de tu robot? Consulta a nuestro Asesor IA o revisa las opciones mejor valoradas en Amazon."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Es obligatorio pulsar el botón de Reset cada vez que añado un par de paladas de arena?",
+      "a": "No hace falta en recargas muy pequeñas si tu modelo recalcula la tara tras cada ciclo de limpieza, pero sí es muy recomendable cuando añades más de 500 gramos de golpe para que la báscula actualice el peso base al instante."
+    },
+    {
+      "q": "¿Puedo usar un embudo largo para rellenar el tambor desde fuera?",
+      "a": "Un embudo rígido puede rayar el recubrimiento de la entrada si roza con la boca del tambor y suele generar fricción que suelta polvo. Una cuchara dosificadora corta introducida cerca del lecho es más limpia y segura."
+    },
+    {
+      "q": "¿Cada cuánto conviene limpiar los sensores después de rellenar arena?",
+      "a": "Si viertes despacio con cuchara y arena baja en polvo, basta con repasar las ventanas ópticas cada 15 días con una gamuza seca sin pelusa."
+    }
+  ],
+  "related": [
+    "/configuracion-y-problemas/calibracion-de-nivel-de-arena-en-la-app-tras-rellenar/",
+    "/salud-e-higiene-felina/impacto-del-polvo-de-silice-cristalina-en-los-pulmones-del-gato/",
+    "/arenas-y-consumibles/linea-max-de-llenado-de-arena-que-pasa-si-pones-demasiada/",
+    "/arenas-y-consumibles/por-que-los-grumos-se-rompen-en-pedazos-pequenos/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-rellenar-arena-sin-levantar-nube-de-polvo.webp"
+}

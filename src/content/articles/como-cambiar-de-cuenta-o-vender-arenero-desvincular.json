@@ -1,0 +1,136 @@
+{
+  "slug": "como-cambiar-de-cuenta-o-vender-arenero-desvincular",
+  "pillar": "configuracion-y-problemas",
+  "path": "/configuracion-y-problemas/como-cambiar-de-cuenta-o-vender-arenero-desvincular/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "desvincular arenero inteligente de la cuenta",
+  "title": "Cómo Desvincular tu Arenero Inteligente de tu Cuenta Antes de Venderlo o Regalarlo",
+  "seoTitle": "Cómo Desvincular tu Arenero Inteligente de tu Cuenta Antes de Venderlo o Regalarlo | arenerosinteligentes.com",
+  "metaDescription": "Aprende a desvincular tu arenero inteligente de la app (Petkit, Litter-Robot, Catlink, Tuya) antes de venderlo para que el nuevo dueño pueda emparejarlo.",
+  "excerpt": "Pasos obligatorios de desvinculación en la nube y borrado de red WiFi para evitar bloqueos de propiedad al vender o ceder un arenero automático de segunda mano.",
+  "quickAnswer": "Para **desvincular un arenero inteligente de tu cuenta** antes de venderlo o regalarlo, no basta con desinstalar la app ni con desenchufar el equipo: el número de serie sigue bloqueado en el servidor del fabricante. Debes entrar en los ajustes del dispositivo dentro de la app y pulsar **Eliminar / Desvincular dispositivo**, y después ejecutar un **reset físico de fábrica** en el panel.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Eye-level 35mm editorial lifestyle photograph: a spotless white smart automatic cat litter box neatly prepared next to its cardboard shipping box and a smartphone showing an unbind device confirmation screen on a wooden floor, bright clean indoor daylight. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Arenero inteligente limpio embalado junto a su caja y teléfono mostrando la opción de desvincular dispositivo"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Un error muy frecuente al vender un arenero automático de segunda mano o regalarlo a un familiar es limpiarlo a fondo, meterlo en la caja y borrar la aplicación del teléfono. Cuando el comprador llega a su casa e intenta añadir el equipo, la app le muestra un error de **'Dispositivo ya vinculado a otro propietario'**, impidiendo usar las funciones WiFi hasta que el dueño original lo libere desde su cuenta."
+    },
+    {
+      "type": "h2",
+      "text": "Diferencia entre reset físico y desvinculación en la nube"
+    },
+    {
+      "type": "p",
+      "text": "Muchos usuarios piensan que con saber [cómo resetear de fábrica un arenero inteligente](/configuracion-y-problemas/como-resetear-de-fabrica-un-arenero-inteligente/) mediante los botones del chasis es suficiente. Sin embargo, el botón físico únicamente borra las credenciales WiFi locales y pone el chip en modo emparejamiento; la asociación entre el **UUID o número de serie** del robot y tu correo electrónico permanece almacenada en los servidores de **PETKIT**, **Whisker**, **CATLINK** o **Tuya**."
+    },
+    {
+      "type": "table",
+      "caption": "Dónde pulsar para liberar la propiedad del arenero según la aplicación",
+      "headers": [
+        "App / Marca",
+        "Ruta exacta para desvincular",
+        "¿Borra credenciales WiFi?"
+      ],
+      "rows": [
+        [
+          "PETKIT",
+          "Dispositivo > Ajustes (rueda superior) > Eliminar dispositivo",
+          "Sí, y libera el SN de tu cuenta en la nube"
+        ],
+        [
+          "Whisker (Litter-Robot)",
+          "Robot > Ajustes > Delete Robot + Reset físico WiFi",
+          "Requiere pulsar Delete en app y Reset de red"
+        ],
+        [
+          "CATLINK",
+          "Dispositivo > Menú (...) > Desvincular / Eliminar equipo",
+          "Sí, borra historial y libera el vínculo"
+        ],
+        [
+          "Neakasa",
+          "Ajustes del dispositivo > Unbind / Remove Device",
+          "Sí, deja el equipo listo para nuevo escaneo BLE"
+        ],
+        [
+          "Smart Life / Tuya",
+          "Icono lápiz superior > Quitar dispositivo > Desconectar y borrar datos",
+          "Sí, selecciona 'Borrar datos' para limpiar la caché"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Checklist completo antes de entregar el arenero al nuevo dueño"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Desvincula el equipo con el arenero aún encendido",
+          "text": "Haz la eliminación desde la aplicación mientras el robot sigue conectado a tu WiFi doméstico. De ese modo, el servidor envía la orden de borrado al módulo del arenero en tiempo real."
+        },
+        {
+          "name": "Elimina miembros invitados si los hubiera",
+          "text": "Si compartías acceso con tu pareja o cuidador, revoca los permisos compartidos antes de borrar el equipo; puedes repasar cómo funciona en [cómo compartir el arenero inteligente con otro móvil](/configuracion-y-problemas/como-compartir-el-arenero-inteligente-con-otro-movil-de-la-familia/)."
+        },
+        {
+          "name": "Ejecuta un higienizado profundo sin mojar la base",
+          "text": "Desmonta el cilindro, el tamiz y la lona interior para eliminar cualquier resto de arena u olor siguiendo la guía para [desmontar y lavar el tambor sin mojar la base](/limpieza-y-olores/como-desmontar-y-lavar-el-tambor-sin-mojar-la-base/)."
+        },
+        {
+          "name": "Verifica los accesorios y el bloqueo de transporte",
+          "text": "Asegúrate de incluir el adaptador de corriente original (12 V / 24 V exacto), retirar la bolsa usada del cajón y proteger los sensores ópticos durante el embalaje."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Si compras un arenero de segunda mano, pide la prueba de desvinculación delante de ti",
+      "text": "Antes de pagar un arenero usado, pídele al vendedor que abra su app y te muestre que el dispositivo ya no aparece en su lista, o realiza el emparejamiento inicial con tu móvil in situ. Si el vendedor olvidó desvincularlo y pierde acceso a su correo, solo el soporte oficial del fabricante con factura original podrá liberarlo."
+    },
+    {
+      "type": "h2",
+      "text": "¿Y si solo quiero cambiar yo mismo de correo o de teléfono?"
+    },
+    {
+      "type": "p",
+      "text": "Si no vendes el arenero sino que cambias de smartphone, **no desvincules el equipo**: simplemente instala la aplicación en tu móvil nuevo e inicia sesión con el mismo usuario y contraseña. Todo el historial de peso de tus gatos, ciclos y ajustes horarios se descargará automáticamente desde la nube."
+    },
+    {
+      "type": "cta",
+      "text": "¿Estás renovando tu equipo por un modelo más silencioso o buscando accesorios nuevos para dejarlo impecable? Consulta las novedades y recambios en las tarjetas de Amazon de esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Si desvinculo el arenero de mi cuenta se pierden los datos históricos de peso de mi gato?",
+      "a": "En la mayoría de apps (como PETKIT o Smart Life), al elegir 'Desvincular y borrar datos' se eliminan las estadísticas asociadas a ese dispositivo. Si quieres conservar el historial médico de visitas, exporta o haz capturas antes de borrarlo."
+    },
+    {
+      "q": "¿Qué hago si ya vendí el arenero y olvidé desvincularlo en la app?",
+      "a": "Puedes entrar en tu aplicación desde casa aunque el arenero ya esté lejos y pulsar 'Eliminar dispositivo'. La nube liberará el número de serie y el comprador solo tendrá que hacer un reset de botones físico para emparejarlo."
+    },
+    {
+      "q": "¿Es necesario borrar los perfiles de mis gatos de la app al vender el robot?",
+      "a": "No es obligatorio si vas a comprar otro arenero de la misma marca, ya que los perfiles de mascotas se guardan en tu cuenta personal y podrás asignarlos al nuevo equipo."
+    }
+  ],
+  "related": [
+    "/configuracion-y-problemas/como-resetear-de-fabrica-un-arenero-inteligente/",
+    "/configuracion-y-problemas/como-compartir-el-arenero-inteligente-con-otro-movil-de-la-familia/",
+    "/limpieza-y-olores/como-desmontar-y-lavar-el-tambor-sin-mojar-la-base/",
+    "/configuracion-y-problemas/reiniciar-contador-cajon-lleno-todas-marcas/",
+    "/configuracion-y-problemas/arenero-desconectado-offline-app-cada-pocos-dias/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-cambiar-de-cuenta-o-vender-arenero-desvincular.webp"
+}

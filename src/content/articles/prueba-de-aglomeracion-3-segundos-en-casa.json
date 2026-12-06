@@ -1,0 +1,131 @@
+{
+  "slug": "prueba-de-aglomeracion-3-segundos-en-casa",
+  "pillar": "arenas-y-consumibles",
+  "path": "/arenas-y-consumibles/prueba-de-aglomeracion-3-segundos-en-casa/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "como probar si una arena aglomera bien",
+  "title": "El Test de los 30 ml: Cómo Probar si una Arena Es Apta Antes de Echarla al Robot",
+  "seoTitle": "El Test de los 30 ml: Cómo Probar si una Arena Es Apta Antes de Echarla al Robot | arenerosinteligentes.com",
+  "metaDescription": "Aprende cómo probar si una arena aglomera bien en casa con el test de los 30 ml de agua tibia antes de llenar tu robot y evitar pegotes en el tambor.",
+  "excerpt": "Protocolo casero de 5 minutos con 30 ml de agua tibia para medir velocidad de absorción, dureza de caída y adherencia al fondo antes de estrenar cualquier marca de arena.",
+  "quickAnswer": "Para **probar si una arena aglomera bien** antes de echarla al robot, llena un recipiente plano con **6 cm de arena**, vierte **30 ml de agua tibia (37 °C)** en un punto y espera **5 minutos**. Si al sacarla con una pala forma una **bola compacta y seca** que **resiste caer desde 25 cm sin romperse** ni dejar pasta pegada al fondo, es apta para un arenero automático.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Eye-level 35mm editorial documentary photograph: a clear glass measuring cup pouring 30ml of warm water onto a thick bed of fine clumping cat litter inside a clean testing tray, forming a tight dry solid clump, crisp studio natural light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Vaso medidor vertiendo agua sobre arena aglomerante en un recipiente de prueba formando una bola compacta seca"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cambiar de marca de arena sin comprobar su comportamiento previo suele acabar igual: a las dos horas tienes una masa gris pegada al fondo de la lona, migas húmedas por todo el cilindro y el tambor manchado. Con una prueba sencilla de **30 ml de agua tibia**, que imita el volumen y la temperatura aproximada de una micción felina media, puedes saber en 5 minutos si un saco nuevo es apto para tu máquina."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué agua tibia (37 °C) y exactamente 30 ml"
+    },
+    {
+      "type": "p",
+      "text": "La orina de un gato sale a temperatura corporal (~38 °C) y con una densidad ligeramente superior al agua. Usar agua fría del grifo ralentiza artificialmente el hinchamiento de las bentonitas y almidones vegetales, mientras que echar un chorro desmedido de 100 ml inunda cualquier sustrato. Con **30 ml vertidos en un flujo continuo de 3 segundos** desde 5 cm de altura reproduces con fidelidad la carga real sobre una cama de arena."
+    },
+    {
+      "type": "h2",
+      "text": "Pasos para ejecutar el test de los 30 ml en casa"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Prepara una cama de 6 cm de profundidad",
+          "text": "Vierte la arena nueva en una bandeja o bol de plástico liso (similar a la lona del arenero) alcanzando al menos 6 cm de espesor."
+        },
+        {
+          "name": "Vierte 30 ml de agua tibia en un solo punto",
+          "text": "Deja caer el agua despacio sobre el centro de la bandeja sin mover el chorro y pon un cronómetro."
+        },
+        {
+          "name": "Evalúa al minuto 3, al minuto 5 y al minuto 7",
+          "text": "No toques la bola antes de los 3 minutos. A los 5 minutos, levanta el bloque con una pala y observa si el fondo del bol quedó limpio o embarrado."
+        },
+        {
+          "name": "Prueba de caída desde 25 cm (Test de compuerta)",
+          "text": "Deja caer la bola formada desde unos 25 cm sobre un plato o cartón. En un arenero automático el bloque cae desde esa altura hacia el cajón: si estalla en 20 trozos húmedos, ensuciará tu robot."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Tabla de puntuación: ¿Es apta para arenero inteligente?"
+    },
+    {
+      "type": "table",
+      "caption": "Interpretación de resultados del test casero de los 30 ml",
+      "headers": [
+        "Resultado observado en el test",
+        "Calificación",
+        "Decisión para tu arenero automático"
+      ],
+      "rows": [
+        [
+          "Bola seca, sin rastro en el fondo, aguanta caída de 25 cm a los 5 min",
+          "Excelente",
+          "Apta al 100 %; puedes usar espera estándar de 5 a 7 minutos"
+        ],
+        [
+          "A los 5 min está blanda, pero a los 10 min queda firme sin pegarse",
+          "Aceptable",
+          "Apta solo si configuras el temporizador del robot en 10-15 minutos"
+        ],
+        [
+          "Se fragmenta en trozos húmedos al caer o deja pasta en el fondo",
+          "Deficiente",
+          "Descarta para uso puro; provoca [que la arena se pegue al tambor](/arenas-y-consumibles/por-que-arena-aglomerante-se-pega-al-tambor/)"
+        ],
+        [
+          "No forma bola y crea barro gris elástico en el fondo",
+          "Inaceptable",
+          "Arena de baja calidad; lee [por qué la bentonita barata forma barro gris](/arenas-y-consumibles/por-que-la-arena-de-bentonita-barata-forma-barro-gris/)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Cómo usar este test para ajustar el temporizador de tu App",
+      "text": "Si en el test ves que el aglomerado tarda 8 minutos en endurecerse del todo en tu casa (algo habitual en ciudades húmedas), ajusta el retardo de limpieza de tu arenero siguiendo nuestra guía de [tiempo de espera de aglomeración: 3, 5, 7 o 15 minutos](/arenas-y-consumibles/tiempo-de-espera-aglomeracion-3-5-7-o-15-minutos/)."
+    },
+    {
+      "type": "p",
+      "text": "Este sencillo ensayo resulta especialmente útil cuando compras sacos económicos, como explicamos en [arenas de supermercado compatibles con areneros inteligentes](/arenas-y-consumibles/arenas-de-supermercado-compatibles-mercadona-lidl-costco/), o cuando cambias de clima y necesitas comprobar si tu sustrato habitual resiste la humedad ambiental."
+    },
+    {
+      "type": "cta",
+      "text": "¿Buscas bentonita sódica de aglomeración instantánea que supere el test de los 30 ml en menos de 5 minutos? Consulta las marcas recomendadas en las tarjetas de Amazon."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué a veces la bola aguanta en la prueba de 30 ml pero en el arenero sí se pega?",
+      "a": "Porque algunos gatos orinan pegados justo al borde de la arena donde la capa es más fina (menos de 3 cm) o hacen micciones muy abundantes de 50-60 ml. Mantener la arena cerca de la línea MAX ayuda a que el líquido no toque la lona."
+    },
+    {
+      "q": "¿Sirve el test de los 30 ml para arena de tofu en micro-pellets?",
+      "a": "Sí, exactamente igual. En el tofu de buena calidad verás que el agua desciende menos en profundidad y forma un disco compacto y elástico que no se deshace al caer."
+    },
+    {
+      "q": "¿Qué hago si un saco nuevo suspende el test de los 30 ml?",
+      "a": "No lo eches puro al robot. Puedes gastarlo en una bandeja manual convencional o mezclarlo en baja proporción (20-30 %) con una bentonita profesional de alta aglomeración."
+    }
+  ],
+  "related": [
+    "/arenas-y-consumibles/por-que-arena-aglomerante-se-pega-al-tambor/",
+    "/arenas-y-consumibles/tiempo-de-espera-aglomeracion-3-5-7-o-15-minutos/",
+    "/arenas-y-consumibles/por-que-la-arena-de-bentonita-barata-forma-barro-gris/",
+    "/arenas-y-consumibles/arenas-de-supermercado-compatibles-mercadona-lidl-costco/",
+    "/arenas-y-consumibles/elegir-arena-segun-humedad-clima-ciudad-costera/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/prueba-de-aglomeracion-3-segundos-en-casa.webp"
+}

@@ -1,0 +1,130 @@
+{
+  "slug": "calibrar-porciones-en-comedero-wifi-segun-peso-arenero",
+  "pillar": "ecosistema-smart-pet",
+  "path": "/ecosistema-smart-pet/calibrar-porciones-en-comedero-wifi-segun-peso-arenero/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "ajustar raciones comedero segun peso arenero",
+  "title": "Cómo Ajustar los Gramos de tu Comedero WiFi Usando la Báscula del Arenero Inteligente",
+  "seoTitle": "Cómo Ajustar los Gramos de tu Comedero WiFi Usando la Báscula del Arenero Inteligente | arenerosinteligentes.com",
+  "metaDescription": "Aprende a usar el peso medio semanal que registra tu arenero inteligente para recalcular los gramos exactos de comida en tu comedero WiFi sin improvisar.",
+  "excerpt": "Método práctico de bucle cerrado entre la báscula diaria del arenero y el dosificador del comedero WiFi para mantener a tu gato en su peso ideal.",
+  "quickAnswer": "Para ajustar con precisión tu comedero WiFi, **pesa una porción real en báscula de cocina** (no te fíes de los gramos teóricos de la App), toma el **peso promedio semanal del arenero** y modifica la ración total diaria en **bloques de ±5 % a 10 % cada 2-3 semanas** hasta estabilizar la curva ponderal.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Digital kitchen scale holding a small stainless steel bowl with measured cat kibble next to a smartphone displaying a clean weight trend curve in a bright modern kitchen, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Báscula de cocina pesando croquetas junto a un smartphone con la tendencia de peso del gato"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "La mayoría de tutores programa el comedero automático siguiendo la tabla genérica impresa en el saco de pienso, que suele sobrestimar las necesidades calóricas de un gato sedentario de piso hasta en un **20-30 %**. Cuando combinas ese error con el hecho de que «1 porción» del rotor puede soltar **8 g** con un pienso pequeño o **12 g** con otro más denso, es fácil entender por qué tantos gatos engordan sin que parezca que coman mucho."
+    },
+    {
+      "type": "h2",
+      "text": "El bucle cerrado: báscula del arenero + dosificación por gramos"
+    },
+    {
+      "type": "p",
+      "text": "Al [sincronizar arenero, comedero y fuente en una sola App](/tecnologia-smart-pet/ecosistema-smart-pet-sincronizar-arenero-comedero-y-fuente-en-una-app/), dispones de un sistema de retroalimentación semanal: el comedero controla exactamente lo que entra y la báscula del arenero mide el resultado neto en el peso corporal del animal. Así evitas tanto el sobrepeso gradual como detectar tarde una enfermedad subyacente, tal como explicamos en [gatos con sobrepeso y obesidad y seguimiento de dieta en la App](/salud-e-higiene-felina/gatos-con-sobrepeso-y-obesidad-seguimiento-de-dieta-en-la-app/)."
+    },
+    {
+      "type": "table",
+      "caption": "Guía práctica de ajuste de raciones según tendencia semanal en el arenero",
+      "headers": [
+        "Tendencia en la App (3 semanas)",
+        "Interpretación clínica / nutricional",
+        "Ajuste en el comedero WiFi"
+      ],
+      "rows": [
+        [
+          "Peso estable (± 40 g)",
+          "Equilibrio calórico perfecto",
+          "Mantener gramos actuales sin cambios"
+        ],
+        [
+          "Subida progresiva (+ 80 a 150 g)",
+          "Superávit calórico (riesgo en esterilizados)",
+          "Reducir 1 porción al día (~5-10 % menos)"
+        ],
+        [
+          "Bajada intencionada (0.5 % - 1 %/semana)",
+          "Pérdida de peso saludable en dieta",
+          "Mantener ración de dieta y revisar cada 15 días"
+        ],
+        [
+          "Bajada rápida (> 2 %/semana sin dieta)",
+          "Señal de alerta médica (no ajustar solo ración)",
+          "Consultar veterinario de inmediato"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Por qué nunca debes hacer recortes bruscos de comida en gatos"
+    },
+    {
+      "type": "p",
+      "text": "Si tu gato pesa **6.0 kg** y quieres bajarlo a **5.0 kg**, recortar la comida a la mitad de golpe es peligroso: los felinos movilizan grasa hepática rápidamente ante déficits severos, con riesgo de **lipidosis hepática**. La pérdida segura se sitúa en torno al **0.5 % a 1 % del peso corporal por semana** (unos **30 a 50 g semanales**). Si por el contrario ves que baja de peso sin haber recortado su tolva, revisa nuestra guía de [control de peso felino para detectar pérdida silenciosa](/salud-e-higiene-felina/control-de-peso-felino-como-detectar-perdida-de-peso-silenciosa/)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Recalibra el comedero cada vez que cambies de marca de pienso",
+      "text": "Cada croqueta tiene una densidad y geometría distintas. Si pasas de un pienso estándar a uno «Light» (más poroso y ligero) o «Urinary», pulsa una descarga manual en la App, pésala en la báscula de cocina y multiplica para saber cuántos gramos reales está sirviendo cada toma."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pesar 3 descargas de prueba en báscula de cocina",
+          "text": "Lanza 3 porciones manuales seguidas, pesa el total en gramos y divide entre 3 para conocer el peso real de 1 porción de tu pienso actual."
+        },
+        {
+          "name": "Anotar la media de peso de 7 días en el arenero",
+          "text": "Ignora variaciones diarias de 50-80 g por comida o vejiga llena y toma como referencia el promedio dominical de la App."
+        },
+        {
+          "name": "Ajustar en escalones de 5 g al día cada 2 semanas",
+          "text": "Si la media sube dos semanas seguidas, resta 5-8 g diarios (o sustituye parte por comida húmeda baja en grasa) y evalúa de nuevo."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo ajustar en hogares con dos gatos y pesos diferentes"
+    },
+    {
+      "type": "p",
+      "text": "Si dos gatos comparten comedero sin lector de microchip pero tienen pesos distintos en la App del arenero, vigila que el más dominante no esté acaparando la tolva: en ese caso necesitarás platos selectivos por chip para que el ajuste en gramos sea real."
+    },
+    {
+      "type": "cta",
+      "text": "Elige un comedero dosificador con porciones pequeñas de 5 gramos para ajustar la dieta de tu gato con precisión milimétrica."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuántas tomas al día es mejor programar en el comedero WiFi?",
+      "a": "Dividir la ración diaria en 4 a 6 pequeñas tomas (incluyendo una nocturna o de madrugada) reduce la ansiedad por comida, evita vómitos por atracón y mantiene el metabolismo activo."
+    },
+    {
+      "q": "¿Debo restar los premios o sobres húmedos de la ración del comedero?",
+      "a": "Sí. Un sobre estándar de comida húmeda (85 g) aporta unas 65-75 kcal, lo que equivale aproximadamente a 15-20 g de pienso seco. Si das un sobre al día, descuenta esa equivalencia de la tolva."
+    },
+    {
+      "q": "¿Qué margen de error tienen los comederos WiFi por porciones?",
+      "a": "Los dosificadores mecánicos por rotor suelen tener una variación de ±1 a 2 gramos por toma, lo cual es perfectamente válido si recalibras tras cambiar de saco y miras la tendencia en la báscula del arenero."
+    }
+  ],
+  "related": [
+    "/salud-e-higiene-felina/gatos-con-sobrepeso-y-obesidad-seguimiento-de-dieta-en-la-app/",
+    "/salud-e-higiene-felina/control-de-peso-felino-como-detectar-perdida-de-peso-silenciosa/",
+    "/tecnologia-smart-pet/ecosistema-smart-pet-sincronizar-arenero-comedero-y-fuente-en-una-app/",
+    "/salud-e-higiene-felina/como-vigilar-el-peso-de-gatos-castrados-en-el-arenero/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/calibrar-porciones-en-comedero-wifi-segun-peso-arenero.webp"
+}

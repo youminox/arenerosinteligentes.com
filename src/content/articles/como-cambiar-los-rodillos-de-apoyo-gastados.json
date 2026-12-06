@@ -1,0 +1,125 @@
+{
+  "slug": "como-cambiar-los-rodillos-de-apoyo-gastados",
+  "pillar": "repuestos-y-reparacion-diy",
+  "path": "/repuestos-y-reparacion-diy/como-cambiar-los-rodillos-de-apoyo-gastados/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "cambiar rodillos de apoyo tambor arenero",
+  "title": "Cuándo y Cómo Cambiar los Rodillos de Apoyo del Tambor para Recuperar los 35 dB",
+  "seoTitle": "Cuándo y Cómo Cambiar los Rodillos de Apoyo del Tambor para Recuperar los 35 dB | arenerosinteligentes.com",
+  "metaDescription": "Aprende cuándo y cómo cambiar los rodillos de apoyo del tambor del arenero para eliminar vibraciones, recuperar el silencio de 35 dB y proteger el motor.",
+  "excerpt": "Guía de sustitución de las cuatro ruedas de nylon o POM que soportan el peso del cilindro rotatorio cuando presentan caras planas, holgura axial o ruido sordo.",
+  "quickAnswer": "Debes **cambiar los rodillos de apoyo del tambor del arenero** cuando, incluso después de limpiarlos y aplicar PTFE seco, presenten **caras planas por desgaste**, grietas en la goma o **holgura lateral** en su eje metálico que eleve el ruido por encima de los **45-50 dB**. La sustitución lleva 10 minutos: extrae los cuatro ejes a presión o con sus clips de retención, instala los rodillos nuevos de **nailon/POM o con rodamiento sellado** y recupera el giro silencioso de **35 dB**.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Eye-level 35mm macro documentary photograph: four clean white nylon support rollers mounted neatly on stainless steel pins inside the track cavity of a smart cat litter box base. Crisp workshop daylight, sharp mechanical detail. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Ruedecillas de soporte de nylon blanco montadas en los cuatro ejes de una base de arenero limpia"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cuando estrenaste tu arenero inteligente apenas oías un susurro suave de **35 a 38 dB** durante el ciclo nocturno. Dos años después, el tambor suena como una maleta rodando sobre adoquines. Si ya aspiraste la base y lubricaste sin éxito, ha llegado el momento de **cambiar los rodillos de apoyo del tambor del arenero**: las cuatro ruedas inferiores que soportan hasta 10 kilos en cada giro acaban deformándose y transmitiendo vibración a toda la carcasa."
+    },
+    {
+      "type": "h2",
+      "text": "Señales físicas de que un rodillo está gastado"
+    },
+    {
+      "type": "p",
+      "text": "Antes de pedir el repuesto, retira el tambor y gira cada rueda con el dedo. Si notas saltos o resistencia, consulta primero [el arenero hace ruido de clic o chirrido al girar: solución](/configuracion-y-problemas/el-arenero-hace-ruido-de-clic-o-chirrido-al-girar-solucion/) y limpia cualquier resto mineral siguiendo [cómo limpiar los engranajes y rodillos de apoyo del tambor](/limpieza-y-olores/como-limpiar-los-engranajes-y-rodillos-de-apoyo-del-tambor/). Si el ruido persiste, busca estas tres deformaciones:"
+    },
+    {
+      "type": "table",
+      "caption": "Inspección mecánica de rodillos de apoyo y nivel de ruido esperado",
+      "headers": [
+        "Estado del rodillo",
+        "Nivel de ruido típico",
+        "Acción recomendada"
+      ],
+      "rows": [
+        [
+          "Superficie cilíndrica lisa sin holgura",
+          "35 - 38 dB (Silencioso)",
+          "Solo limpieza y PTFE seco en el eje"
+        ],
+        [
+          "Banda de rodadura con surco o cara plana",
+          "45 - 52 dB (Golpeteo rítmico)",
+          "Sustituir los 4 rodillos (no cambiar solo 1)"
+        ],
+        [
+          "Buje central ovalado (baila en el eje)",
+          "> 52 dB + vibración en suelo",
+          "Sustituir rodillos + revisar si el pasador está doblado"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Por qué siempre debes cambiar los 4 rodillos a la vez"
+    },
+    {
+      "type": "p",
+      "text": "Si sustituyes únicamente la rueda rota por una nueva, la nueva tendrá **1 o 2 milímetros más de diámetro** que las tres viejas gastadas. Eso inclina ligeramente el tambor, desalinea los dientes de la corona respecto al piñón central y concentra todo el peso sobre la rueda nueva, destrozándola en pocos meses. Cambiar el juego completo de cuatro unidades devuelve el silencio original que permite convivir con el equipo, tal como analizamos en [nivel de ruido real en decibelios: se puede dormir con el arenero](/hogar-y-ubicacion/nivel-de-ruido-real-en-decibelios-se-puede-dormir-con-el-arenero/)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Extrae los rodillos antiguos",
+          "text": "Retira el tambor y el cajón. Según el modelo, los pasadores metálicos salen tirando hacia arriba de su cuna plástica o soltando un pequeño tornillo lateral que bloquea el eje."
+        },
+        {
+          "name": "Limpia los alojamientos y ejes metálicos",
+          "text": "Pasa un paño con alcohol por los pasadores de acero y aspira la cavidad inferior para que no quede ni un grano de sílice o bentonita."
+        },
+        {
+          "name": "Monta los rodillos nuevos con una gota de PTFE seco",
+          "text": "Aplica lubricante seco PTFE en el interior del eje antes de encajar las ruedas nuevas. Verifica que las cuatro giran libres con el dedo antes de bajar el tambor."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Mejora opcional: rodillos con rodamiento de bolas sellado",
+      "text": "Para varios modelos populares existen en Amazon rodillos compatibles que sustituyen el casquillo plástico simple por un **minirrodamiento metálico sellado (tipo 608ZZ o 625ZZ)** recubierto de goma o nailon. Reducen la fricción y el ruido incluso por debajo del original."
+    },
+    {
+      "type": "h2",
+      "text": "Prueba acústica tras el cambio"
+    },
+    {
+      "type": "p",
+      "text": "Una vez montados los cuatro rodillos nuevos y encajado el tambor, ejecuta un ciclo completo con la arena habitual. Deberías notar de inmediato la desaparición del golpeteo grave y un consumo eléctrico más estable en el arranque."
+    },
+    {
+      "type": "cta",
+      "text": "¿Tu arenero suena demasiado al girar? Encuentra juegos de 4 rodillos de repuesto compatibles y lubricante seco PTFE en las tarjetas de Amazon integradas en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cada cuántos años suelen desgastarse los rodillos de apoyo?",
+      "a": "En hogares con 1 o 2 gatos suelen durar entre 2 y 3 años. En casas multicat con 3 o más gatos (10+ ciclos diarios) conviene revisarlos cada 18 meses."
+    },
+    {
+      "q": "¿Puedo poner cinta aislante alrededor de un rodillo gastado para quitar la holgura?",
+      "a": "No. La cinta se despega y se enrolla alrededor del eje en pocos ciclos, pudiendo bloquear el tambor y quemar el motor."
+    },
+    {
+      "q": "¿Un rodillo gastado puede provocar que la báscula pese mal?",
+      "a": "No altera el peso estático en reposo, pero si el tambor vibra mucho al arrancar puede disparar falsas detecciones de movimiento o interrupciones durante el giro."
+    }
+  ],
+  "related": [
+    "/configuracion-y-problemas/el-arenero-hace-ruido-de-clic-o-chirrido-al-girar-solucion/",
+    "/limpieza-y-olores/como-limpiar-los-engranajes-y-rodillos-de-apoyo-del-tambor/",
+    "/hogar-y-ubicacion/nivel-de-ruido-real-en-decibelios-se-puede-dormir-con-el-arenero/",
+    "/repuestos-y-reparacion-diy/como-lubricar-carriles-y-rodillos-del-tambor-sin-atraer-arena/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-cambiar-los-rodillos-de-apoyo-gastados.webp"
+}

@@ -1,0 +1,130 @@
+{
+  "slug": "meowant-sc01-error-app-airpet-y-sensores",
+  "pillar": "configuracion-y-problemas",
+  "path": "/configuracion-y-problemas/meowant-sc01-error-app-airpet-y-sensores/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "MeoWant error app Airpet y sensores",
+  "title": "MeoWant SC01 y SC02: Solución a fallos de la App AIRPET, radar y reinicio",
+  "seoTitle": "MeoWant SC01 y SC02: Solución a fallos de la App AIRPET, radar y reinicio | arenerosinteligentes.com",
+  "metaDescription": "MeoWant error app Airpet y sensores: cómo emparejar SC01 y SC02 en 2.4 GHz, limpiar el radar frontal, desbloquear la tapa del tambor y hacer reset de fábrica.",
+  "excerpt": "Los MeoWant SC01 y SC02 son compactos y fiables, pero su emparejamiento inicial con la App AIRPET y los sensores de tapa suelen dar guerra si no sigues el orden exacto.",
+  "quickAnswer": "Para resolver **MeoWant error app Airpet y sensores** en modelos **MW-SC01** y **MW-SC02**: activa **Bluetooth y Ubicación** en el móvil junto a una red **WiFi 2.4 GHz** antes de mantener pulsado el botón WiFi **5 segundos** hasta el pitido; limpia las mirillas del **radar/IR frontal** si se pausa sin gato; y verifica que el **cierre trasero del tambor** esté alineado si marca error de tapa o no gira.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: compact white automatic cat litter box placed cleanly on a bright bathroom tile floor next to a modern smartphone resting nearby. Crisp natural indoor lighting, authentic home details, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Arenero compacto MeoWant blanco apoyado en un suelo de baño luminoso junto a un teléfono móvil conectado"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Tanto el [MeoWant MW-SC01 autolimpiable](/resenas-areneros/meowant-mw-sc01-autolimpiable/) como su hermano de acceso rebajado, el [MeoWant MW-SC02 entrada baja](/resenas-areneros/meowant-mw-sc02-entrada-baja/), utilizan la aplicación **AIRPET** (o Tuya Smart según lote) y un sistema de seguridad basado en radar frontal, báscula en la base y microinterruptor de tambor. Aunque son máquinas sencillas de mantener, los errores al vincular la App por primera vez o tras un cambio de router son muy habituales."
+    },
+    {
+      "type": "h2",
+      "text": "Errores más comunes en MeoWant SC01 / SC02 y su solución"
+    },
+    {
+      "type": "table",
+      "caption": "Tabla de diagnóstico rápido para MeoWant MW-SC01 y MW-SC02",
+      "headers": [
+        "Fallo o Alerta",
+        "Origen probable",
+        "Acción correctora"
+      ],
+      "rows": [
+        [
+          "La App AIRPET no encuentra el arenero",
+          "Bluetooth apagado, red 5 GHz o permisos de ubicación denegados",
+          "Activa Bluetooth + GPS en el móvil, usa WiFi 2.4 GHz y reinicia modo pairing"
+        ],
+        [
+          "Error de cubierta / tambor desalineado",
+          "Cierre plástico lateral mal encajado o grano de arena en la guía",
+          "Retira el tambor, limpia la guía de la base y encaja hasta el clic"
+        ],
+        [
+          "Se detiene continuamente a mitad de ciclo",
+          "Sensor radar/IR sucio o gato curioso asomando la cabeza",
+          "Limpia el panel frontal con paño seco; espera 30 s tras alejarse el gato"
+        ],
+        [
+          "Lectura de peso congelada o en 0 kg",
+          "Patas sobre alfombra o falta de reinicio tras añadir arena",
+          "Apoya en suelo duro y pulsa Reset/Limpiar según manual"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo emparejar la App AIRPET y hacer un reinicio limpio"
+    },
+    {
+      "type": "p",
+      "text": "Si la App AIRPET se queda cargando al 99 % o da error de tiempo agotado, casi siempre se debe a que el teléfono está conectado a la banda de 5 GHz o a que el dispositivo conserva una vinculación previa. En ese caso conviene aplicar el procedimiento que explicamos en [cómo resetear de fábrica un arenero inteligente](/configuracion-y-problemas/como-resetear-de-fabrica-un-arenero-inteligente/)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Prepara el móvil y la red",
+          "text": "Conecta tu smartphone a la red WiFi de 2.4 GHz (sin caracteres especiales raros ni emojis en la contraseña), activa el Bluetooth y concede permiso de Ubicación exacta a la App AIRPET."
+        },
+        {
+          "name": "Activa el modo emparejamiento en el MeoWant",
+          "text": "Con el arenero encendido y en espera, mantén pulsado el botón de WiFi/Limpieza (según modelo SC01 o SC02) durante 5 segundos hasta escuchar el pitido y ver el icono WiFi parpadear rápido."
+        },
+        {
+          "name": "Vincula y calibra",
+          "text": "Pulsa 'Añadir dispositivo' en AIRPET (aparecerá automáticamente por Bluetooth), introduce la clave WiFi y espera a que complete la conexión antes de calibrar la arena."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Cómo evitar falsos disparos del radar frontal en baños pequeños",
+      "text": "En cuartos de baño estrechos, si colocas el MeoWant justo frente a la puerta o al paso constante de personas, el radar frontal detectará movimiento y pausará la limpieza. Gira la máquina 30-45 grados hacia la pared dejando espacio suficiente para que el gato entre cómodo."
+    },
+    {
+      "type": "h2",
+      "text": "Mantenimiento rápido para que los sensores no fallen"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Limpia el panel frontal y la mirilla inferior** una vez por semana con microfibra seca para quitar el polvo de bentonita.",
+        "**No superes la marca MAX interior**: el tambor compacto del SC01 pierde eficacia de cribado y fuerza el motor si lo llenas demasiado.",
+        "**Recuerda que funciona sin App**: si algún día falla el servidor o cambias de WiFi, puedes seguir lanzando ciclos y usando la limpieza automática mediante los botones físicos."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Encuentra en Amazon bolsas de recambio compatibles, filtros de carbón activado y accesorios de limpieza para tu MeoWant SC01 o SC02."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La App AIRPET funciona igual en iPhone (iOS) y Android?",
+      "a": "Sí, está disponible gratuitamente en App Store y Google Play. En iOS recuerda aceptar el permiso de 'Red local' la primera vez que abres la aplicación para que encuentre el arenero."
+    },
+    {
+      "q": "¿Qué hago si mi MeoWant SC01 no gira aunque pulso el botón manual?",
+      "a": "Comprueba primero que el tambor esté bien encajado en su soporte trasero, que el cajón de residuos esté cerrado hasta el fondo y que la luz no indique modo bloqueo infantil (Child Lock) activo en la App."
+    },
+    {
+      "q": "¿Puedo vincular el mismo MeoWant en el móvil de dos personas de la casa?",
+      "a": "Sí, en lugar de emparejar el dispositivo desde cero en el segundo teléfono (lo que desconectaría al primero), usa la opción 'Compartir dispositivo' dentro de los ajustes de la App AIRPET."
+    }
+  ],
+  "related": [
+    "/resenas-areneros/meowant-mw-sc01-autolimpiable/",
+    "/resenas-areneros/meowant-mw-sc02-entrada-baja/",
+    "/configuracion-y-problemas/como-resetear-de-fabrica-un-arenero-inteligente/",
+    "/mejores-areneros/mejores-areneros-automaticos-segundas-residencias/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/meowant-sc01-error-app-airpet-y-sensores.webp"
+}

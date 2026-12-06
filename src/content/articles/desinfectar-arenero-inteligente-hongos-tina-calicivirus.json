@@ -1,0 +1,138 @@
+{
+  "slug": "desinfectar-arenero-inteligente-hongos-tina-calicivirus",
+  "pillar": "limpieza-y-olores",
+  "path": "/limpieza-y-olores/desinfectar-arenero-inteligente-hongos-tina-calicivirus/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "desinfectar arenero tina hongos calicivirus",
+  "title": "Desinfección Profunda del Arenero ante Tiña (Hongos), Panleucopenia o Calicivirus",
+  "seoTitle": "Desinfección Profunda del Arenero ante Tiña (Hongos), Panleucopenia o Calicivirus | arenerosinteligentes.com",
+  "metaDescription": "Protocolo veterinario para desinfectar un arenero inteligente ante tiña (dermatofitosis), calicivirus o panleucopenia sin intoxicar al gato ni dañar sensores.",
+  "excerpt": "Guía clínica de bioseguridad doméstica para eliminar esporas fúngicas y virus no envueltos resistentes en tambores desmontables de plástico ABS.",
+  "quickAnswer": "Para **desinfectar un arenero ante tiña, calicivirus o panleucopenia**, los limpiadores comunes y el alcohol no bastan porque estos patógenos resisten semanas en el plástico. Debes **desmontar el tambor y el cajón**, retirar toda la arena en bolsa doble, aplicar un **desinfectante veterinario oxidante o de amplio espectro** (como peroximonosulfato potásico o peróxido de hidrógeno acelerado) durante **10 minutos de contacto**, aclarar 3 veces con agua y secar al completo.",
+  "readingMinutes": 9,
+  "image": {
+    "prompt": "Clean clinical home bathroom photograph of hands wearing blue nitrile gloves disinfecting a disassembled white automatic litter box drum in a well-ventilated space, soft natural daylight, photorealistic details, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Guantes limpios desinfectando un tambor desmontado en zona ventilada siguiendo protocolo clínico"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cuando un gato del hogar recibe diagnóstico de **dermatofitosis (tiña)**, **calicivirus felino (FCV)** o **panleucopenia (parvovirus felino)**, la higiene habitual deja de ser suficiente. Saber **desinfectar arenero tina hongos calicivirus** sin dañar la electrónica ni intoxicar al animal exige elegir principios activos capaces de romper esporas fúngicas y cápsides virales desnudas."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué fallan el jabón, el alcohol y los amonios cuaternarios corrientes"
+    },
+    {
+      "type": "p",
+      "text": "A diferencia de otros microorganismos, el **calicivirus** y el **parvovirus de la panleucopenia** son virus sin envoltura lipídica, extremadamente resistentes al alcohol etílico y a muchos desinfectantes domésticos suaves. Por su parte, las **artrosporas de *Microsporum canis*** (tiña) sobreviven hasta 18 meses adheridas a pelos y polvo de bentonita. Para otros cuadros parasitarios como protozoos, puedes complementar estas medidas con nuestro protocolo de [desinfección del arenero inteligente ante giardia o parásitos](/limpieza-y-olores/desinfeccion-del-arenero-inteligente-si-tu-gato-tuvo-giardia-o-paralisis/)."
+    },
+    {
+      "type": "table",
+      "caption": "Eficacia veterinaria de desinfectantes sobre plástico desmontado (tiempo de contacto 10 min)",
+      "headers": [
+        "Principio activo",
+        "Tiña (esporas)",
+        "Calicivirus / Panleucopenia",
+        "Seguridad en plástico ABS y aclarado"
+      ],
+      "rows": [
+        [
+          "Peróxido de hidrógeno acelerado (AHP)",
+          "Alta",
+          "Alta (especialmente a concentración veterinaria)",
+          "Muy alta: se descompone en agua y oxígeno"
+        ],
+        [
+          "Peroximonosulfato potásico (tipo Virkon)",
+          "Alta",
+          "Muy alta",
+          "Alta si se aclara 3 veces con agua"
+        ],
+        [
+          "Alcohol 70 % / Gel hidroalcohólico",
+          "Nula frente a esporas",
+          "Nula frente a virus sin envoltura",
+          "Reseca juntas y opaca acrílicos"
+        ],
+        [
+          "Amonio cuaternario doméstico",
+          "Variable / insuficiente",
+          "No fiable frente a panleucopenia",
+          "Tóxico si el gato lo lame sin aclarar"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Protocolo paso a paso de desinfección clínica sin estropear el robot"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Retira arena, bolsas y filtros con guantes",
+          "text": "Vacía el lecho por completo, desecha el filtro de carbón y mete la bolsa en una segunda bolsa cerrada. Durante un brote de tiña o virus, no reutilices arena ni filtros."
+        },
+        {
+          "name": "Desmonta las piezas lavables y limpia materia orgánica",
+          "text": "Separa el tambor, el tamiz y la cubeta del cajón. Antes de desinfectar, lava con agua tibia y detergente neutro porque la suciedad orgánica inactiva casi cualquier desinfectante."
+        },
+        {
+          "name": "Aplica el desinfectante veterinario respetando el tiempo de contacto",
+          "text": "Pulveriza o remoja las piezas plásticas con la dilución exacta recomendada por tu veterinario durante 10 a 15 minutos reales manteniendo la superficie húmeda."
+        },
+        {
+          "name": "Triple aclarado y repaso en seco de la base",
+          "text": "Aclara el tambor tres veces con abundante agua limpia y sécalo al completo. En la base motorizada externa, pasa únicamente un paño ligeramente humedecido (nunca empapado) con el mismo producto seguro y seca al instante."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Prohibido usar lejía concentrada ni aceites esenciales antifúngicos",
+      "text": "Nunca añadas aceite de árbol de té pensando que es un antifúngico natural: es letal para el hígado felino, como explicamos en [aceites esenciales peligrosos para gatos en el arenero](/limpieza-y-olores/aceites-esenciales-peligrosos-para-gatos-nunca-en-el-arenero/). Tampoco mezcles ni abuses de lejía pura, según detallamos en [por qué nunca usar lejía ni amoníaco para limpiar el arenero](/limpieza-y-olores/por-que-nunca-usar-lejia-ni-amoniaco-para-limpiar-el-arenero/)."
+    },
+    {
+      "type": "h2",
+      "text": "Medidas extra en hogares multicat durante la cuarentena"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Aísla al gato positivo en bandeja manual temporal:** Durante un brote activo de panleucopenia o tiña severa, es más seguro usar bandejas desechables o de plástico simple diarias para el gato enfermo hasta recibir el alta veterinaria.",
+        "**Aspira el pelo del entorno con filtro HEPA:** Las esporas de tiña viajan adheridas al pelo que cae alrededor de la entrada del robot y en la alfombrilla."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas un desinfectante veterinario de amplio espectro seguro tras el aclarado para proteger a tus gatos? Consulta a nuestro Asesor IA o revisa las opciones homologadas en Amazon."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La luz UV integrada en algunos areneros elimina la tiña o la panleucopenia?",
+      "a": "No sustituye a la desinfección química. Los LED UV-C domésticos de los areneros no alcanzan la dosis ni el tiempo de irradiación necesarios en todas las sombras del tambor para erradicar esporas de tiña o parvovirus."
+    },
+    {
+      "q": "¿Cuántas veces debo desinfectar el arenero mientras dura el tratamiento de tiña?",
+      "a": "Lo ideal es vaciar y desinfectar a fondo al menos una vez por semana (o usar bandejas manuales fáciles de desinfectar cada 48 horas) hasta que dos cultivos o pruebas veterinarias salgan negativos."
+    },
+    {
+      "q": "¿Puedo desinfectar el tambor con clorhexidina?",
+      "a": "La clorhexidina es útil en piel, pero es ineficaz frente a virus sin envoltura como panleucopenia o calicivirus y tampoco elimina de forma fiable las esporas de tiña en superficies."
+    }
+  ],
+  "related": [
+    "/limpieza-y-olores/desinfeccion-del-arenero-inteligente-si-tu-gato-tuvo-giardia-o-paralisis/",
+    "/limpieza-y-olores/aceites-esenciales-peligrosos-para-gatos-nunca-en-el-arenero/",
+    "/limpieza-y-olores/por-que-nunca-usar-lejia-ni-amoniaco-para-limpiar-el-arenero/",
+    "/limpieza-y-olores/se-puede-limpiar-arenero-inteligente-con-vaporeta/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/desinfectar-arenero-inteligente-hongos-tina-calicivirus.webp"
+}

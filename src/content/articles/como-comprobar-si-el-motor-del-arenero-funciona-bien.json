@@ -1,0 +1,131 @@
+{
+  "slug": "como-comprobar-si-el-motor-del-arenero-funciona-bien",
+  "pillar": "configuracion-y-problemas",
+  "path": "/configuracion-y-problemas/como-comprobar-si-el-motor-del-arenero-funciona-bien/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "comprobar motor arenero automatico falla",
+  "title": "Prueba en Vacío: Cómo Saber si Falla el Motor del Arenero o Es Solo Exceso de Arena",
+  "seoTitle": "Prueba en Vacío: Cómo Saber si Falla el Motor del Arenero o Es Solo Exceso de Arena | arenerosinteligentes.com",
+  "metaDescription": "Aprende a hacer la prueba en vacío sin arena para saber si el motor de tu arenero automático está averiado o si el fallo se debe a exceso de peso o suciedad.",
+  "excerpt": "Método diagnóstico definitivo en 5 minutos para distinguir entre un motor de 12V/24V averiado, un engranaje atascado por arena y una simple sobrecarga de sustrato.",
+  "quickAnswer": "Para saber si **falla el motor del arenero o es solo exceso de arena**, realiza una **prueba en vacío**: vacía por completo el tambor de arena, limpia los rodillos de apoyo y lanza un ciclo manual. Si el cilindro **gira fluido, silencioso y completa los 360°**, el motor está sano y el problema era **sobrecarga o arena pegada**; si **traquetea, se detiene sin peso o no gira el piñón**, el motor o su caja reductora están dañados.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Eye-level 35mm editorial documentary photograph: clean empty electronic base of a smart automatic cat litter box showing the central white drive gear pinion and support rollers in spotless condition on a bright wooden table, natural daylight. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Base del arenero vacía y limpia mostrando el engranaje impulsor central en perfecto estado"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cuando un arenero automático empieza a detenerse a mitad de ciclo, emite un zumbido forzado o muestra un aviso de error de motor en la app, el primer impulso es pensar que el equipo ha muerto. Sin embargo, en el servicio técnico la inmensa mayoría de devoluciones tienen motores completamente sanos que simplemente estaban bloqueados por fricción externa o sobrecarga de arena húmeda."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué una prueba en vacío descarta el 80 % de falsas averías"
+    },
+    {
+      "type": "p",
+      "text": "Los [motores brushless DC con control de corriente antipellizco](/tecnologia-smart-pet/motores-brushless-dc-y-control-de-corriente-antipellizco/) miden el consumo eléctrico constantemente. Un tambor cargado con 5 kg de bentonita húmeda exige casi el límite de par del motor; basta una pequeña resistencia en los carriles o un pegote lateral para disparar el [fallo de sobrecarga del motor (overcurrent)](/configuracion-y-problemas/fallo-de-sobrecarga-del-motor-overcurrent-en-arenero-automatico/). Al retirar toda la arena, eliminamos la carga gravitatoria y aislamos el comportamiento puro del motor."
+    },
+    {
+      "type": "h2",
+      "text": "Pasos para realizar la prueba en vacío sin dañar el equipo"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Vacía el tambor por completo",
+          "text": "Usa el modo Vaciado o retira el tambor manualmente y vierte toda la arena en una bolsa limpia para poder reutilizarla si está seca."
+        },
+        {
+          "name": "Inspecciona el piñón y los rodillos de la base",
+          "text": "Con el tambor quitado, aspira cualquier grano de arena incrustado en el engranaje motor y sigue nuestra guía para [limpiar los engranajes y rodillos de apoyo del tambor](/limpieza-y-olores/como-limpiar-los-engranajes-y-rodillos-de-apoyo-del-tambor/)."
+        },
+        {
+          "name": "Prueba el piñón sin tambor (si el modelo lo permite)",
+          "text": "En modelos donde el interruptor de cubierta no impide la prueba (o sujetando el sensor de tapa), observa si el piñón central gira suave y sin saltos durante 2 segundos."
+        },
+        {
+          "name": "Ejecuta 2 ciclos completos con el tambor vacío",
+          "text": "Vuelve a montar el tambor vacío, pulsa Limpiar y escucha el sonido durante todo el recorrido de ida y vuelta."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo interpretar los sonidos y resultados de la prueba en vacío"
+    },
+    {
+      "type": "table",
+      "caption": "Interpretación diagnóstica de la prueba en vacío del motor",
+      "headers": [
+        "Resultado observado sin arena",
+        "Diagnóstico técnico",
+        "Siguiente paso"
+      ],
+      "rows": [
+        [
+          "Gira suave, silencioso y completa 2 ciclos seguidos",
+          "Motor y reductora en perfecto estado",
+          "El fallo era exceso de arena, arena pesada o pegotes laterales; reduce la carga"
+        ],
+        [
+          "El motor zumba pero el piñón no se mueve o patina",
+          "Diente roto en la caja reductora interna o pasador partido",
+          "Requiere sustitución del conjunto motor-reductor de 12V/24V"
+        ],
+        [
+          "Gira a tirones con chasquidos secos sin peso",
+          "Rodamiento gripado o eje doblado",
+          "Revisa si algún rodillo de la base está bloqueado; si es interno, cambia motor"
+        ],
+        [
+          "No hace ningún ruido ni intento de arranque",
+          "Fallo de fuente de alimentación, cable cortado o fusible en placa",
+          "Prueba con otro adaptador del mismo voltaje y amperaje exactos"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Comprueba siempre el adaptador de corriente antes de comprar un motor",
+      "text": "Un transformador de 12 V deteriorado puede entregar voltaje correcto en reposo, pero caer por debajo de 9 V en cuanto el motor pide amperaje al arrancar. Si el motor hace un 'clic' y el equipo se reinicia solo, el culpable suele ser la fuente de alimentación, no el motor."
+    },
+    {
+      "type": "p",
+      "text": "Si en vacío el tambor gira perfecto pero al llenarlo vuelve a fallar, revisa también las posibles causas de [error de par motor o inclinación del tambor](/configuracion-y-problemas/error-sensor-torque-o-inclinacion-tambor/) y asegúrate de que el tambor no esté girando al revés por un fallo de [sensores magnéticos](/configuracion-y-problemas/arenero-gira-al-reves-y-vacia-toda-la-arena/)."
+    },
+    {
+      "type": "cta",
+      "text": "¿Confirmaste que necesitas un motor de repuesto 12V silencioso, un adaptador compatible o prefieres valorar un arenero nuevo con motor brushless? Consulta las opciones en nuestras tarjetas de Amazon."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuántos amperios suele consumir un motor de arenero en buen estado?",
+      "a": "En vacío, un motor de 12 V DC suele consumir entre 0,3 A y 0,6 A. Cargado con arena limpia durante el tamizado normal ronda los 0,8 A a 1,5 A; por encima de 2,2 A - 2,5 A suele saltar la protección de sobrecorriente."
+    },
+    {
+      "q": "¿Puedo poner un tambor más grande o usar arena muy pesada si el motor pasó la prueba en vacío?",
+      "a": "No conviene apurar el límite. Aunque el motor esté sano, usar arena por encima de la línea MAX o bentonita de muy baja calidad que forma barro acorta drásticamente la vida útil de los engranajes plásticos."
+    },
+    {
+      "q": "¿Es difícil cambiar el motor de un arenero inteligente uno mismo?",
+      "a": "En marcas como Litter-Robot o modelos modulares de base abierta suele bastar con quitar 4 o 6 tornillos inferiores y desconectar un conector rápido de 2 o 4 pines. Aun así, si está en garantía, contacta siempre con el soporte oficial antes de abrir la base."
+    }
+  ],
+  "related": [
+    "/configuracion-y-problemas/fallo-de-sobrecarga-del-motor-overcurrent-en-arenero-automatico/",
+    "/tecnologia-smart-pet/motores-brushless-dc-y-control-de-corriente-antipellizco/",
+    "/limpieza-y-olores/como-limpiar-los-engranajes-y-rodillos-de-apoyo-del-tambor/",
+    "/configuracion-y-problemas/error-sensor-torque-o-inclinacion-tambor/",
+    "/configuracion-y-problemas/arenero-gira-al-reves-y-vacia-toda-la-arena/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-comprobar-si-el-motor-del-arenero-funciona-bien.webp"
+}

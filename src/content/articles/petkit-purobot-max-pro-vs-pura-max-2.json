@@ -1,0 +1,122 @@
+{
+  "slug": "petkit-purobot-max-pro-vs-pura-max-2",
+  "pillar": "comparativas",
+  "path": "/comparativas/petkit-purobot-max-pro-vs-pura-max-2/",
+  "isPillar": false,
+  "isTransactional": true,
+  "llmAuthored": true,
+  "primaryKeyword": "diferencias Purobot Max Pro frente a Pura Max 2",
+  "title": "Petkit Purobot Max Pro vs Pura Max 2: ¿Necesitas la cámara IA integrada?",
+  "seoTitle": "Petkit Purobot Max Pro vs Pura Max 2: ¿Necesitas la cámara IA integrada? | arenerosinteligentes.com",
+  "metaDescription": "Diferencias entre Petkit Purobot Max Pro y Pura Max 2: cámara IA 210°, cilindro ShieldBase, precio real y cuándo merece la pena el modelo Pro.",
+  "excerpt": "Analizamos las diferencias reales entre el Petkit Purobot Max Pro y el Petkit Pura Max 2 para decidir si merece la pena pagar el extra por la cámara IA integrada.",
+  "quickAnswer": "El **Petkit Purobot Max Pro** y el **Pura Max 2** comparten el mismo cilindro de **76 litros**, el sistema antifugas **ShieldBase** y un funcionamiento ultrasilencioso (**35 dB**). La diferencia clave es que el **Max Pro añade cámara IA 210° con visión nocturna y análisis de heces**, ideal para hogares multigato con gatos mayores o con historial urinario; si solo quieres limpieza automática fiable, el **Pura Max 2** ahorra dinero.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Photorealistic interior photograph of two sleek white cylindrical Petkit smart cat litter boxes placed in a bright modern apartment hallway, with an orange tabby cat walking curiously toward the front entrance, natural daylight, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Comparativa entre Petkit Purobot Max Pro y Petkit Pura Max 2 en apartamento luminoso"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Dentro del propio catálogo de Petkit, la duda entre el [Petkit Pura Max 2](/resenas-areneros/petkit-pura-max-2/) y el nuevo [Petkit Purobot Max Pro](/resenas-areneros/petkit-purobot-max-pro-camara/) es totalmente lógica: ambos tienen una estética casi gemela y una capacidad idéntica de **76 litros**. ¿Qué cambia exactamente por dentro para justificar la diferencia de precio?"
+    },
+    {
+      "type": "h2",
+      "text": "Qué comparten y qué cambia exactamente"
+    },
+    {
+      "type": "p",
+      "text": "En ergonomía para el gato, ambos modelos ofrecen exactamente la misma entrada amplia y la misma geometría de tambor ShieldBase, por lo que la diferencia no está en la comodidad de uso sino en la monitorización clínica."
+    },
+    {
+      "type": "table",
+      "caption": "Diferencias clave entre Petkit Purobot Max Pro y Pura Max 2",
+      "headers": [
+        "Característica",
+        "Petkit Purobot Max Pro",
+        "Petkit Pura Max 2"
+      ],
+      "rows": [
+        [
+          "Capacidad del cilindro",
+          "76 litros (ShieldBase sin costuras)",
+          "76 litros (ShieldBase sin costuras)"
+        ],
+        [
+          "Cámara integrada",
+          "Sí: gran angular 210° + IR nocturno + IA",
+          "No (solo registro por báscula y sensores)"
+        ],
+        [
+          "Identificación multigato",
+          "Biometría facial + peso (máxima precisión)",
+          "Solo por diferencia de peso (> 300 g)"
+        ],
+        [
+          "Análisis de heces / orina",
+          "Captura foto tras cada uso + alertas IA",
+          "Sin registro visual"
+        ],
+        [
+          "Cajón de residuos",
+          "8 litros con N50 2.0",
+          "7 litros con N50 2.0"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cuándo aporta valor real la cámara IA de 210°"
+    },
+    {
+      "type": "p",
+      "text": "Si tienes dos gatos que pesan prácticamente lo mismo (por ejemplo, dos hermanos de 4.2 kg y 4.3 kg), una báscula convencional no sabe distinguir quién ha entrado. La **cámara IA del Purobot Max Pro** reconoce al gato visualmente y te permite ver en vídeo si hace esfuerzos al orinar (clave en cistitis idiopática) o si tiene diarrea. Si te preocupa el impacto en tu red o la seguridad de las imágenes, revisa nuestro artículo sobre [consumo de datos WiFi y privacidad de la cámara del arenero](/configuracion-y-problemas/consumo-de-datos-wifi-y-privacidad-de-la-camara-del-arenero/)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Ten en cuenta el coste opcional de Petkit Care+",
+      "text": "La cámara del Purobot Max Pro ofrece vídeo en vivo gratis, pero para almacenar el historial de clips en la nube y desbloquear las métricas avanzadas de diagnóstico fecal necesitarás suscripción tras el periodo promocional."
+    },
+    {
+      "type": "h2",
+      "text": "Veredicto: ¿Pura Max 2, Max Pro o Purobot Ultra?"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Elige **Pura Max 2** si buscas la mejor relación calidad-precio de Petkit y no necesitas vigilar las deposiciones por vídeo.",
+        "Elige **Purobot Max Pro** si tienes gatos senior, historial de cristales urinarios o varios gatos de peso similar.",
+        "Si además quieres brazo de sellado automático de bolsa, revisa el hermano mayor [Petkit Purobot Ultra con cámara IA](/resenas-areneros/petkit-purobot-ultra-camara-ia/)."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Prefieres ahorrar con el Pura Max 2 o añadir ojos inteligentes con el Purobot Max Pro? Comprueba las ofertas vigentes de ambos en Amazon."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿El Purobot Max Pro es más grande por fuera que el Pura Max 2?",
+      "a": "Prácticamente ocupan lo mismo en el suelo; la diferencia es un pequeño arco superior en la boca del Max Pro donde se aloja la cámara."
+    },
+    {
+      "q": "¿Usan las mismas bolsas y el mismo desodorizador N50?",
+      "a": "Sí, ambos son compatibles con el bloque sólido desodorizador N50 2.0 y las bolsas de Petkit o compatibles de aro."
+    },
+    {
+      "q": "¿Funciona la cámara si hay poca luz en el baño o pasillo?",
+      "a": "Sí, incorpora visión nocturna por infrarrojos que permite ver el interior del tambor incluso con la luz apagada."
+    }
+  ],
+  "related": [
+    "/resenas-areneros/petkit-pura-max-2/",
+    "/resenas-areneros/petkit-purobot-ultra-camara-ia/",
+    "/configuracion-y-problemas/consumo-de-datos-wifi-y-privacidad-de-la-camara-del-arenero/",
+    "/resenas-areneros/petkit-purobot-max-pro-camara/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/petkit-purobot-max-pro-vs-pura-max-2.webp"
+}

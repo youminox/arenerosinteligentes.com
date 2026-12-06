@@ -1,0 +1,135 @@
+{
+  "slug": "arenero-desconectado-offline-app-cada-pocos-dias",
+  "pillar": "configuracion-y-problemas",
+  "path": "/configuracion-y-problemas/arenero-desconectado-offline-app-cada-pocos-dias/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "arenero inteligente aparece offline en app",
+  "title": "Por Qué tu Arenero Inteligente Aparece 'Offline' en la App y Cómo Fijar la IP",
+  "seoTitle": "Por Qué tu Arenero Inteligente Aparece 'Offline' en la App y Cómo Fijar la IP | arenerosinteligentes.com",
+  "metaDescription": "Evita que tu arenero inteligente aparezca offline en la app cada pocos días: cómo asignar IP estática por DHCP, desactivar ahorro WiFi y configurar reinicios.",
+  "excerpt": "Diagnóstico de red para solucionar desconexiones intermitentes en areneros Petkit, Catlink, Whisker o Tuya cuando la luz WiFi parpadea tras renovar la concesión DHCP del router.",
+  "quickAnswer": "Si tu **arenero inteligente aparece offline en la app cada pocos días**, el problema suele ser la **caducidad de la dirección IP dinámica (DHCP Lease)** o el **ahorro energético WiFi** del router. Al renovar la IP tras varios días, el firmware del arenero no siempre renegocia el socket con la nube. La solución definitiva es asignar una **reserva de IP estática (DHCP Binding)** vinculada a la dirección MAC del arenero y fijar un canal **2.4 GHz** estable (1, 6 u 11).",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Eye-level 35mm editorial lifestyle photograph: a smartphone held in hand displaying a green connected device status screen next to a modern white smart cat litter box in a minimalist sunlit living room, soft warm indoor light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Smartphone mostrando el estado conectado en verde junto a un arenero inteligente en salón minimalista"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Una de las situaciones más frustrantes con un arenero conectado es que funcione perfectamente durante 48 o 72 horas y, de repente, aparezca como **Desconectado (Offline)** en la aplicación justo cuando estás fuera de casa. En la mayoría de casos el robot sigue limpiando en modo local, pero pierdes el registro de visitas y las alertas. Antes de asumir que la placa WiFi está dañada, conviene descartar los problemas típicos de [conexión WiFi en 2.4 GHz](/configuracion-y-problemas/por-que-el-arenero-inteligente-no-se-conecta-al-wifi-2-4-ghz/) y ajustar la estabilidad de tu red local."
+    },
+    {
+      "type": "h2",
+      "text": "Las 4 causas reales de las caídas intermitentes cada pocos días"
+    },
+    {
+      "type": "table",
+      "caption": "Origen técnico de las desconexiones periódicas y cómo identificarlo",
+      "headers": [
+        "Causa de red",
+        "Patrón temporal de caída",
+        "Solución definitiva en router"
+      ],
+      "rows": [
+        [
+          "Caducidad de IP dinámica (DHCP Lease Time)",
+          "Cada 24 h, 72 h o 7 días exactos",
+          "Crear reserva de IP fija por dirección MAC en el router"
+        ],
+        [
+          "Cambio automático de canal 2.4 GHz",
+          "Aleatorio, suele ocurrir de madrugada",
+          "Fijar manualmente el canal 1, 6 u 11 (ancho 20 MHz)"
+        ],
+        [
+          "Inactividad TCP / Modo ahorro WMM-PS",
+          "Tras varias horas sin que el gato entre",
+          "Desactivar ahorro energético WiFi (WMM Power Save) o fijar ping"
+        ],
+        [
+          "Microcortes eléctricos o bloqueo del módulo",
+          "Tras tormentas o picos de tensión",
+          "Instalar un enchufe inteligente para reinicio remoto"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo fijar una IP estática (Reserva DHCP) para el arenero"
+    },
+    {
+      "type": "p",
+      "text": "Muchos routers domésticos asignan concesiones DHCP de 24 horas y, si otro dispositivo ocupa la IP mientras el arenero está en reposo, el módulo IoT entra en conflicto y queda mudo hasta que lo desenchufas. Reservarle una IP permanente evita este problema para siempre:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Localiza la dirección MAC del arenero",
+          "text": "Abre la app del arenero (Ajustes del dispositivo > Información de red) o mira la lista de clientes conectados en la app de tu router para anotar su dirección MAC (formato AA:BB:CC:11:22:33)."
+        },
+        {
+          "name": "Accede a la sección DHCP / LAN del router",
+          "text": "Entra en el panel de administración de tu router (habitualmente 192.168.1.1 o 192.168.0.1) y busca el apartado 'Reserva de IP' o 'DHCP Static Lease'."
+        },
+        {
+          "name": "Vincula la MAC con una IP fija",
+          "text": "Asigna una IP dentro de tu rango LAN (por ejemplo, 192.168.1.150), guarda los cambios y reinicia el arenero una vez para que tome esa dirección."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ajustes de canales y DNS que estabilizan la nube del fabricante"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Fija el ancho de banda en 20 MHz:** En la banda de 2.4 GHz, usar 40 MHz genera interferencias con redes de vecinos y microondas. Mantener 20 MHz y canal fijo (1, 6 u 11) mejora la penetración en pasillos y baños.",
+        "**Evita canales 12 y 13 si tu arenero es de importación:** Algunos firmwares diseñados para el mercado estadounidense o asiático no escanean los canales 12 y 13 europeos; si tu router salta automáticamente al canal 13, el arenero desaparecerá.",
+        "**Revisa si el problema son solo los avisos:** A veces el equipo sí está conectado pero el teléfono silencia las alertas; compruébalo en nuestra guía de [solución cuando la app no envía notificaciones al móvil](/configuracion-y-problemas/solucion-si-la-app-no-envia-notificaciones-al-movil/)."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "El salvavidas para vacaciones: reinicio programado por enchufe WiFi",
+      "text": "Incluso con IP fija, algunos módulos IoT sufren bloqueos de memoria tras semanas encendidos. Colocar un enchufe smart independiente te permite cortar y devolver la corriente 10 segundos a distancia, tal como explicamos en [cómo usar un enchufe inteligente WiFi como respaldo del arenero](/configuracion-y-problemas/como-usar-un-enchufe-inteligente-wifi-como-respaldo-del-arenero/)."
+    },
+    {
+      "type": "p",
+      "text": "Si utilizas sistemas de malla modernos, recuerda aplicar también las reglas de aislamiento de banda detalladas en nuestro tutorial para [conectar el arenero a un router WiFi 6 o Mesh](/configuracion-y-problemas/conectar-arenero-inteligente-router-wifi-6-mesh/)."
+    },
+    {
+      "type": "cta",
+      "text": "¿Buscas un enchufe inteligente fiable para reiniciar tu arenero a distancia o un router Mesh estable para tu hogar? Consulta las opciones disponibles en las tarjetas de Amazon integradas en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Si el arenero aparece 'Offline' en la app, ¿sigue limpiando automáticamente cuando entra el gato?",
+      "a": "En la inmensa mayoría de modelos (Petkit, Litter-Robot, Catlink, Neakasa), sí. El ciclo automático de detección y limpieza se ejecuta de forma local en la placa base sin necesitar internet; solo pierdes el control remoto y las estadísticas en la nube hasta que reconecte."
+    },
+    {
+      "q": "¿Por qué al desenchufar y volver a enchufar el arenero se conecta al instante?",
+      "a": "Porque el reinicio eléctrico vacía la caché de red del chip WiFi, fuerza una nueva petición DHCP al router y vuelve a abrir el túnel TLS hacia el servidor del fabricante."
+    },
+    {
+      "q": "¿Puedo usar un repetidor WiFi barato en el pasillo si el arenero está lejos del router?",
+      "a": "Sí, pero asegúrate de que el repetidor no cree una subred distinta con doble NAT ni cambie el nombre de red si no es Mesh. Un repetidor configurado en modo punto de acceso o un nodo Mesh cercano en 2.4 GHz es la opción más estable."
+    }
+  ],
+  "related": [
+    "/configuracion-y-problemas/por-que-el-arenero-inteligente-no-se-conecta-al-wifi-2-4-ghz/",
+    "/configuracion-y-problemas/solucion-si-la-app-no-envia-notificaciones-al-movil/",
+    "/configuracion-y-problemas/como-usar-un-enchufe-inteligente-wifi-como-respaldo-del-arenero/",
+    "/configuracion-y-problemas/conectar-arenero-inteligente-router-wifi-6-mesh/",
+    "/configuracion-y-problemas/actualizar-hora-y-zona-horaria-en-app-arenero/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/arenero-desconectado-offline-app-cada-pocos-dias.webp"
+}

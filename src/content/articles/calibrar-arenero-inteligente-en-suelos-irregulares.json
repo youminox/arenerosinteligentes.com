@@ -1,0 +1,131 @@
+{
+  "slug": "calibrar-arenero-inteligente-en-suelos-irregulares",
+  "pillar": "configuracion-y-problemas",
+  "path": "/configuracion-y-problemas/calibrar-arenero-inteligente-en-suelos-irregulares/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "calibrar arenero en suelo irregular baldosas",
+  "title": "Cómo Nivelar y Calibrar un Arenero Inteligente en Suelos Irregulares o Baldosas",
+  "seoTitle": "Cómo Nivelar y Calibrar un Arenero Inteligente en Suelos Irregulares o Baldosas | arenerosinteligentes.com",
+  "metaDescription": "Evita errores de báscula en suelos de baldosas rústicas o inclinados: cómo instalar una base rígida niveladora y recalibrar los sensores de peso del arenero.",
+  "excerpt": "Por qué una junta de baldosa de solo 2 mm arruina el pesaje del gato y dispara falsas paradas de seguridad, y cómo crear una plataforma rígida nivelada paso a paso.",
+  "quickAnswer": "Para **calibrar un arenero en suelo irregular o baldosas**, nunca apoyes sus patas directamente sobre las llagas o desniveles: las **4 células de carga** deben recibir exactamente la misma presión vertical sobre un plano rígido. Coloca un **tablero rígido** (madera contrachapada fenólica o policarbonato de al menos **15 mm**) nivelado con calzos por debajo, pon el arenero encima y ejecuta la **tara a cero** desde la app o el panel.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Eye-level 35mm editorial documentary photograph: a carpenter bubble spirit level resting on a rigid flat wooden base board placed neatly beneath the four feet of a smart cat litter box on a textured rustic ceramic tile floor, clean natural daylight. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Nivel de burbuja sobre una tabla base rígida colocada bajo las patas de un arenero inteligente en suelo rústico"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Si tu suelo es de gres rústico, barro cocido, tarima con ligera holgura o baldosas de baño con pendiente hacia el sumidero, es muy probable que la aplicación muestre lecturas erráticas o que el equipo se niegue a iniciar el ciclo automático. La razón es puramente física: cuando una de las cuatro patas queda suspendida sobre una junta profunda o apoya sobre una baldosa coja, el reparto de cargas entre los sensores se distorsiona."
+    },
+    {
+      "type": "h2",
+      "text": "Qué ocurre en las células de carga cuando una pata pisa una junta"
+    },
+    {
+      "type": "p",
+      "text": "Los areneros modernos miden el peso mediante cuatro galgas extensiométricas situadas en las esquinas inferiores. Si tres patas soportan 11 kg y la cuarta queda ligeramente en el aire sobre una llaga de baldosa, el puente de Wheatstone registra una torsión del chasis. Esto provoca tanto que [el arenero marque el peso incorrecto del gato](/configuracion-y-problemas/por-que-el-arenero-marca-peso-incorrecto-del-gato/) como falsas detecciones de entrada que detienen el tambor en mitad de la limpieza."
+    },
+    {
+      "type": "table",
+      "caption": "Impacto de distintos tipos de suelo sobre la precisión de la báscula y solución recomendada",
+      "headers": [
+        "Tipo de pavimento",
+        "Error típico en báscula",
+        "Solución física recomendada"
+      ],
+      "rows": [
+        [
+          "Baldosas rústicas con llagas anchas",
+          "Variaciones de ±0,8 kg a ±2,5 kg; lecturas fantasma",
+          "Tablero rígido liso (mín. 15 mm) que puentee varias baldosas"
+        ],
+        [
+          "Suelo de baño con pendiente de desagüe",
+          "Desviación constante del centro de gravedad y roce del tambor",
+          "Tablero rígido + cuñas plásticas niveladas con nivel de burbuja"
+        ],
+        [
+          "Alfombrilla de goma EVA gruesa bajo patas",
+          "Amortiguación elástica que absorbe el peso inicial del gato",
+          "Dejar la alfombrilla solo delante de la entrada, nunca bajo las patas"
+        ],
+        [
+          "Tarima flotante flexible o moqueta",
+          "Hundimiento progresivo y fallo al detectar gatos ligeros",
+          "Base rígida de amplia superficie; ver guía sobre [arenero sobre alfombra o moqueta](/hogar-y-ubicacion/se-puede-poner-un-arenero-inteligente-sobre-alfombra-o-moqueta/)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo construir e instalar una base niveladora paso a paso"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Mide la huella exacta de las patas",
+          "text": "Mide el ancho y fondo de la base del arenero y añade 5 cm por lado para que el tablero de apoyo sea estable y no vuelque."
+        },
+        {
+          "name": "Elige un material indeformable",
+          "text": "Usa contrachapado fenólico (marino), MDF hidrófugo o una plancha de PVC/policarbonato de entre 15 y 19 mm de grosor. Evita tableros finos de 5 mm porque se comban con la humedad y el peso de la arena."
+        },
+        {
+          "name": "Nivela el tablero con calzos por debajo",
+          "text": "Coloca un nivel de burbuja sobre el tablero en ambos ejes (X e Y). Si hay inclinación o cojea, introduce láminas de goma dura o cuñas plásticas entre el suelo y el tablero hasta que quede firme sin balanceo."
+        },
+        {
+          "name": "Ejecuta la calibración o tara a cero",
+          "text": "Sitúa el arenero encima, asegúrate de que ninguna pared roce con el zócalo o mueble cercano y sigue el proceso para [calibrar la báscula y sensor de peso del arenero](/configuracion-y-problemas/como-calibrar-bascula-sensor-peso-arenero/)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Nunca pongas la alfombrilla atrapa-arena debajo de las patas traseras o delanteras",
+      "text": "Un error muy común es colocar el arenero encima de una alfombrilla de panal de EVA para ahorrar espacio. La espuma blanda se comprime de forma desigual cada vez que el tambor gira, invalidando la tara y provocando que el peso del gato varíe entre un uso y otro."
+    },
+    {
+      "type": "h2",
+      "text": "Comprobación final con peso de referencia"
+    },
+    {
+      "type": "p",
+      "text": "Tras nivelar la base y realizar el reset de peso en vacío (con la arena limpia ya dentro), coloca una botella de agua de 5 litros (aproximadamente **5,0 kg**) en el centro del tambor durante 10 segundos y retírala. Si la app registra entre **4,85 y 5,15 kg**, la geometría de apoyo es correcta. Si sigue habiendo desviaciones o te aparecen pesajes mínimos irreales, revisa nuestro análisis sobre [notificaciones falsas de peso cuando el gato se apoya fuera](/configuracion-y-problemas/notificaciones-falsas-de-peso-por-gato-apoyado-fuera/)."
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas una alfombrilla rígida, base niveladora o un arenero con sensores de peso de alta precisión? Consulta las opciones recomendadas en las tarjetas de Amazon integradas en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Sirve poner cartón doblado debajo de una pata del arenero para quitar la cojera?",
+      "a": "No a medio plazo. El cartón se aplasta con los 12-16 kg que pesa el arenero cargado de arena y absorbe humedad ambiental, por lo que volverá a desnivelarse en pocos días. Usa cuñas plásticas o un tablero rígido continuo."
+    },
+    {
+      "q": "¿Qué pasa si el arenero toca la pared o el rodapié por detrás?",
+      "a": "Si la carcasa del arenero roza con la pared, un mueble o el cable de corriente tenso, parte del peso se descarga contra la pared y no pasa por las patas. Deja siempre al menos 5 cm de separación libre alrededor de todo el perímetro."
+    },
+    {
+      "q": "¿Es necesario recalibrar después de mover el arenero para barrer debajo?",
+      "a": "Sí. Siempre que levantes o desplaces el arenero para limpiar el suelo, aunque sea unos centímetros, pulsa el botón de tara o calibración a cero para que las células de carga asuman el nuevo punto de apoyo."
+    }
+  ],
+  "related": [
+    "/configuracion-y-problemas/como-calibrar-bascula-sensor-peso-arenero/",
+    "/hogar-y-ubicacion/se-puede-poner-un-arenero-inteligente-sobre-alfombra-o-moqueta/",
+    "/configuracion-y-problemas/por-que-el-arenero-marca-peso-incorrecto-del-gato/",
+    "/configuracion-y-problemas/notificaciones-falsas-de-peso-por-gato-apoyado-fuera/",
+    "/configuracion-y-problemas/por-que-el-arenero-no-detecta-al-gato-al-entrar/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/calibrar-arenero-inteligente-en-suelos-irregulares.webp"
+}

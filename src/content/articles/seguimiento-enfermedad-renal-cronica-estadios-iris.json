@@ -1,0 +1,117 @@
+{
+  "slug": "seguimiento-enfermedad-renal-cronica-estadios-iris",
+  "pillar": "salud-e-higiene-felina",
+  "path": "/salud-e-higiene-felina/seguimiento-enfermedad-renal-cronica-estadios-iris/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "gato insuficiencia renal seguimiento arenero",
+  "title": "Gatos con Enfermedad Renal Crónica (ERC): Cómo Usar el Arenero Inteligente como Aliado",
+  "seoTitle": "Gatos con Enfermedad Renal Crónica (ERC): Cómo Usar el Arenero Inteligente como Aliado | arenerosinteligentes.com",
+  "metaDescription": "Cómo hacer el seguimiento de un gato con insuficiencia renal en el arenero inteligente: control de poliuria, peso en gramos en estadios IRIS 1-4 e hidratación.",
+  "excerpt": "La estabilidad del peso corporal y la evolución de la poliuria marcan el pronóstico en los estadios IRIS 1 a 4. Aprende a usar la telemetría del arenero para ayudar a tu veterinario.",
+  "quickAnswer": "En un **gato con insuficiencia renal, el seguimiento en el arenero** inteligente aporta dos datos de enorme valor clínico entre revisiones de los **estadios IRIS 1 a 4**: la **tendencia de peso en gramos** (clave para detectar deshidratación o pérdida de masa magra a tiempo) y la **evolución de la poliuria** (aumento del número de visitas y tamaño de grumos) junto al consumo en la fuente de agua.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Photorealistic interior photo of a serene mature domestic cat resting beside a stainless steel running water fountain and a clean modern white smart self-cleaning litter box in a bright sunlit living room, calm atmosphere, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Gato maduro sereno junto a su fuente de agua corriente y su arenero inteligente en sala luminosa"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "La **Enfermedad Renal Crónica (ERC)** afecta a un porcentaje muy elevado de gatos mayores de 10 años y se clasifica clínicamente según los **estadios IRIS (1 al 4)**. En el manejo diario en casa, el objetivo del tutor y del veterinario es preservar la calidad de vida, mantener la hidratación y estabilizar el peso corporal. Utilizar un **gato con insuficiencia renal y el seguimiento en arenero** inteligente convierte cada entrada cotidiana en información objetiva sin someter al animal al estrés de pesarlo en báscula cada dos días."
+    },
+    {
+      "type": "h2",
+      "text": "Qué aporta la telemetría del arenero en los estadios IRIS 1 a 4"
+    },
+    {
+      "type": "p",
+      "text": "Cuando los riñones pierden capacidad de concentrar la orina, aparece la **poliuria** (más volumen urinario) acompañada de polidipsia compensatoria. En estadios iniciales (IRIS 1-2) los cambios son sutiles: el gato pasa de 3 a 4 o 5 visitas diarias con grumos ligeramente mayores; en estadios avanzados (IRIS 3-4), el volumen urinario se dispara y cualquier bajada brusca de peso puede alertar de deshidratación o náuseas urémicas. Amplía cómo medir este incremento en [insuficiencia renal crónica y aumento del volumen de orina (poliuria)](/salud-e-higiene-felina/insuficiencia-renal-cronica-y-aumento-del-volumen-de-orina-poliuria/)."
+    },
+    {
+      "type": "table",
+      "caption": "Parámetros de seguimiento en el hogar según estadio IRIS de Enfermedad Renal Crónica",
+      "headers": [
+        "Estadio IRIS",
+        "Comportamiento típico en arenero",
+        "Objetivo clave de seguimiento en App",
+        "Configuración recomendada del equipo"
+      ],
+      "rows": [
+        [
+          "IRIS 1 – 2 (Temprano / Leve)",
+          "Ligero aumento de volumen y 4-5 visitas/día",
+          "Estabilidad de peso (±50 g) y rutina hidratación",
+          "Retardo 10 min + bentonita absorbente rápida"
+        ],
+        [
+          "IRIS 3 (Moderado)",
+          "Poliuria clara; grumos grandes y cajón lleno antes",
+          "Vigilar caídas rápidas de peso por deshidratación",
+          "Cajón amplio y vaciado cada 2-3 días"
+        ],
+        [
+          "IRIS 4 (Avanzado)",
+          "Orina muy diluida y abundante; posible debilidad",
+          "Control diario de visitas, apetito y estreñimiento",
+          "Entrada baja / rampa + arena firme de 4 cm"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Combinar gráfica de peso, fuente de agua y revisión veterinaria"
+    },
+    {
+      "type": "p",
+      "text": "Un gato renal descompensado puede perder **150 gramos en pocos días** por pérdida de líquidos antes de que el tutor note apatía. Llevar la gráfica mensual de la báscula y de frecuencia urinaria a cada control analítico ayuda a decidir si necesita ajustar dieta renal, quelantes de fósforo o fluidoterapia subcutánea; consulta [cómo exportar o enseñar los gráficos de la app a tu veterinario](/salud-e-higiene-felina/como-exportar-o-ensenar-los-graficos-de-la-app-a-tu-veterinario/). Además, reforzar la ingesta hídrica es vital tal como detallamos en [importancia de combinar arenero inteligente y fuente de agua](/salud-e-higiene-felina/importancia-de-combinar-arenero-inteligente-y-fuente-de-agua/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Aviso veterinario obligatorio",
+      "text": "Esta información **no sustituye el diagnóstico ni la consulta con un médico veterinario colegiado**. La estadificación IRIS y el tratamiento de la Enfermedad Renal Crónica requieren análisis de sangre (creatinina, SDMA, fósforo), presión arterial y urianálisis pautados exclusivamente por tu veterinario."
+    },
+    {
+      "type": "h2",
+      "text": "Ajustes prácticos del arenero para un gato con ERC"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Usa bentonita aglomerante de secado rápido:** los grumos grandes de orina diluida necesitan aglutinar firme para no romperse al girar el tamiz.",
+        "**Vigila el estreñimiento secundario:** la pérdida de agua por riñón suele resecar las heces; observa si pasa más de 48 horas sin defecar.",
+        "**Coloca varias fuentes de agua en acero inoxidable:** facilita el acceso sin esfuerzo en las estancias donde más descansa."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Quieres equipar tu hogar con un arenero de báscula precisa en gramos y una fuente de acero inoxidable para cuidar a un gato renal? Revisa nuestras guías recomendadas."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué se rompen más los grumos en el arenero de un gato con insuficiencia renal?",
+      "a": "Porque produce volúmenes más grandes de orina muy diluida. Conviene usar bentonita de alta absorción y ajustar el retardo de giro a 10-15 minutos para que el grumo fragüe bien antes del cribado."
+    },
+    {
+      "q": "¿Qué cambio en la App debe hacerme adelantar la cita con el veterinario?",
+      "a": "Una pérdida de peso rápida (más de 150-200 g en 1-2 semanas), una caída brusca de visitas con deshidratación o pasar más de 48 horas sin defecar."
+    },
+    {
+      "q": "¿Sirve un arenero inteligente si tengo que recoger una muestra de orina para el veterinario?",
+      "a": "Para recoger orina estéril o limpia en casa, puedes activar el modo manual y colocar temporalmente perlas no absorbentes en una bandeja auxiliar limpia según te indique tu clínica."
+    }
+  ],
+  "related": [
+    "/salud-e-higiene-felina/insuficiencia-renal-cronica-y-aumento-del-volumen-de-orina-poliuria/",
+    "/salud-e-higiene-felina/como-exportar-o-ensenar-los-graficos-de-la-app-a-tu-veterinario/",
+    "/salud-e-higiene-felina/importancia-de-combinar-arenero-inteligente-y-fuente-de-agua/",
+    "/salud-e-higiene-felina/hipertiroidismo-felino-peso-y-deposiciones-en-app/",
+    "/salud-e-higiene-felina/gatos-diabeticos-cuidado-de-patas-y-cajon-grande/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/seguimiento-enfermedad-renal-cronica-estadios-iris.webp"
+}

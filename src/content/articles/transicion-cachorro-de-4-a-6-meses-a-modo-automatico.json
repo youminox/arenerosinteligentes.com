@@ -1,0 +1,140 @@
+{
+  "slug": "transicion-cachorro-de-4-a-6-meses-a-modo-automatico",
+  "pillar": "adaptacion-y-comportamiento",
+  "path": "/adaptacion-y-comportamiento/transicion-cachorro-de-4-a-6-meses-a-modo-automatico/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "cuando pasar cachorro a arenero automatico",
+  "title": "Transición del Cachorro de 4 a 6 Meses: Cuándo Activar el Modo Automático sin Riesgos",
+  "seoTitle": "Transición del Cachorro de 4 a 6 Meses: Cuándo Activar el Modo Automático sin Riesgos | arenerosinteligentes.com",
+  "metaDescription": "Descubre cuándo pasar un cachorro a arenero automático entre los 4 y 6 meses según su peso real en báscula (desde 1.5 kg) y cómo activar el Kitten Mode.",
+  "excerpt": "La edad cronológica no basta para activar el giro automático: el umbral seguro depende del peso real en báscula y de los sensores de tu modelo. Sigue este calendario técnico paso a paso.",
+  "quickAnswer": "Para saber **cuándo pasar un cachorro a un arenero automático**, no te guíes solo por los meses: el criterio seguro es que supere de forma estable el **peso mínimo en báscula del fabricante (habitualmente 1.5 kg)**, algo que suele ocurrir entre los **4 y 5 meses** en razas medianas. Hasta alcanzar ese umbral con margen de seguridad, usa el equipo únicamente en **modo manual** o con **Kitten Mode**.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Photorealistic editorial home scene of a curious five-month-old kitten sitting calmly beside a sleek white automatic smart litter box while an owner checks the kitten weight reading on a smartphone app nearby, bright natural living room light, authentic proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Gatito de 5 meses curioso sentado junto a un arenero inteligente mientras su dueño consulta el peso en el móvil"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Entre los **4 y los 6 meses**, un gatito vive su etapa de crecimiento más rápida y también la de mayor curiosidad física. Muchos propietarios se preguntan **cuándo pasar un cachorro a arenero automático** en cuanto ven que ya entra y sale sin ayuda. Sin embargo, los sistemas antiatrapamiento por células de carga necesitan un peso mínimo fiable para distinguir al animal de las variaciones de la arena o de un movimiento del suelo."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué la báscula manda más que la edad en meses"
+    },
+    {
+      "type": "p",
+      "text": "Un cachorro de 4 meses de raza europea común suele rondar entre **1.4 y 1.8 kg**, mientras que un gato pequeño o prematuro puede pesar apenas **1.1 kg** a esa misma edad, y un Maine Coon superar los **2.5 kg**. Si el fabricante fija el umbral de detección en **1.5 kg**, activar el ciclo automático con un gatito de **1.3 kg** puede provocar que el sensor gravimétrico no registre su entrada si solo apoya dos patas en el borde. Antes de dar el paso, repasa nuestra guía base sobre [peso mínimo en gatitos y uso del modo manual](/adaptacion-y-comportamiento/peso-minimo-gatitos-arenero-automatico-modo-manual/)."
+    },
+    {
+      "type": "table",
+      "caption": "Calendario de seguridad según peso real en báscula para cachorros de 4 a 6 meses",
+      "headers": [
+        "Peso real del cachorro",
+        "Edad orientativa",
+        "Estado recomendado del arenero",
+        "Verificación obligatoria antes de activar giro"
+      ],
+      "rows": [
+        [
+          "Menos de 1.5 kg",
+          "3 a 4 meses",
+          "Modo manual estricto (desenchufado o bloqueo infantil)",
+          "Pesar cada semana en báscula digital de cocina o bebé"
+        ],
+        [
+          "1.5 kg a 1.8 kg",
+          "4 a 5 meses",
+          "Kitten Mode activado (sin autogiro) o limpieza manual remota",
+          "Comprobar que la app detecta el peso exacto al entrar"
+        ],
+        [
+          "1.8 kg a 2.2 kg",
+          "5 meses",
+          "Automático con retardo de 15-20 min y supervisión inicial",
+          "Probar parada de emergencia con peso equivalente y mano"
+        ],
+        [
+          "Más de 2.2 kg",
+          "5.5 a 6 meses",
+          "Modo automático estándar con sensores duales activos",
+          "Confirmar que no juega dentro del tambor durante el giro"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo configurar el Kitten Mode y los sensores antes del primer giro automático"
+    },
+    {
+      "type": "p",
+      "text": "La mayoría de ecosistemas actuales (**PETKIT**, **Whisker**, **CATLINK**, **Neakasa**) incorporan un ajuste específico para cachorros que desactiva el ciclo tras la detección de presencia o exige confirmación manual desde el teléfono. Sigue exactamente los pasos de nuestra guía sobre [cómo activar el modo protección de gatitos en la app](/configuracion-y-problemas/como-activar-el-modo-proteccion-de-gatitos-en-la-app/) antes de habilitar cualquier programación horaria."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pesa al cachorro fuera del arenero y compara con la app",
+          "text": "Coloca al gatito en una báscula doméstica precisa y luego observa qué lectura marca el arenero inteligente al entrar. La diferencia no debería superar los 50-100 gramos."
+        },
+        {
+          "name": "Calibra el punto cero con la arena definitiva",
+          "text": "Cada vez que añadas bentonita o tofu, pulsa el botón de reset/calibración de peso en el panel para que la tara sea exacta y no enmascare el peso ligero del cachorro."
+        },
+        {
+          "name": "Activa el primer ciclo automático contigo presente",
+          "text": "Al llegar a 1.8 kg, habilita el modo automático con un retardo largo (15 minutos) y observa las tres primeras limpiezas para confirmar que el cachorro no intenta meterse a cazar la arena en movimiento."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Cuidado con el instinto de juego frente al tambor en movimiento",
+      "text": "Muchos cachorros de 4 a 6 meses ven el giro lento del tambor como un juguete nuevo y saltan dentro cuando empieza a limpiar. Aunque los sensores infrarrojos y de efecto Hall detienen el motor en décimas de segundo, es clave supervisar las primeras sesiones y reforzar el juego con cañas fuera del baño."
+    },
+    {
+      "type": "h2",
+      "text": "Checklist de transición sin sustos durante las dos primeras semanas"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Mantén el suelo 100 % rígido:** no coloques alfombras mullidas debajo de las patas del arenero, porque falsean la lectura de peso en gatos ligeros.",
+        "**Usa arena fina suave para almohadillas jóvenes:** evita sílice gruesa o pellets duros que puedan resultar molestos para sus patas.",
+        "**Sigue un plan ordenado:** apoya todo el proceso en nuestro [checklist de los primeros 14 días con tu arenero inteligente](/adaptacion-y-comportamiento/checklist-de-los-primeros-14-dias-con-tu-arenero-inteligente/) para consolidar el hábito."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Quieres saber qué modelos ofrecen la mejor combinación de sensores infrarrojos, radar y báscula de alta sensibilidad para cachorros? Consulta a nuestro Asesor IA o compara las opciones destacadas en la web."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo activar el modo automático si mi cachorro pesa 1.4 kg pero ya tiene 4 meses?",
+      "a": "No es recomendable. Aunque tenga 4 meses, si está por debajo de 1.5 kg (o del mínimo exacto de tu modelo, que en algunos equipos es 1.5 kg y en otros 2 kg) la célula de carga puede no detectar su presencia con fiabilidad. Espera a que supere ese peso con margen."
+    },
+    {
+      "q": "¿Qué hago si tengo un gato adulto y un cachorro de 4 meses usando el mismo arenero?",
+      "a": "Debes mantener el arenero en modo manual o Kitten Mode hasta que el cachorro alcance el peso mínimo seguro. Si el gato adulto activa el ciclo automático, el cachorro podría acercarse por curiosidad durante el giro sin que el sensor de peso lo detecte."
+    },
+    {
+      "q": "¿Cómo evito que mi cachorro de 5 meses meta la cabeza dentro mientras limpia?",
+      "a": "Aumenta el retardo tras salida a 15-20 minutos para que el gatito ya esté en otra habitación cuando empiece el ciclo, y redirige su atención con juego activo lejos de la zona del arenero."
+    }
+  ],
+  "related": [
+    "/adaptacion-y-comportamiento/peso-minimo-gatitos-arenero-automatico-modo-manual/",
+    "/configuracion-y-problemas/como-activar-el-modo-proteccion-de-gatitos-en-la-app/",
+    "/adaptacion-y-comportamiento/checklist-de-los-primeros-14-dias-con-tu-arenero-inteligente/",
+    "/adaptacion-y-comportamiento/miedo-al-sonido-del-motor-vs-caida-de-arena/",
+    "/adaptacion-y-comportamiento/por-que-mi-gato-entierra-comida-o-juguetes-en-el-arenero/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/transicion-cachorro-de-4-a-6-meses-a-modo-automatico.webp"
+}

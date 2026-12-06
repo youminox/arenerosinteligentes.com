@@ -1,0 +1,133 @@
+{
+  "slug": "tramitar-garantia-de-arenero-inteligente-en-amazon",
+  "pillar": "repuestos-y-reparacion-diy",
+  "path": "/repuestos-y-reparacion-diy/tramitar-garantia-de-arenero-inteligente-en-amazon/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "garantia arenero inteligente en amazon",
+  "title": "Cómo Tramitar la Garantía de un Arenero Inteligente Comprado en Amazon en 48 Horas",
+  "seoTitle": "Cómo Tramitar la Garantía de un Arenero Inteligente Comprado en Amazon en 48 Horas | arenerosinteligentes.com",
+  "metaDescription": "Guía paso a paso para tramitar la garantía de un arenero inteligente en Amazon: qué vídeos grabar, número de serie, historial de errores y reemplazo rápido.",
+  "excerpt": "Documentación exacta (vídeo de fallo, etiqueta de número de serie y registro de errores en la app) para obtener un reemplazo o reembolso ágil en garantía a través de Amazon.",
+  "quickAnswer": "Para tramitar la **garantía de un arenero inteligente en Amazon** en menos de 48 horas, reúne cuatro pruebas antes de abrir el chat de soporte: **número de pedido**, **foto nítida de la etiqueta SN (número de serie)** bajo la base, **captura del historial de errores en la app** y un **vídeo de 20-30 segundos** mostrando el fallo en tiempo real sin cortes. Si el envío fue gestionado por Amazon (Prime), durante el primer mes y hasta los 2-3 años legales en España/UE puedes solicitar gestión directa con el vendedor o mediación de la Garantía de la A a la Z.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Eye-level 35mm editorial documentary photograph: neat shipping box next to an open laptop displaying an online order support screen on a bright wooden desk in a clean home office, soft natural window light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Caja de envío ordenada junto a un portátil en un escritorio luminoso preparado para tramitar una garantía"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cuando un arenero automático de 300 a 800 € presenta un fallo de motor o de placa tras unos meses de uso, la diferencia entre esperar tres semanas cruzando correos o conseguir una unidad de reemplazo en 48 horas está en cómo presentas el caso desde el primer mensaje. Tanto los fabricantes oficiales (PETKIT, Neakasa, Catlink, Whisker) como los vendedores externos en Amazon siguen un protocolo técnico muy concreto para validar que no se trata de un error de configuración o de arena excesiva."
+    },
+    {
+      "type": "h2",
+      "text": "Qué pruebas técnicas exige el soporte antes de aprobar el reemplazo"
+    },
+    {
+      "type": "p",
+      "text": "Los equipos de posventa descartan primero errores de usuario. Por ejemplo, si reportas un [fallo de sobrecarga del motor (Overcurrent)](/configuracion-y-problemas/fallo-de-sobrecarga-del-motor-overcurrent-en-arenero-automatico/) o problemas de conexión relacionados con [protocolos WiFi y Bluetooth BLE en el emparejamiento](/tecnologia-smart-pet/protocolos-wifi-y-bluetooth-ble-en-el-emparejamiento-del-arenero/), te pedirán demostrar que ya calibraste el equipo y que el defecto persiste con el tambor vacío."
+    },
+    {
+      "type": "table",
+      "caption": "Plazos habituales y canal óptimo según la antigüedad de la compra en Amazon",
+      "headers": [
+        "Tiempo desde la entrega",
+        "Canal más rápido",
+        "Solución habitual",
+        "Requisitos clave"
+      ],
+      "rows": [
+        [
+          "Primeros 30 días",
+          "Botón «Devolver o reemplazar productos» en Mis Pedidos",
+          "Reemplazo inmediato o reembolso íntegro",
+          "Limpieza básica del equipo y caja original si aún la conservas"
+        ],
+        [
+          "Mes 2 a Mes 12",
+          "Mensaje directo al vendedor + soporte oficial de la marca",
+          "Envío de pieza nueva (motor/PCB) o recogida y sustitución",
+          "Vídeo de 30 s del fallo + foto del SN + captura de app"
+        ],
+        [
+          "Año 2 (y Año 3 en España/UE)",
+          "Vendedor en Amazon; si no responde en 48 h, chat de Atención al Cliente Amazon",
+          "Reparación, reemplazo o reembolso por Garantía A a la Z",
+          "Factura descargable de Amazon y pruebas de fallo no imputable a mal uso"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Checklist en 5 pasos para abrir la incidencia y resolverla a la primera"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Exporta el historial de fallos desde la aplicación",
+          "text": "Antes de desenchufar nada, entra en los ajustes del dispositivo y sigue nuestra guía sobre [cómo revisar el historial de errores en la app del arenero](/configuracion-y-problemas/como-revisar-el-historial-de-errores-en-la-app-del-arenero/) para hacer una captura con fecha y código exacto."
+        },
+        {
+          "name": "Fotografía la placa del número de serie (SN) y el adaptador",
+          "text": "Voltea con cuidado la base vacía y toma una foto nítida donde se lea el código de barras, el SN y las especificaciones del cargador original."
+        },
+        {
+          "name": "Graba un vídeo sin cortes de 20 a 30 segundos",
+          "text": "Muestra el arenero enchufado, pulsa el botón de limpieza manual y graba el ruido anómalo, el bloqueo del tambor o el parpadeo del LED de error. Súbelo a un enlace privado o adjúntalo comprimido."
+        },
+        {
+          "name": "Redacta un mensaje técnico y conciso",
+          "text": "Indica el número de pedido, el código de error exacto, que ya probaste a vaciar la arena, limpiar sensores y reiniciar de fábrica, y solicita reemplazo o pieza bajo garantía."
+        },
+        {
+          "name": "Escala a Atención al Cliente de Amazon si no hay respuesta en 48 h",
+          "text": "Si el vendedor externo da largas o te pide enviar el robot por tu cuenta a otro país, contacta por chat con Amazon citando tu historial de mensajes para activar la protección al comprador."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Qué invalida automáticamente la garantía de fábrica",
+      "text": "Cualquier rastro de agua u orina seca sobre la placa electrónica base por haber sumergido la parte motorizada, el uso de un transformador de voltaje distinto al original o haber abierto los precintos de tornillos internos suele ser motivo de denegación inmediata."
+    },
+    {
+      "type": "h2",
+      "text": "Consejos para enviar el arenero limpio y sin bloqueos de cuenta"
+    },
+    {
+      "type": "p",
+      "text": "Si te aprueban la recogida y sustitución completa, recuerda **desvincular el dispositivo de tu cuenta en la app** antes de embalarlo para que el servicio técnico pueda emparejarlo sin bloqueos. Limpia completamente el tambor de arena, desinfecta la goma con limpiador enzimático sin olor residual y protege las esquinas con cartón si ya tiraste la caja original."
+    },
+    {
+      "type": "cta",
+      "text": "¿Estás valorando comprar tu primer arenero automático o renovar un modelo antiguo? Prioriza unidades con envío y gestión directa de Amazon Prime para contar con respaldo ágil en devoluciones y garantía."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Tengo que guardar la caja gigante del arenero durante los 2 o 3 años de garantía?",
+      "a": "Solo es muy recomendable guardarla durante los primeros 30 días de prueba. Pasado el primer mes, para tramitar una garantía legal no es obligatorio conservar el embalaje original, aunque sí deberás protegerlo adecuadamente en una caja resistente si toca enviarlo."
+    },
+    {
+      "q": "¿Amazon cubre la garantía si compré el arenero a un vendedor tercero del Marketplace?",
+      "a": "Sí. Aunque el envío o la venta sea de un tercero, cuentas con el respaldo de la Garantía de la A a la Z de Amazon si el vendedor no responde en plazo, rechaza una reparación legítima dentro del periodo legal o exige costes de envío abusivos."
+    },
+    {
+      "q": "¿Puedo pedir que me envíen solo la pieza rota (como el motor o la goma) en lugar de devolver todo el aparato?",
+      "a": "Sí, muchas marcas como PETKIT o Whisker prefieren enviarte un kit de repuesto (cajón, tapa, adaptador o motor modular) en 48-72 horas si el defecto es sencillo de cambiar, ahorrándote embalar un equipo de más de 12 kg."
+    }
+  ],
+  "related": [
+    "/configuracion-y-problemas/como-revisar-el-historial-de-errores-en-la-app-del-arenero/",
+    "/tecnologia-smart-pet/protocolos-wifi-y-bluetooth-ble-en-el-emparejamiento-del-arenero/",
+    "/configuracion-y-problemas/fallo-de-sobrecarga-del-motor-overcurrent-en-arenero-automatico/",
+    "/repuestos-y-reparacion-diy/como-proteger-la-placa-base-pcb-de-salpicaduras/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/tramitar-garantia-de-arenero-inteligente-en-amazon.webp"
+}

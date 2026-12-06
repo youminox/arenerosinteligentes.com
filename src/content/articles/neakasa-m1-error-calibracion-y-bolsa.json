@@ -1,0 +1,135 @@
+{
+  "slug": "neakasa-m1-error-calibracion-y-bolsa",
+  "pillar": "configuracion-y-problemas",
+  "path": "/configuracion-y-problemas/neakasa-m1-error-calibracion-y-bolsa/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "Neakasa M1 errores frecuentes solucion",
+  "title": "Neakasa M1: Solución a errores de sensores infrarrojos, cajón abierto y calibración",
+  "seoTitle": "Neakasa M1: Solución a errores de sensores infrarrojos, cajón abierto y calibración | arenerosinteligentes.com",
+  "metaDescription": "Neakasa M1 errores frecuentes solución: repara falsos avisos de cajón abierto, sensores infrarrojos laterales sucios, bolsa Pull & Wrap y calibración de peso.",
+  "excerpt": "El diseño abierto del Neakasa M1 expone sus sensores infrarrojos y la compuerta del cajón a restos de arena. Aprende a resolver sus tres alertas más comunes en dos minutos.",
+  "quickAnswer": "Para resolver los **Neakasa M1 errores frecuentes solucion**, revisa estos tres puntos clave: si marca **cajón abierto o bolsa llena**, empuja la gaveta inferior hasta oír el clic del imán trasero y limpia las dos ventanas IR interiores; si **se pausa sin haber gato**, limpia los **5 pares de sensores infrarrojos** superiores del borde abierto; y si **marca mal el peso**, vacía o nivela la arena y pulsa el botón de **calibración/reset** durante 3 segundos sobre suelo firme.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: close-up of the sleek lower waste drawer of a modern white open-top automatic cat litter box slightly pulled out, showing clean dark interior infrared sensor windows and spotless plastic tracks. Crisp natural bathroom lighting, realistic product textures, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Cajón inferior semiabierto de un arenero abierto Neakasa M1 mostrando los sensores laterales impecables"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "El [Neakasa M1 arenero abierto](/resenas-areneros/neakasa-m1-arenero-abierto/) destaca por su comodidad para gatos grandes y miedosos, pero al carecer de techo protector sus sensores superiores y el carril del cajón inferior quedan más expuestos a los granos que salen volando cuando el gato escarba con energía. Si tu máquina parpadea con avisos en la App o se detiene en mitad del volteo, casi siempre se debe a uno de los fallos que detallamos a continuación."
+    },
+    {
+      "type": "h2",
+      "text": "Tabla de errores frecuentes en Neakasa M1 y solución directa"
+    },
+    {
+      "type": "table",
+      "caption": "Diagnóstico de los fallos más habituales en Neakasa M1 Open-Top",
+      "headers": [
+        "Error / Síntoma",
+        "Causa habitual en el Neakasa M1",
+        "Cómo solucionarlo",
+        "Prevención"
+      ],
+      "rows": [
+        [
+          "Aviso 'Cajón abierto' con el cajón cerrado",
+          "Bolsa Pull & Wrap o grumos impiden que el cajón llegue al tope magnético",
+          "Saca el cajón, aspira el fondo trasero y empuja hasta el clic",
+          "No fuerces bolsas muy llenas"
+        ],
+        [
+          "Aviso 'Cajón lleno' estando vacío",
+          "Borde de la bolsa bloqueando el haz IR o polvo en las ventanas",
+          "Tensa la bolsa en las guías y limpia los dos sensores del hueco",
+          "Usa bolsas compatibles bien ajustadas"
+        ],
+        [
+          "Pausa constante sin gato cerca",
+          "Polvo o pelo adherido en los sensores infrarrojos del aro superior",
+          "Limpia con microfibra seca las ventanas negras del perímetro",
+          "Repaso semanal con soplador de aire"
+        ],
+        [
+          "Peso erróneo del gato en la App",
+          "Báscula apoyada en alfombra o sin tarar tras añadir arena",
+          "Coloca en suelo duro y mantén pulsado botón Reset/Nivelar",
+          "Calibra siempre tras rellenar arena"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Guía paso a paso para limpiar sensores y calibrar la báscula"
+    },
+    {
+      "type": "p",
+      "text": "Si acabas de seguir nuestra guía de [cómo limpiar un arenero abierto Neakasa M1 paso a paso](/limpieza-y-olores/como-limpiar-un-arenero-abierto-neakasa-m1-paso-a-paso/) o has rellenado el saco de bentonita, realiza siempre este ajuste rápido para que la medición de peso vuelva a ser exacta, tal como explicamos en [cómo calibrar la báscula y sensor de peso del arenero](/configuracion-y-problemas/como-calibrar-bascula-sensor-peso-arenero/)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Limpia los sensores IR superiores y del cajón",
+          "text": "Pasa un paño de microfibra seco por las ventanitas oscuras situadas en el borde interior del chasis y en los laterales internos del hueco del cajón inferior."
+        },
+        {
+          "name": "Verifica el cierre del cajón y la bolsa Pull & Wrap",
+          "text": "Asegúrate de que el asa de la bolsa no sobresalga por encima del borde plástico y desliza el cajón hasta sentir el acoplamiento firme del sensor de puerta."
+        },
+        {
+          "name": "Tara a cero tras rellenar arena",
+          "text": "Con el gato fuera de la máquina y la bandeja sobre suelo rígido (sin alfombrilla debajo de las 4 patas), pulsa el botón de nivelación/calibración en el panel o desde Ajustes en la App Neakasa."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Ojo con las alfombrillas bajo las patas del Neakasa M1",
+      "text": "La alfombrilla atrapa-arena debe colocarse delante de la máquina, nunca debajo de las patas con célula de carga. Si las patas apoyan sobre goma blanda o moqueta, el sensor de peso leerá kilos de menos o impedirá que arranque el ciclo automático."
+    },
+    {
+      "type": "h2",
+      "text": "Consejos de uso diario para cero falsos bloqueos"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Mantén las 4 patas en suelo liso y nivelado** sin tocar paredes ni muebles laterales.",
+        "**No apoyes objetos encima del borde trasero** mientras buscas bolsas o limpias, ya que altera la lectura de peso.",
+        "**Utiliza arena de bentonita de grano fino-medio (0.5–2 mm)** con bajo polvo para que las lentes IR del marco abierto permanezcan limpias durante semanas."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Encuentra en Amazon packs de bolsas Pull & Wrap compatibles para Neakasa M1 y kits de limpieza de sensores infrarrojos."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué el Neakasa M1 se queda boca abajo o parado a mitad del giro?",
+      "a": "Suele ocurrir porque un gato se acercó demasiado al borde activando los sensores infrarrojos de seguridad, o porque el cajón inferior se desajustó ligeramente. Espera unos segundos tras alejarse el gato o limpia los sensores IR y pulsa el botón de ciclo."
+    },
+    {
+      "q": "¿Puedo usar bolsas normales con cordón en el cajón del Neakasa M1?",
+      "a": "Sí, aunque el sistema Pull & Wrap original sella al tirar del asa, puedes colocar bolsas resistentes con cordón doblando bien el sobrante para que no tape los sensores de llenado ni obstruya el tope trasero del cajón."
+    },
+    {
+      "q": "¿Cómo reinicio el WiFi en el Neakasa M1 si cambié de router?",
+      "a": "Mantén pulsado el botón de WiFi/emparejamiento durante 3-5 segundos hasta que el indicador parpadee rápidamente y vuelve a vincularlo en la App Neakasa usando tu red de 2.4 GHz."
+    }
+  ],
+  "related": [
+    "/resenas-areneros/neakasa-m1-arenero-abierto/",
+    "/limpieza-y-olores/como-limpiar-un-arenero-abierto-neakasa-m1-paso-a-paso/",
+    "/configuracion-y-problemas/como-calibrar-bascula-sensor-peso-arenero/",
+    "/mejores-areneros/mejores-kits-limpieza-sensores-arenero/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/neakasa-m1-error-calibracion-y-bolsa.webp"
+}

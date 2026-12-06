@@ -1,0 +1,138 @@
+{
+  "slug": "por-que-los-grumos-se-rompen-en-pedazos-pequenos",
+  "pillar": "arenas-y-consumibles",
+  "path": "/arenas-y-consumibles/por-que-los-grumos-se-rompen-en-pedazos-pequenos/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "grumos se rompen al girar arenero automatico",
+  "title": "Por Qué los Grumos Se Deshacen al Girar el Tambor y Dejan Olor en la Arena Limpia",
+  "seoTitle": "Por Qué los Grumos Se Deshacen al Girar el Tambor y Dejan Olor en la Arena Limpia | arenerosinteligentes.com",
+  "metaDescription": "Descubre por qué los grumos se rompen al girar tu arenero automático y cómo evitar que ensucien la arena limpia ajustando retardo, nivel y bentonita.",
+  "excerpt": "Diagnóstico mecánico y químico de la fragmentación de grumos en tambores rotatorios: causas por arcilla cálcica, retardo insuficiente y cama poco profunda.",
+  "quickAnswer": "Cuando los **grumos se rompen al girar el arenero automático**, casi siempre se debe a tres causas combinadas: un **tiempo de espera inferior a 5 minutos** que impide fraguar el núcleo, una **capa de arena menor a 3,5 cm** donde el grumo se aplasta contra la lona, o una **bentonita cálcica de baja cohesión** que no soporta la caída libre por el tamiz.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Close-up realistic photograph of a litter sifting screen holding a solid, intact clumped litter ball contrasted with clean loose granules underneath, bright neutral bathroom lighting, photorealistic texture, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Tamiz de arenero mostrando un grumo compacto frente a arena limpia suelta"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Pocas cosas frustran más en un robot autolimpiable que abrir la app o asomarse al tambor y ver decenas de fragmentos húmedos mezclados con el lecho limpio. Cuando los **grumos se rompen al girar el arenero automatico**, cada rotación posterior tritura esos restos en microperlas malolientes que atraviesan la rejilla y terminan impregnando todo el cilindro de amoníaco."
+    },
+    {
+      "type": "h2",
+      "text": "Qué ocurre físicamente dentro del tambor cuando un grumo estalla"
+    },
+    {
+      "type": "p",
+      "text": "En un arenero manual, tú deslizas la pala con suavidad bajo el grumo y lo elevas en bloque. En un tambor automático, el grumo sufre **fuerzas de cizallamiento** al despegarse de la lona de TPE y una **caída libre de 20 a 35 cm** cuando el tamiz lo retiene y lo deja rodar hacia la trampilla del cajón. Si la unión mineral no ha formado una corteza elástica, el impacto lo parte en cuatro o cinco trozos pequeños que vuelven a colarse por las ranuras."
+    },
+    {
+      "type": "table",
+      "caption": "Diagnóstico rápido según el aspecto del grumo roto tras el ciclo",
+      "headers": [
+        "Síntoma observado",
+        "Causa técnica probable",
+        "Solución inmediata",
+        "Tiempo de mejora"
+      ],
+      "rows": [
+        [
+          "Grumo blando y pastoso partido en 2-3 trozos",
+          "Ciclo demasiado rápido (1-3 min)",
+          "Subir retardo a 10-15 minutos",
+          "Inmediato (siguiente uso)"
+        ],
+        [
+          "Grumo plano con base desmigajada y barro",
+          "Lecho bajo (<3 cm) o lona pegajosa",
+          "Rellenar a 4-5 cm y limpiar lona",
+          "Inmediato"
+        ],
+        [
+          "Grumos secos que se deshacen en polvo húmedo",
+          "Arena vieja saturada o bentonita cálcica",
+          "Vaciado total y cambio a bentonita sódica",
+          "Tras vaciado completo"
+        ],
+        [
+          "Fragmentos solo en las esquinas de la rejilla",
+          "Humedad ambiental >70 %",
+          "Reducir retardo máximo a 12 min y ventilar",
+          "24 a 48 horas"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Los cuatro culpables de la fragmentación y cómo corregirlos"
+    },
+    {
+      "type": "h3",
+      "text": "1. Bentonita cálcica frente a bentonita sódica"
+    },
+    {
+      "type": "p",
+      "text": "Muchos sacos económicos del supermercado utilizan **bentonita cálcica**, cuya capacidad de hinchamiento en agua es limitada (apenas duplica su volumen) y forma bloques quebradizos. Para un robot rotatorio necesitas **bentonita sódica pura** o mezclas de alto poder aglomerante, capaces de hincharse hasta 10 veces su tamaño y crear una matriz gomosa que resiste el volteo del cilindro."
+    },
+    {
+      "type": "h3",
+      "text": "2. Tiempo de espera mal calibrado en la app"
+    },
+    {
+      "type": "p",
+      "text": "Si tu robot está configurado para arrancar al minuto de detectar la salida del gato, la orina no ha terminado de reaccionar con los minerales. Ajustar el [tiempo de espera de aglomeración entre 7 y 15 minutos](/arenas-y-consumibles/tiempo-de-espera-aglomeracion-3-5-7-o-15-minutos/) permite que la humedad se distribuya y forme una cáscara firme antes de que el motor empiece a girar."
+    },
+    {
+      "type": "h3",
+      "text": "3. Profundidad insuficiente y adherencia al fondo"
+    },
+    {
+      "type": "p",
+      "text": "Cuando el nivel baja de 3,5 cm, el chorro de orina llega directo a la base flexible antes de absorberse. El grumo queda soldado por abajo y se parte por la mitad al despegarse, un problema muy ligado a [por qué la arena aglomerante se pega al tambor](/arenas-y-consumibles/por-que-arena-aglomerante-se-pega-al-tambor/). Mantener la altura cerca de la línea óptima amortigua la caída del líquido."
+    },
+    {
+      "type": "h3",
+      "text": "4. Arena envejecida con pérdida de capacidad aglomerante"
+    },
+    {
+      "type": "p",
+      "text": "Después de 25 o 30 días de rellenados parciales, los gránulos finos acumulan humedad ambiental y microfragmentos fecales que reducen su capacidad de absorción. En ese punto, seguir añadiendo arena nueva encima no resuelve nada: toca realizar el [vaciado total del tambor para renovar toda la arena](/arenas-y-consumibles/cada-cuanto-cambiar-toda-la-arena-del-tambor-vaciado-total/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Ojo con la arena de tofu demasiado larga",
+      "text": "Si usas pellets de tofu largos (más de 10 mm), los grumos suelen ser más frágiles ante caídas altas que los de bentonita fina. Si se rompen, prueba formatos de tofu triturado (crushed tofu) de 2 mm o mezcla 70/30 con bentonita."
+    },
+    {
+      "type": "cta",
+      "text": "¿Cansado de barrer migas húmedas dentro del tambor? Encuentra bentonita sódica de alta cohesión probada en robots rotatorios o pregúntale a nuestro Asesor IA cuál encaja con tu modelo."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Es mejor poner el retardo en 15 minutos o en 30 minutos para que no se rompan los grumos?",
+      "a": "Entre 10 y 15 minutos es el punto óptimo para casi todas las bentonitas sódicas. Esperar 30 minutos no aporta más dureza al grumo y aumenta el riesgo de que otro gato entre a pisarlo y lo deshaga antes del giro."
+    },
+    {
+      "q": "¿Por qué se rompen más los grumos cuando mi gato orina pegado a la pared de la lona?",
+      "a": "En los bordes del lecho la capa de arena es más delgada por la curvatura del tambor. Al tener menos espesor, el grumo queda fino y se fractura al despegarse de la silicona o del TPE."
+    },
+    {
+      "q": "¿Puedo añadir bicarbonato sódico para endurecer los grumos?",
+      "a": "No. El bicarbonato ayuda con el olor de forma puntual, pero si se abusa de él reduce la fricción entre granos y vuelve los grumos más arenosos y fáciles de desmoronar durante el tamizado."
+    }
+  ],
+  "related": [
+    "/arenas-y-consumibles/tiempo-de-espera-aglomeracion-3-5-7-o-15-minutos/",
+    "/arenas-y-consumibles/por-que-arena-aglomerante-se-pega-al-tambor/",
+    "/arenas-y-consumibles/cada-cuanto-cambiar-toda-la-arena-del-tambor-vaciado-total/",
+    "/arenas-y-consumibles/como-rellenar-arena-sin-levantar-nube-de-polvo/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/por-que-los-grumos-se-rompen-en-pedazos-pequenos.webp"
+}

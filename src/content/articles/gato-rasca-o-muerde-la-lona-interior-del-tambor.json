@@ -1,0 +1,119 @@
+{
+  "slug": "gato-rasca-o-muerde-la-lona-interior-del-tambor",
+  "pillar": "adaptacion-y-comportamiento",
+  "path": "/adaptacion-y-comportamiento/gato-rasca-o-muerde-la-lona-interior-del-tambor/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "gato rasca lona interior arenero petkit",
+  "title": "Mi Gato Rasca con Fuerza o Muerde la Lona del Tambor: Causas y Soluciones",
+  "seoTitle": "Mi Gato Rasca con Fuerza o Muerde la Lona del Tambor: Causas y Soluciones | arenerosinteligentes.com",
+  "metaDescription": "Descubre por qué tu gato rasca o muerde la lona interior de tu arenero PETKIT o tambor rotatorio y cómo protegerla antes de que se raje y filtre orina.",
+  "excerpt": "Causas conductuales y mecánicas de los arañazos y mordiscos en la cuna flexible de TPE o silicona, y medidas prácticas para frenar el desgaste.",
+  "quickAnswer": "Si tu **gato rasca la lona interior del arenero** o la muerde en los bordes, suele deberse a **poca profundidad de arena (<3,5 cm)** (rasca el fondo buscando material para tapar), **estrés por espacio estrecho** o **atracción por la textura blanda del TPE/silicona**. Se corrige subiendo el lecho a **4,5-5 cm con grano fino**, recortando las puntas de las uñas delanteras y revisando que no haya restos de orina adheridos bajo la lona.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Close-up natural light photograph of a cat's paws gently digging into deep clean fine-grain cat litter inside a spotless cylindrical automatic litter box drum, photorealistic details, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Primer plano de las patas de un gato cubriendo arena profunda dentro de un cilindro limpio"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Una de las averías más caras en robots con cuna flexible ocurre cuando el **gato rasca la lona interior del arenero petkit** (o de otros modelos con membrana inferior) hasta perforar el revestimiento impermeable. En cuanto aparece un corte de un centímetro, la orina se filtra entre la lona y la carcasa rígida de plástico, generando un olor imposible de quitar sin desmontar todo el sello."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué atacan la membrana flexible: instinto, nivel de arena y textura"
+    },
+    {
+      "type": "p",
+      "text": "Los tambores rotatorios utilizan lonas elásticas de caucho TPE, TPU o silicona para que, al girar boca abajo, la gravedad despegue los grumos húmedos —un principio de ingeniería que explicamos al analizar la [tecnología ShieldBase y lonas hidrofóbicas en tambores rotatorios](/tecnologia-smart-pet/tecnologia-shieldbase-y-lonas-hidrofobicas-en-tambores-rotatorios/). Sin embargo, para el gato esa goma blanda ofrece una resistencia táctil muy similar a la de un rascador horizontal si no hay suficiente arena encima."
+    },
+    {
+      "type": "table",
+      "caption": "Diagnóstico según dónde rasca o muerde el gato dentro del cilindro",
+      "headers": [
+        "Conducta observada",
+        "Causa más probable",
+        "Solución práctica"
+      ],
+      "rows": [
+        [
+          "Araña fuerte el centro del fondo",
+          "Capa de arena delgada (<3,5 cm)",
+          "Subir a 4,5-5 cm de bentonita fina o tofu triturado"
+        ],
+        [
+          "Muerde el borde o pestaña de la lona",
+          "Juego, pica o textura gomosa llamativa",
+          "Revisar encaje del borde y aumentar juego fuera"
+        ],
+        [
+          "Rasca paredes rígidas tras usar",
+          "Hábito de limpieza o sensación de espacio justo",
+          "Mantener lecho limpio y revisar comportamiento"
+        ],
+        [
+          "Araña solo una esquina concreta",
+          "Olor residual bajo la goma o grumo pegado",
+          "Lavar con enzimático y revisar posibles microfugas"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cinco medidas reales para proteger la lona antes de que se raje"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Mantén siempre el nivel entre el 85 % y el 100 % de la marca:** Si el gato siente que con dos zarpazos ya toca el fondo blando, seguirá rascando con más fuerza. Una cama profunda de grano fino satisface su instinto de enterrar sin llegar a la goma.",
+        "**Pasa a granulometría fina:** Los pellets gruesos de tofu se apartan rápido bajo las patas y dejan la lona expuesta en segundos; la bentonita fina o el tofu triturado amortiguan mucho mejor.",
+        "**Despunta las uñas delanteras cada 3 semanas:** Cortar únicamente el milímetro curvo de la punta reduce en un 80 % la capacidad de perforar la membrana.",
+        "**Revisa si también araña las paredes:** Muchas veces forma parte de la misma pauta que analizamos en [escarbar en las paredes de plástico del arenero sin tapar](/adaptacion-y-comportamiento/escarbar-en-las-paredes-de-plastico-del-arenero-sin-tapar/).",
+        "**Asegura los bordes perimetrales:** Si una esquina de la lona sobresale 2 mm de su ranura, invita al gato a morderla y tirar de ella."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Qué hacer si ya ves un corte o grieta en la lona",
+      "text": "No intentes parchear la zona de pisada con cinta americana o pegamentos tóxicos que el gato pueda morder o que suelten vapores con la orina. Si la lona ya cala líquido por debajo, toca sustituirla siguiendo nuestra guía sobre [cómo cambiar la lona o alfombrilla interior del tambor](/configuracion-y-problemas/como-cambiar-la-lona-o-alfombrilla-interior-del-tambor/)."
+    },
+    {
+      "type": "h2",
+      "text": "Alternativa si tu gato sigue obsesionado con la goma"
+    },
+    {
+      "type": "p",
+      "text": "Si tras subir la arena y despuntar las uñas tu gato continúa mordiendo los bordes flexibles por aburrimiento, ofrece rascadores horizontales de cartón justo fuera de la zona sanitaria para redirigir esa necesidad táctil."
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas una lona interior de repuesto reforzada o arena fina de alta densidad para proteger el fondo del tambor? Consulta a nuestro Asesor IA o revisa las opciones en Amazon."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo poner un repelente cítrico en el borde de la lona para que no la muerda?",
+      "a": "No. Si aplicas olores repelentes dentro o en el borde del arenero, es muy probable que el gato deje de entrar a hacer sus necesidades y empiece a orinar fuera."
+    },
+    {
+      "q": "¿Cuánto suele durar la lona original de un PETKIT o robot similar?",
+      "a": "Con un nivel correcto de arena y uñas cuidadas suele durar entre 18 y 36 meses. En gatos excavadores intensos conviene tener un recambio guardado a partir del primer año."
+    },
+    {
+      "q": "¿Los modelos sin lona flexible (como tambores rígidos) sufren este problema?",
+      "a": "No se rajan ni filtran por debajo, aunque si el gato rasca mucho sobre plástico rígido el tambor puede rayarse y retener más olor o adherir algo más la bentonita."
+    }
+  ],
+  "related": [
+    "/adaptacion-y-comportamiento/escarbar-en-las-paredes-de-plastico-del-arenero-sin-tapar/",
+    "/tecnologia-smart-pet/tecnologia-shieldbase-y-lonas-hidrofobicas-en-tambores-rotatorios/",
+    "/configuracion-y-problemas/como-cambiar-la-lona-o-alfombrilla-interior-del-tambor/",
+    "/adaptacion-y-comportamiento/zoomies-despues-de-usar-el-arenero-inteligente/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/gato-rasca-o-muerde-la-lona-interior-del-tambor.webp"
+}

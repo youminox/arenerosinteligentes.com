@@ -1,0 +1,125 @@
+{
+  "slug": "como-vigilar-el-peso-de-gatos-castrados-en-el-arenero",
+  "pillar": "salud-e-higiene-felina",
+  "path": "/salud-e-higiene-felina/como-vigilar-el-peso-de-gatos-castrados-en-el-arenero/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "controlar aumento de peso gato castrado arenero",
+  "title": "Gatos Recién Esterilizados: Cómo Vigilar el Aumento de Peso Diario en el Arenero",
+  "seoTitle": "Gatos Recién Esterilizados: Cómo Vigilar el Aumento de Peso Diario en el Arenero | arenerosinteligentes.com",
+  "metaDescription": "Controla el aumento de peso tras la esterilización usando la báscula diaria de tu arenero inteligente. Rangos semanales seguros y ajustes de ración.",
+  "excerpt": "Tras la castración, el metabolismo basal felino cae hasta un 25 %. Aprende a usar la báscula integrada del arenero para frenar la ganancia de peso antes de que sea obesidad.",
+  "quickAnswer": "Para vigilar el peso tras la esterilización, consulta el **promedio móvil semanal en la App del arenero** en lugar de pesajes aislados y busca que un gato adulto ya desarrollado **no gane más de un 1 % a 2 % de peso al mes**. Si sube de forma sostenida durante 3 semanas seguidas, ajusta los gramos diarios en el comedero y calibra la báscula tras cada recarga de arena.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Photorealistic domestic scene of a sleek healthy young adult cat stepping out of a modern white smart litter box on a light oak floor, with a sleek automatic smart feeder visible softly in the background kitchen area, natural morning daylight, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Gato joven sano saliendo de un arenero inteligente sobre suelo claro con un comedero automático al fondo"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Durante las primeras **8 a 12 semanas posteriores a la esterilización**, el organismo del gato experimenta una caída del metabolismo energético en reposo de entre un **20 % y un 25 %**, al tiempo que aumentan las hormonas que estimulan el apetito. Sin pesajes frecuentes, es muy fácil que un felino de **4.0 kg** gane **600 gramos** en tres meses —el equivalente proporcional a más de **10 kg** en una persona adulta— antes de que el tutor note visualmente la pérdida de cintura."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué la báscula del arenero es más fiable que pesar al gato en brazos"
+    },
+    {
+      "type": "p",
+      "text": "Subir al gato a una báscula humana genera estrés y arroja errores de **100 a 200 g** según cómo se mueva. En cambio, las celdas de carga de un arenero inteligente registran el peso **3 a 5 veces al día** en condiciones idénticas, justo mientras el animal permanece quieto dentro del tambor. Si tu gata acaba de salir de quirófano, recuerda antes revisar cuándo y cómo conviene que [gatas esterilizadas o recién operadas puedan usar el arenero automático](/adaptacion-y-comportamiento/gatas-esterilizadas-o-recien-operadas-pueden-usar-arenero-automatico/) de forma segura."
+    },
+    {
+      "type": "table",
+      "caption": "Umbrales prácticos de seguimiento ponderal post-esterilización en la App",
+      "headers": [
+        "Etapa del gato al esterilizar",
+        "Tendencia esperada en la App",
+        "Señal de alerta temprana",
+        "Acción recomendada"
+      ],
+      "rows": [
+        [
+          "Cachorro en crecimiento (5-9 meses)",
+          "Subida gradual de 80-150 g por semana",
+          "Salto brusco > 250 g/semana con pérdida de cintura",
+          "Cambiar a fórmula Junior Esterilizado y medir gramos"
+        ],
+        [
+          "Adulto joven ya desarrollado (> 12 meses)",
+          "Peso estable (± 50 g de variación diaria)",
+          "Subida sostenida > 100 g cada 2 semanas",
+          "Reducir ración calórica un 10 % y revisar premios"
+        ],
+        [
+          "Hogar multi-gato con pesos parecidos",
+          "Riesgo de confusión de perfiles",
+          "Gráfica con saltos en diente de sierra",
+          "Usar identificador RFID o confirmar por cámara"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo evitar lecturas falsas al añadir arena nueva"
+    },
+    {
+      "type": "p",
+      "text": "Una causa clásica de alarma falsa en la App ocurre cuando rellenas el tambor con un kilo de arena fresca y olvidas tarar la máquina. Aunque la mayoría de los modelos actuales recalibran el cero automáticamente al cerrar el ciclo, las variaciones de **±100 g** pueden deberse a una alfombrilla atrapa-arena que roza el chasis o a un suelo ligeramente desnivelado. Para asegurar que cada gramo registrado sea real, sigue las indicaciones de [cómo calibrar la báscula y el sensor de peso del arenero](/configuracion-y-problemas/como-calibrar-bascula-sensor-peso-arenero/)."
+    },
+    {
+      "type": "p",
+      "text": "Si detectas que la curva semanal asciende sin freno durante un mes, conviene aplicar el enfoque estructurado de nuestra guía sobre [gatos con sobrepeso y obesidad y seguimiento de dieta en la App](/salud-e-higiene-felina/gatos-con-sobrepeso-y-obesidad-seguimiento-de-dieta-en-la-app/), combinando el dato del arenero con un comedero dosificador por gramos."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Aviso veterinario",
+      "text": "El control del peso en casa mediante sensores del arenero es una herramienta de seguimiento excelente, pero **no sustituye el diagnóstico ni la consulta con un médico veterinario colegiado**. Antes de aplicar una dieta restrictiva severa —especialmente en gatos jóvenes en crecimiento—, consulta con tu veterinario para calcular sus kilocalorías ideales."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Registrar el peso base el día del alta",
+          "text": "Anota el peso exacto de tu gato en la App durante los primeros 3 días tras recuperar su rutina normal."
+        },
+        {
+          "name": "Evaluar el promedio cada domingo",
+          "text": "Compara la media de los últimos 7 días frente a la semana anterior para ignorar fluctuaciones puntuales de vejiga llena o ayuno."
+        },
+        {
+          "name": "Ajustar ración y juego si sube más del 2 % mensual",
+          "text": "Si en un gato adulto la media sube más de 80-100 g en un mes, recorta un 5-10 % la ración diaria de croquetas o sustituye parte por comida húmeda."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Combina un arenero con báscula de alta precisión y un comedero automático dosificador por gramos para mantener a tu gato esterilizado en su peso ideal sin esfuerzo."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Es normal que mi gato oscile 80 o 100 gramos de un pesaje a otro en el mismo día?",
+      "a": "Sí. Entre entrar con el estómago y la vejiga llenos o hacerlo después de defecar puede haber una diferencia de 60 a 120 gramos, además del margen de tolerancia de la celda de carga. Por eso siempre hay que mirar la media semanal."
+    },
+    {
+      "q": "¿Cuándo debo empezar a vigilar el peso después de la esterilización?",
+      "a": "Desde la segunda semana tras la cirugía. Las primeras 48-72 horas puede pesar algo menos por el ayuno preoperatorio y la recuperación; a partir del día 10 ya verás su tendencia real."
+    },
+    {
+      "q": "¿Sirve la báscula del arenero si tengo dos gatos que pesan casi igual?",
+      "a": "Si la diferencia entre ambos es menor de 300-400 gramos, la App puede asignar visitas al perfil equivocado. En ese caso necesitarás un arenero con cámara IA o collar RFID para separar los datos con fiabilidad."
+    }
+  ],
+  "related": [
+    "/salud-e-higiene-felina/gatos-con-sobrepeso-y-obesidad-seguimiento-de-dieta-en-la-app/",
+    "/adaptacion-y-comportamiento/gatas-esterilizadas-o-recien-operadas-pueden-usar-arenero-automatico/",
+    "/configuracion-y-problemas/como-calibrar-bascula-sensor-peso-arenero/",
+    "/ecosistema-smart-pet/calibrar-porciones-en-comedero-wifi-segun-peso-arenero/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-vigilar-el-peso-de-gatos-castrados-en-el-arenero.webp"
+}

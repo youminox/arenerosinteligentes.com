@@ -1,0 +1,127 @@
+{
+  "slug": "actualizar-hora-y-zona-horaria-en-app-arenero",
+  "pillar": "configuracion-y-problemas",
+  "path": "/configuracion-y-problemas/actualizar-hora-y-zona-horaria-en-app-arenero/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "cambiar zona horaria app arenero inteligente",
+  "title": "El Modo Noche Se Activa a Otra Hora: Cómo Sincronizar la Zona Horaria en la App",
+  "seoTitle": "El Modo Noche Se Activa a Otra Hora: Cómo Sincronizar la Zona Horaria en la App | arenerosinteligentes.com",
+  "metaDescription": "Corrige el desfase horario del Modo Noche y las visitas en la app de tu arenero inteligente (Petkit, Catlink, Whisker, Tuya) tras el cambio de hora o viaje.",
+  "excerpt": "Cómo resolver el desajuste entre la hora real de tu ciudad y la hora a la que el arenero inteligente ejecuta el Modo No Molestar o registra las visitas del gato.",
+  "quickAnswer": "Si el **Modo Noche se activa a otra hora** o las visitas aparecen con **1 o 7 horas de desfase**, el servidor de la app está usando una **zona horaria (UTC)** distinta a la de tu teléfono o no aplicó el **horario de verano/invierno (DST)**. Para sincronizarlo, entra en **Ajustes de Casa/Perfil o Zona Horaria del dispositivo** en la app, selecciona tu ciudad o UTC correcta, guarda y reinicia el arenero para que consulte el servidor **NTP**.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Eye-level 35mm editorial lifestyle photograph: a smartphone screen held gently showing clean day and night schedule settings in a smart home app, with a tabby cat sleeping peacefully in the soft-focus background near a modern white automatic litter box at dusk. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Pantalla de smartphone ajustando horarios diurnos y nocturnos con un gato durmiendo al fondo"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Pocas situaciones resultan tan desconcertantes como programar el descanso nocturno de 23:00 a 07:30 y que el arenero decida girar a las 03:00 de la madrugada o quedarse silenciado a plena tarde. Este problema aparece casi siempre tras el **cambio de hora estacional (marzo/octubre)**, al viajar a otro país con el móvil conectado o cuando el dispositivo se emparejó inicialmente bajo una región de servidor distinta."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué se desfasa el reloj del arenero inteligente"
+    },
+    {
+      "type": "p",
+      "text": "Los areneros WiFi no llevan una pila de botón interna duradera como un ordenador; sincronizan su reloj interno consultando servidores de tiempo en internet (**NTP**) y aplicando el desplazamiento UTC guardado en tu perfil de hogar dentro de la nube. Si ese perfil quedó fijado en **UTC+8** (hora de China, muy común en unidades Tuya o firmwares tempranos) o no actualizó el horario de verano, toda tu configuración de [cómo configurar el modo no molestar y horario nocturno](/configuracion-y-problemas/como-configurar-el-modo-no-molestar-y-horario-nocturno/) quedará desplazada."
+    },
+    {
+      "type": "table",
+      "caption": "Dónde ajustar la zona horaria según la aplicación del fabricante",
+      "headers": [
+        "Aplicación / Marca",
+        "Ubicación del ajuste de zona horaria",
+        "Acción para forzar sincronización"
+      ],
+      "rows": [
+        [
+          "PETKIT",
+          "Yo (Perfil) > Ajustes > Familia / Ubicación o Ajustes del dispositivo > Zona horaria",
+          "Cambia la región/ciudad y guarda; desenchufa 10 s para resincronizar"
+        ],
+        [
+          "CATLINK",
+          "Dispositivo > Ajustes > Zona horaria (Time Zone) / Región de cuenta",
+          "Selecciona manualmente UTC+1 / UTC+2 (España) o tu país y guarda"
+        ],
+        [
+          "Whisker (Litter-Robot)",
+          "Toma la zona horaria del móvil / Perfil de hogar en la app",
+          "Edita el horario de Sleep Mode y vuelve a guardarlo tras cambiar de hora"
+        ],
+        [
+          "Smart Life / Tuya",
+          "Yo > Gestión del hogar > Mi Hogar > Ubicación y Zona Horaria",
+          "Actualiza la ubicación del hogar y borra/recrea la escena horaria"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Pasos para corregir el desfase horario y el horario de verano (DST)"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Comprueba la zona horaria del Hogar en la App",
+          "text": "Abre los ajustes generales de tu 'Hogar' o 'Familia' dentro de la aplicación (no solo los del teléfono) y verifica que marque tu ciudad actual."
+        },
+        {
+          "name": "Edita y vuelve a guardar el Modo Noche",
+          "text": "Muchos firmwares no recalculan el cambio de hora automáticamente sobre reglas ya creadas. Desactiva el Modo No Molestar, guarda, vuelve a activarlo con la franja deseada y guarda de nuevo."
+        },
+        {
+          "name": "Verifica el firmware y los registros de actividad",
+          "text": "Asegúrate de tener la última versión siguiendo nuestra guía sobre [cómo actualizar el firmware OTA del arenero sin errores](/configuracion-y-problemas/como-actualizar-el-firmware-ota-del-arenero-sin-errores/) y comprueba en [cómo revisar el historial de errores en la app](/configuracion-y-problemas/como-revisar-el-historial-de-errores-en-la-app-del-arenero/) que las nuevas visitas ya marquen la hora exacta."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Cuidado si usas VPN en el móvil al emparejar el arenero",
+      "text": "Si tenías una VPN conectada a otro país en tu smartphone cuando configuraste la cuenta o la automatización, la app pudo asignar la zona horaria de ese servidor VPN al dispositivo. Desactiva la VPN antes de guardar las franjas horarias."
+    },
+    {
+      "type": "h2",
+      "text": "Relación con la limpieza programada y caídas de red"
+    },
+    {
+      "type": "p",
+      "text": "Si además de usar el modo noche empleas ciclos fijos, recuerda que un reloj desfasado hará girar el tambor cuando no toca; revisa las diferencias en [modo automático tras cada visita vs limpieza programada por horas](/configuracion-y-problemas/configurar-limpieza-programada-por-horas-vs-automatica/). Y si el equipo perdió la hora tras un corte de WiFi, asegúrate de que no esté sufriendo desconexiones leyendo [por qué el arenero aparece offline en la app](/configuracion-y-problemas/arenero-desconectado-offline-app-cada-pocos-dias/)."
+    },
+    {
+      "type": "cta",
+      "text": "¿Buscas un arenero inteligente con sincronización horaria automática NTP y modo nocturno ultrasilencioso? Descubre los modelos mejor valorados en las tarjetas de Amazon de esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué cada vez que cambiamos al horario de verano o invierno mi arenero se desfasa 1 hora?",
+      "a": "Porque algunos servidores IoT trabajan con desplazamiento UTC fijo sin aplicar automáticamente la regla europea o americana de cambio de hora (DST). Basta con desactivar y volver a guardar la franja de Modo Noche en la app ese domingo."
+    },
+    {
+      "q": "¿El desfase horario afecta a la seguridad o a los sensores de peso?",
+      "a": "No. La detección del gato, el pesaje y las paradas antipellizco funcionan en tiempo real de forma local; solo se ven afectadas las horas mostradas en el historial y el inicio/fin del Modo Noche o limpiezas programadas."
+    },
+    {
+      "q": "¿Qué hago si en la app no aparece mi ciudad para elegir la zona horaria?",
+      "a": "Selecciona otra ciudad grande dentro del mismo huso horario (por ejemplo, Madrid, París o Berlín para CET/CEST; Ciudad de México o Bogotá según tu país) y guarda los cambios."
+    }
+  ],
+  "related": [
+    "/configuracion-y-problemas/como-configurar-el-modo-no-molestar-y-horario-nocturno/",
+    "/configuracion-y-problemas/como-revisar-el-historial-de-errores-en-la-app-del-arenero/",
+    "/configuracion-y-problemas/como-actualizar-el-firmware-ota-del-arenero-sin-errores/",
+    "/configuracion-y-problemas/configurar-limpieza-programada-por-horas-vs-automatica/",
+    "/configuracion-y-problemas/arenero-desconectado-offline-app-cada-pocos-dias/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/actualizar-hora-y-zona-horaria-en-app-arenero.webp"
+}

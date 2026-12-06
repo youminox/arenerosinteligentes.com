@@ -1,0 +1,129 @@
+{
+  "slug": "reparar-iman-sensor-hall-desprendido-en-tambor",
+  "pillar": "repuestos-y-reparacion-diy",
+  "path": "/repuestos-y-reparacion-diy/reparar-iman-sensor-hall-desprendido-en-tambor/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "iman sensor hall suelto tambor arenero",
+  "title": "Imán del Sensor Hall Desprendido: Cómo Volver a Colocarlo con la Polaridad Correcta",
+  "seoTitle": "Imán del Sensor Hall Desprendido: Cómo Volver a Colocarlo con la Polaridad Correcta | arenerosinteligentes.com",
+  "metaDescription": "¿Imán del sensor Hall suelto en el tambor del arenero? Aprende a recolocarlo con la polaridad exacta (Norte/Sur) para eliminar errores de posición y giro.",
+  "excerpt": "Solución técnica cuando uno de los imanes de neodimio del cilindro se cae tras el lavado: cómo identificar la polaridad correcta y fijarlo con epoxi resistente al agua.",
+  "quickAnswer": "Si encuentras un **imán de sensor Hall suelto en el tambor del arenero** tras limpiarlo, nunca lo pegues al azar: los sensores Hall suelen ser **unipolares** y solo detectan un polo concreto (Norte o Sur) mirando hacia la base. Antes de aplicar adhesivo **epoxi bicomponente**, presenta el imán con cinta adhesiva en su hueco y realiza un giro de prueba para confirmar que el arenero se detiene en su posición de inicio sin lanzar errores.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Eye-level 35mm macro documentary photograph: close-up detail of a clean white plastic cat litter drum rim showing a small recessed circular pocket where a tiny silver neodymium disc magnet fits neatly. Crisp daylight, sharp focus. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Detalle de un pequeño alojamiento lateral en el borde de un tambor plástico donde encaja un imán"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Es una escena clásica después de lavar el globo en la bañera: al recoger la toalla del suelo aparece una diminuta pastilla metálica plateada de unos 6 u 8 milímetros, y al montar el equipo el tambor gira sin parar o se detiene boca abajo con una luz roja parpadeando. Encontrar un **imán de sensor Hall suelto en el tambor del arenero** no es una avería grave, pero pegarlo del revés hará que la máquina siga ciega."
+    },
+    {
+      "type": "h2",
+      "text": "Cómo funcionan los imanes de posición y por qué importa la polaridad"
+    },
+    {
+      "type": "p",
+      "text": "A diferencia de un interruptor mecánico, el cilindro usa pequeños imanes de **neodimio** embutidos en su perímetro plástico para indicar a la placa base dónde está el punto de inicio (Home) y el punto máximo de volcado (Dump). Puedes ver la arquitectura completa en nuestro artículo sobre [sensores Hall magnéticos y cómo sabe el arenero la posición del tambor](/tecnologia-smart-pet/sensores-hall-magneticos-como-sabe-el-arenero-la-posicion-del-tambor/). Como los sensores Hall integrados suelen ser **unipolares** (reaccionan solo ante el polo Sur o solo ante el Norte), si inviertes la cara del imán, el sensor ni siquiera se entera de que ha pasado por delante."
+    },
+    {
+      "type": "table",
+      "caption": "Síntomas según el estado del imán en el tambor rotatorio",
+      "headers": [
+        "Situación del imán",
+        "Comportamiento del tambor",
+        "Diagnóstico"
+      ],
+      "rows": [
+        [
+          "Imán perdido / ausente en su hueco",
+          "Gira de más, choca contra el tope o da error Hall",
+          "Falta señal magnética de parada; comprar neodimio equivalente"
+        ],
+        [
+          "Imán pegado con polaridad invertida",
+          "Idéntico al imán ausente: no se detiene en Home",
+          "Despegar, dar la vuelta 180° y probar antes de encolar"
+        ],
+        [
+          "Imán hundido o muy alejado del borde",
+          "Falla de forma intermitente tras varias vueltas",
+          "El campo magnético no alcanza el umbral del chip Hall en la base"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Método infalible para encontrar la polaridad correcta antes de pegar"
+    },
+    {
+      "type": "p",
+      "text": "Este problema suele surgir tras realizar el mantenimiento periódico de [cuándo cambiar toda la arena del tambor y hacer vaciado total](/arenas-y-consumibles/cada-cuanto-cambiar-toda-la-arena-del-tambor-vaciado-total/), cuando el agua caliente ablanda el pegamento original de fábrica. Sigue esta secuencia de 4 pasos para resolver el [error de sensor antipellizco o Hall en arenero automático](/configuracion-y-problemas/error-sensor-antipellizco-o-hall-en-arenero-automatico/) de una vez por todas:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Localiza el alojamiento vacío y compáralo con el otro imán",
+          "text": "La mayoría de tambores llevan dos imanes (Home y Dump). Si el otro imán sigue pegado en su sitio, acerca el imán suelto a él: la cara que se repele o atrae te dará una pista de referencia si ambos comparten orientación."
+        },
+        {
+          "name": "Haz una prueba en seco con cinta aislante",
+          "text": "Introduce el imán en el hueco y sujétalo provisionalmente con un trozo de cinta americana o aislante. Monta el tambor vacío y pulsa Reset o Ciclo."
+        },
+        {
+          "name": "Verifica si detiene el giro; si falla, dale la vuelta",
+          "text": "Si el tambor se detiene exactamente en horizontal sin errores, ya tienes la cara correcta. Si sigue pasando de largo, saca el imán, gíralo 180° y repite la prueba."
+        },
+        {
+          "name": "Fija definitivamente con epoxi bicomponente",
+          "text": "Marca con un rotulador permanente la cara exterior, limpia el hueco con alcohol, rellena con una gota de adhesivo epoxi resistente al agua y deja curar 12 horas antes de lavar."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "¿Perdiste el imán original por el desagüe?",
+      "text": "Mide el diámetro y la profundidad del alojamiento plástico con una regla o calibre (suelen ser discos de **6x2 mm, 8x3 mm o 10x2 mm**). Puedes comprar un pack económico de imanes de **neodimio N35 o N52** en Amazon y probar cuál de las dos caras activa el sensor."
+    },
+    {
+      "type": "h2",
+      "text": "Precauciones para que no vuelva a despegarse al lavar"
+    },
+    {
+      "type": "p",
+      "text": "Evita sumergir el borde del tambor en agua hirviendo o usar desengrasantes agresivos directamente sobre los alojamientos de los imanes. Con agua tibia y jabón neutro es suficiente para higienizar el cilindro sin degradar el adhesivo epoxi."
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas imanes de neodimio de repuesto y adhesivo epoxi resistente al agua para reparar tu tambor? Encuentra los materiales recomendados en las tarjetas de Amazon integradas en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo pegar el imán con pegamento instantáneo (cianocrilato / Loctite)?",
+      "a": "No es lo ideal. El cianocrilato se vuelve quebradizo con la humedad y los lavados de agua tibia, por lo que volverá a soltarse en pocos meses. El epoxi bicomponente o la silicona neutra de alta adherencia resisten mucho mejor."
+    },
+    {
+      "q": "¿Sirve cualquier imán de nevera recortado?",
+      "a": "No. Los imanes flexibles de ferrita de nevera tienen un campo magnético demasiado débil para activar el sensor Hall a través de varios milímetros de carcasa ABS. Necesitas neodimio."
+    },
+    {
+      "q": "¿Poner un imán más potente (N52) puede dañar el sensor?",
+      "a": "No lo daña electrónicamente, pero si es excesivamente grande puede activar el sensor unos grados antes de tiempo, dejando el tambor ligeramente inclinado al terminar el ciclo."
+    }
+  ],
+  "related": [
+    "/tecnologia-smart-pet/sensores-hall-magneticos-como-sabe-el-arenero-la-posicion-del-tambor/",
+    "/arenas-y-consumibles/cada-cuanto-cambiar-toda-la-arena-del-tambor-vaciado-total/",
+    "/configuracion-y-problemas/error-sensor-antipellizco-o-hall-en-arenero-automatico/",
+    "/repuestos-y-reparacion-diy/como-cambiar-motor-paso-a-paso-arenero-inteligente/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/reparar-iman-sensor-hall-desprendido-en-tambor.webp"
+}

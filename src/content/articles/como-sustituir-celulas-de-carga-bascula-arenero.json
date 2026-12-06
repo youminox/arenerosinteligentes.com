@@ -1,0 +1,125 @@
+{
+  "slug": "como-sustituir-celulas-de-carga-bascula-arenero",
+  "pillar": "repuestos-y-reparacion-diy",
+  "path": "/repuestos-y-reparacion-diy/como-sustituir-celulas-de-carga-bascula-arenero/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "reparar sensor de peso bascula arenero",
+  "title": "Cómo Comprobar y Reemplazar una Célula de Carga Dañada en la Base del Arenero",
+  "seoTitle": "Cómo Comprobar y Reemplazar una Célula de Carga Dañada en la Base del Arenero | arenerosinteligentes.com",
+  "metaDescription": "Guía técnica para reparar el sensor de peso de la báscula del arenero: cómo localizar la célula de carga dañada con multímetro y sustituirla paso a paso.",
+  "excerpt": "Diagnóstico eléctrico de las galgas extensiométricas en las 4 patas del arenero inteligente, pruebas de resistencia en ohmios y procedimiento seguro de sustitución.",
+  "quickAnswer": "Para **reparar el sensor de peso de la báscula del arenero**, primero descarta desnivel en el suelo o pelo atrapado bajo las patas. Si el peso sigue oscilando o marca valores negativos, abre la base y mide con un multímetro la resistencia de cada una de las **4 células de carga (puente de Wheatstone de medio puente, habitualmente 1000 Ω por rama)**: aquella pata que marque circuito abierto o desviación por humedad deberá reemplazarse manteniendo el código de colores exacto.",
+  "readingMinutes": 9,
+  "image": {
+    "prompt": "Eye-level 35mm editorial documentary photograph: underside of a clean white smart cat litter box base resting on a bright illuminated workbench, showing the four corner rubber feet with integrated strain gauge weight sensor assemblies neatly aligned. Crisp technical lighting. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Vista inferior de las cuatro patas con sensores de goma limpias sobre mesa de trabajo iluminada"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Las básculas integradas son una de las funciones más valiosas de un arenero inteligente, pero también una de las más vulnerables a derrames de orina o golpes durante una mudanza. Si tu aplicación empieza a registrar gatos de 18 kilos, lecturas de 0,2 kg o ciclos fantasma sin nadie dentro, probablemente necesites **reparar el sensor de peso de la báscula del arenero** localizando cuál de las cuatro esquinas ha fallado."
+    },
+    {
+      "type": "h2",
+      "text": "Descarta primero fallos mecánicos antes de abrir la base"
+    },
+    {
+      "type": "p",
+      "text": "Antes de sospechar de la electrónica, entiende [cómo funcionan las 4 células de carga (strain gauge) de la báscula](/tecnologia-smart-pet/como-funcionan-las-4-celulas-de-carga-strain-gauge-de-la-bascula/). Cada pata actúa como un muelle microscópico; si una alfombrilla atrapa-arena se mete debajo de un apoyo o el suelo tiene desnivel, la distribución de cargas se falsea. Realiza una prueba siguiendo [cómo calibrar la báscula y sensor de peso del arenero](/configuracion-y-problemas/como-calibrar-bascula-sensor-peso-arenero/) y revisa las causas habituales de [por qué el arenero marca el peso incorrecto del gato](/configuracion-y-problemas/por-que-el-arenero-marca-peso-incorrecto-del-gato/)."
+    },
+    {
+      "type": "table",
+      "caption": "Diagnóstico rápido de células de carga en las 4 esquinas de la base",
+      "headers": [
+        "Prueba realizada",
+        "Comportamiento normal",
+        "Indicio de célula dañada"
+      ],
+      "rows": [
+        [
+          "Presión manual esquina por esquina (con app abierta)",
+          "Las 4 esquinas suman peso proporcionalmente",
+          "Una esquina no varía el peso o dispara valor errático"
+        ],
+        [
+          "Inspección visual de placa combinadora",
+          "Soldaduras limpias y silicona protectora intacta",
+          "Óxido verdoso por orina o cable rojo/blanco/negro cortado"
+        ],
+        [
+          "Medición con multímetro (2000 Ω)",
+          "~1000 Ω entre Blanco-Rojo y Negro-Rojo; ~2000 Ω extremos",
+          "Lectura infinita (OL) o cortocircuito (< 100 Ω)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo comprobar y sustituir la célula dañada paso a paso"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Desmonta la carcasa inferior con precaución",
+          "text": "Desenchufa el equipo, vacía el tambor y abre la base. Localiza la pequeña placa donde convergen los 4 juegos de 3 cables (habitualmente rojo, blanco y negro) que vienen de cada pata."
+        },
+        {
+          "name": "Mide cada célula por separado",
+          "text": "Con el multímetro en escala de ohmios (2k Ω), mide entre el cable central (normalmente rojo) y cada extremo (blanco y negro). Las cuatro patas deben arrojar valores casi idénticos (por ejemplo, 1000 Ω +/- 5 Ω)."
+        },
+        {
+          "name": "Reemplaza la pata defectuosa",
+          "text": "Desatornilla la célula averiada de su alojamiento plástico. Si lleva conector rápido, cámbiala directamente; si va soldada, respeta el orden exacto de colores (E+, E-, S+, S- o rojo/blanco/negro) y protege las uniones con tubo termorretráctil."
+        },
+        {
+          "name": "Sella contra humedad y recalibra",
+          "text": "Aplica una gota de silicona neutra sobre las soldaduras si el arenero sufrió una fuga previa, cierra la base y ejecuta la calibración de cero desde el panel."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "No sustituyas una célula de 50 kg por una de 20 kg al azar",
+      "text": "Las células de carga de 3 hilos estándar (como las de básculas de baño de 50 kg) comparten forma física, pero su sensibilidad (mV/V) puede variar según el fabricante. Usa siempre el repuesto original o un juego de 4 células idénticas emparejadas para que el algoritmo de tara no pierda precisión."
+    },
+    {
+      "type": "h2",
+      "text": "Cuándo merece la pena cambiar las cuatro patas juntas"
+    },
+    {
+      "type": "p",
+      "text": "Si el arenero sufrió un derrame grande de líquido en el suelo que afectó a la parte inferior, es muy probable que más de una galga tenga corrosión incipiente. Cambiar el kit completo de 4 sensores cuesta apenas unos euros más y garantiza que las cuatro esquinas tengan exactamente la misma impedancia y respuesta térmica."
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas patas de goma de repuesto, kits de reparación electrónica o un multímetro básico para diagnosticar tu báscula? Consulta las opciones disponibles en las tarjetas de Amazon integradas en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar el arenero de forma manual si se rompe una célula de carga?",
+      "a": "Depende de la marca. En la mayoría de modelos (PETKIT, CATLINK), si una célula da lectura infinita, el firmware bloquea el giro automático por seguridad al no poder detectar si hay un gato dentro. Tendrás que repararla o cambiarla para recuperar el modo automático."
+    },
+    {
+      "q": "¿Por qué las células de carga llevan 3 cables en vez de 4?",
+      "a": "Porque las 4 patas forman juntas un puente de Wheatstone completo: cada pata aporta medio puente (dos resistencias internas de ~1000 Ω) y se combinan en la placa base para promediar el peso sin importar en qué lado del tambor pise el gato."
+    },
+    {
+      "q": "¿Afecta el calor del suelo radiante a las células de carga?",
+      "a": "El suelo radiante moderado (25-28 °C) no las daña, pero los cambios rápidos de temperatura pueden generar una pequeña deriva de +/- 100 gramos hasta que el arenero realiza su autotara periódica."
+    }
+  ],
+  "related": [
+    "/tecnologia-smart-pet/como-funcionan-las-4-celulas-de-carga-strain-gauge-de-la-bascula/",
+    "/configuracion-y-problemas/como-calibrar-bascula-sensor-peso-arenero/",
+    "/configuracion-y-problemas/por-que-el-arenero-marca-peso-incorrecto-del-gato/",
+    "/repuestos-y-reparacion-diy/sustituir-goma-antideslizante-de-las-patas-bascula/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-sustituir-celulas-de-carga-bascula-arenero.webp"
+}

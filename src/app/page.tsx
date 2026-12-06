@@ -125,6 +125,7 @@ const ICONS: Record<string, string> = {
   heart: "🩺",
   home: "🏠",
   cpu: "📡",
+  calculator: "💰",
 };
 
 export default function Home() {

@@ -1,0 +1,139 @@
+{
+  "slug": "petkit-pura-max-2-error-cilindro-bloqueado",
+  "pillar": "configuracion-y-problemas",
+  "path": "/configuracion-y-problemas/petkit-pura-max-2-error-cilindro-bloqueado/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "Petkit Pura Max 2 error cilindro bloqueado",
+  "title": "Petkit Pura Max 2: Cómo solucionar error de cilindro bloqueado o giro interrumpido",
+  "seoTitle": "Petkit Pura Max 2: Cómo solucionar error de cilindro bloqueado o giro interrumpido | arenerosinteligentes.com",
+  "metaDescription": "Petkit Pura Max 2 error cilindro bloqueado: revisa el imán de posición, los rodillos traseros, el exceso de arena y la traba magnética superior paso a paso.",
+  "excerpt": "Si tu Pura Max o Pura Max 2 se detiene a mitad del ciclo o muestra en la App que el cilindro está mal colocado o bloqueado, el fallo suele ser fácil de corregir en casa.",
+  "quickAnswer": "Para solucionar **Petkit Pura Max 2 error cilindro bloqueado** o giro detenido a mitad de ciclo, retira el cilindro y limpia los **4 rodillos de apoyo** de la base, comprueba que el **bloqueo naranja superior** está completamente cerrado, verifica que no falte el **pequeño imán lateral** de posicionamiento (tras lavar el tambor) y reduce la arena por debajo de la línea **MAX** para evitar sobrecarga del motor.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: overhead angle of a clean white removable automatic cat litter box cylinder being carefully aligned onto the four black support rollers of its base on a bright utility room floor. Crisp focus on mechanical alignment, natural daylight, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Vista superior del cilindro desmontable de un arenero PETKIT Pura Max 2 alineándose sobre los rodillos de la base"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "El [PETKIT Pura Max 2](/resenas-areneros/petkit-pura-max-2/) es uno de los areneros más fiables del mercado gracias a su cilindro desmontable sin tornillos, pero precisamente esa pieza móvil depende de un alineado exacto sobre los rodillos de la base y de sensores magnéticos de efecto Hall para saber en qué ángulo se encuentra. Cuando algo altera esa lectura, la aplicación lanza avisos de **cilindro bloqueado**, **cilindro no instalado** o **giro interrumpido**. Este problema se relaciona directamente con lo que analizamos en [error tapa o cilindro no instalado: sensor magnético](/configuracion-y-problemas/error-tapa-o-cilindro-no-instalado-sensor-magnetico/) y [tambor del arenero detenido a mitad de giro: qué hacer](/configuracion-y-problemas/tambor-del-arenero-detenido-a-mitad-de-giro-que-hacer/)."
+    },
+    {
+      "type": "h2",
+      "text": "Las 4 causas reales del error de cilindro en PETKIT Pura Max / Max 2"
+    },
+    {
+      "type": "p",
+      "text": "Antes de asumir que el motor está averiado, identifica en la siguiente tabla el síntoma exacto que muestra la aplicación o el sonido del tambor al intentar girar."
+    },
+    {
+      "type": "table",
+      "caption": "Diagnóstico rápido de errores de cilindro y giro en PETKIT Pura Max y Pura Max 2",
+      "headers": [
+        "Aviso en App / Síntoma",
+        "Causa mecánica o electrónica",
+        "Comprobación rápida",
+        "Solución definitiva"
+      ],
+      "rows": [
+        [
+          "Cilindro no instalado tras lavar",
+          "Falta el imán de referencia o pestillo naranja suelto",
+          "Revisa si el pestillo superior naranja encajó 100 %",
+          "Cierra el pestillo con clic firme; revisa imanes de la carcasa"
+        ],
+        [
+          "Cilindro bloqueado / Parada a 90°",
+          "Exceso de arena o grumo gigante atascado en rampa",
+          "Mira si la arena supera la marca MAX interior",
+          "Saca 1-2 paladas de arena; usa ciclo de nivelado"
+        ],
+        [
+          "Chirrido y detención intermitente",
+          "Granos de arena o pelo enrollado en rodillos",
+          "Gira con la mano los 4 rodillos negros de la base",
+          "Aspira los huecos de la base y limpia pistas del tambor"
+        ],
+        [
+          "Falsa pausa con gato fuera",
+          "Sensor infrarrojo frontal sucio o lona descolgada",
+          "Comprueba si la lona ShieldBase roza o hay polvo en IR",
+          "Limpia el sensor de entrada y tensa el borde de la lona"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Paso a paso para desbloquear y recalibrar el cilindro"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Desenchufa y retira el cilindro por completo",
+          "text": "Desconecta el cable de alimentación, abre la pestaña naranja superior en la parte trasera y levanta el tambor con cuidado apoyándolo sobre una toalla."
+        },
+        {
+          "name": "Limpia los 4 rodillos, el engranaje y las pistas",
+          "text": "Aspira toda la arena caída en la cuna de la base y limpia con un paño ligeramente húmedo (bien escurrido) tanto los 4 rodillos negros como los carriles circulares exteriores del cilindro."
+        },
+        {
+          "name": "Verifica el peso de la arena y la lona ShieldBase",
+          "text": "Comprueba que la cama de bentonita o tofu no supere la línea MAX (el Pura Max 2 es sensible al exceso de peso en arenas minerales densas) y que la lona no esté suelta."
+        },
+        {
+          "name": "Reinstala, bloquea y reinicia corriente",
+          "text": "Asienta el cilindro en posición vertical (boca centrada), cierra el pestillo naranja hasta el tope, enchufa el cable y deja que complete su autodiagnóstico de giro inicial."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "title": "El detalle invisible: la arena pegada en la pista exterior del tambor",
+      "text": "A veces cae un solo grumo húmedo o un par de piedras de bentonita sobre el carril plástico por donde ruedan los rodillos traseros. Ese pequeño bache aumenta el consumo de amperios del motor y la placa interpreta que hay un obstáculo atrapado, deteniendo el giro por seguridad."
+    },
+    {
+      "type": "h2",
+      "text": "Cómo evitar que vuelva a bloquearse"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**No sobrecargues de bentonita**: llena justo hasta el borde inferior de la marca MAX (unos **4.5 a 5 kg** máximo) para no forzar el motor.",
+        "**Evita empujar el cilindro a mano mientras está encendido**: puede desincronizar el punto cero magnético; si necesitas moverlo, desenchúfalo antes.",
+        "**Revisa el cajón de residuos**: si la bolsa sobresale hacia arriba, puede rozar la compuerta inferior durante el giro y disparar la alarma de bloqueo."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Consulta en Amazon los recambios oficiales de lona ShieldBase, bloques desodorizantes N50 y bolsas compatibles para tu PETKIT Pura Max 2."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mi Petkit Pura Max 2 se para a mitad de giro y vuelve atrás solo?",
+      "a": "Es la función de seguridad anti-atrapamiento: puede deberse a que un gato se asomó a la entrada (sensor IR), a un pico de resistencia en los rodillos por suciedad o a exceso de arena pesada desplazándose al volcar."
+    },
+    {
+      "q": "¿Dónde está el sensor magnético que detecta el cilindro en el Pura Max 2?",
+      "a": "El sensor Hall está alojado en la base cerca de la zona trasera/superior donde encaja la carcasa, leyendo un pequeño imán integrado en la estructura del tambor. Si lavas el tambor con agua a presión, asegúrate de no desprender ninguna pieza plástica lateral."
+    },
+    {
+      "q": "¿Puedo lubricar los rodillos de la base si hacen ruido al girar?",
+      "a": "No uses aceites líquidos ni sprays multiusos tipo WD-40 porque atrapan el polvo de arena formando una pasta abrasiva. Basta con limpiar los rodillos en seco con un paño y aspirar los ejes."
+    }
+  ],
+  "related": [
+    "/resenas-areneros/petkit-pura-max-2/",
+    "/configuracion-y-problemas/error-tapa-o-cilindro-no-instalado-sensor-magnetico/",
+    "/configuracion-y-problemas/tambor-del-arenero-detenido-a-mitad-de-giro-que-hacer/",
+    "/mejores-areneros/mejores-kits-limpieza-sensores-arenero/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/petkit-pura-max-2-error-cilindro-bloqueado.webp"
+}

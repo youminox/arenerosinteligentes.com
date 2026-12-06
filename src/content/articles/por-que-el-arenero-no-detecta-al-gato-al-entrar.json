@@ -1,0 +1,134 @@
+{
+  "slug": "por-que-el-arenero-no-detecta-al-gato-al-entrar",
+  "pillar": "configuracion-y-problemas",
+  "path": "/configuracion-y-problemas/por-que-el-arenero-no-detecta-al-gato-al-entrar/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "arenero inteligente no detecta al gato",
+  "title": "Por Qué el Arenero Inteligente No Detecta Cuando Entra tu Gato (4 Causas)",
+  "seoTitle": "Por Qué el Arenero Inteligente No Detecta Cuando Entra tu Gato (4 Causas) | arenerosinteligentes.com",
+  "metaDescription": "Descubre por qué tu arenero inteligente no detecta al gato al entrar: peso mínimo en gatitos, pelaje negro en sensores IR, báscula sin tarar y modo noche.",
+  "excerpt": "Análisis de las 4 razones técnicas por las que un arenero automático ignora la visita del gato y no dispara el ciclo de limpieza tras su salida.",
+  "quickAnswer": "Si tu **arenero inteligente no detecta al gato al entrar**, suele deberse a una de estas **4 causas**: el peso del animal está por debajo del **umbral mínimo de seguridad** (**1,0 a 1,5 kg**), el **sensor óptico** está sucio o le cuesta leer **pelaje negro mate**, las **células de carga** están mal calibradas o apoyadas sobre superficie blanda, o el equipo está dentro del **Modo No Molestar** nocturno.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Eye-level 35mm editorial documentary photograph: a slender black domestic cat stepping gracefully into the circular entrance of a white smart automatic litter box, subtle soft blue indicator light on the upper entry sensor bezel, warm modern home hallway. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Gato negro esbelto entrando en un arenero automático con sensor láser superior iluminado"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Que el gato use el arenero y pasados diez minutos el tambor siga inmóvil sin haber recogido nada es un síntoma que conviene diagnosticar cuanto antes, no solo por higiene sino por seguridad. Si la máquina no sabe que el gato ha entrado, tampoco sabrá si sigue dentro en caso de que lances una limpieza manual desde la aplicación."
+    },
+    {
+      "type": "h2",
+      "text": "Las 4 causas principales de fallo de detección al entrar"
+    },
+    {
+      "type": "table",
+      "caption": "Causas por las que el arenero ignora la visita del gato y cómo comprobar cada una",
+      "headers": [
+        "Causa técnica",
+        "Gatos más afectados",
+        "Prueba rápida de verificación"
+      ],
+      "rows": [
+        [
+          "1. Peso por debajo del umbral (1,0 - 1,5 kg)",
+          "Gatitos menores de 4-5 meses o gatos muy livianos",
+          "Revisa si la app bloquea el ciclo automático en modo Gatito"
+        ],
+        [
+          "2. Pelaje negro o lente óptica sucia (IR)",
+          "Gatos negros, humo oscuro o polvo acumulado en el arco",
+          "Pasa la mano lentamente por el arco de entrada y mira si el LED cambia"
+        ],
+        [
+          "3. Báscula descalibrada o suelo blando",
+          "Cualquier gato sobre alfombra, tarima floja o sin hacer tara",
+          "Pulsa Reset/Tara con el tambor quieto y comprueba si marca 0"
+        ],
+        [
+          "4. Modo No Molestar / Pausa de horario",
+          "Visitas nocturnas o en franja horaria silenciada",
+          "Comprueba en la app si el ciclo queda retenido hasta la mañana"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "1. Umbral de peso mínimo: la protección para gatitos"
+    },
+    {
+      "type": "p",
+      "text": "Por normativa de seguridad, la mayoría de fabricantes bloquea el disparo automático si el incremento de peso es inferior a **1 kg o 1,5 kg** (dependiendo de la marca). El objetivo es impedir que un cachorro diminuto sea confundido con un puñado de arena o una vibración. Si convives con un cachorro, sigue las pautas de [peso mínimo para gatitos y uso en modo manual](/adaptacion-y-comportamiento/peso-minimo-gatitos-arenero-automatico-modo-manual/) hasta que supere los 1,8 kg reales."
+    },
+    {
+      "type": "h2",
+      "text": "2. Por qué algunos sensores infrarrojos fallan con gatos negros"
+    },
+    {
+      "type": "p",
+      "text": "En modelos antiguos que dependen únicamente de un emisor y receptor infrarrojo (IR) sin báscula precisa, el pelaje negro mate absorbe gran parte de la luz infrarroja en lugar de reflejarla. En cambio, los equipos modernos con radar milimétrico o [sensores láser ToF (Time-of-Flight) frente a infrarrojos IR](/tecnologia-smart-pet/sensores-laser-tof-time-of-flight-vs-infrarrojos-ir-en-areneros/) miden distancia real o micro-movimiento respiratorio y detectan gatos negros sin problema."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Cuidado con el modo de limpieza manual cuando hay fallo de detección",
+      "text": "Si notas que el sensor de entrada no reacciona cuando pasas la mano, no actives ciclos remotos desde la oficina sin tener confirmación visual (por ejemplo, con una cámara). Limpia primero las lentes del marco con un paño seco de microfibra."
+    },
+    {
+      "type": "h2",
+      "text": "3. Báscula sin tarar o apoyada sobre superficie blanda"
+    },
+    {
+      "type": "p",
+      "text": "Si añadiste arena nueva y olvidaste pulsar el botón de calibración o **Tara (Zero)**, o si el arenero está apoyado sobre una alfombrilla mullida, las células de carga pueden quedar saturadas o amortiguar la entrada de un gato ligero de 3 kg. Ejecuta el proceso de [cómo calibrar la báscula y el sensor de peso del arenero](/configuracion-y-problemas/como-calibrar-bascula-sensor-peso-arenero/) y asegúrate de que las cuatro patas pisen suelo firme y nivelado."
+    },
+    {
+      "type": "h2",
+      "text": "4. Retraso intencionado: tiempo de espera y modo nocturno"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**El gato entró pero no estuvo el tiempo mínimo:** Algunos firmwares exigen que el gato permanezca al menos **10 a 15 segundos** dentro para considerar que hubo visita real y no una simple inspección.",
+        "**Temporizador largo:** Si configuraste una espera de 15 o 20 minutos para que aglomere bien, el equipo sí lo detectó pero está esperando la cuenta atrás.",
+        "**Modo Noche activo:** Durante la franja nocturna el arenero registra la entrada en silencio y pospone el giro hasta la hora de despertar."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Si tu suelo tiene baldosas irregulares que alteran el pesaje, revisa también cómo [nivelar y calibrar el arenero en suelos irregulares](/configuracion-y-problemas/calibrar-arenero-inteligente-en-suelos-irregulares/) o por qué se producen [notificaciones falsas de peso cuando el gato se apoya fuera](/configuracion-y-problemas/notificaciones-falsas-de-peso-por-gato-apoyado-fuera/)."
+    },
+    {
+      "type": "cta",
+      "text": "¿Buscas un arenero con doble detección de seguridad (báscula de precisión + radar mmWave o láser ToF) ideal para gatos ligeros o de pelaje negro? Consulta los modelos destacados en nuestras tarjetas de Amazon."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué la app registra la visita en el historial pero el tambor no gira después?",
+      "a": "Puede deberse a que tienes activado el Modo Gatito (solo registra, no gira automáticamente), el Modo No Molestar en esa franja horaria, o que el cajón de residuos figura como lleno al 100 % bloqueando nuevas limpiezas."
+    },
+    {
+      "q": "¿Afecta el pelo largo o una cola esponjosa a los sensores de entrada?",
+      "a": "Al contrario: el pelo largo suele reflejar más señal en los sensores ópticos. El problema de falta de detección se da casi siempre con gatos muy ligeros, entradas ultrarrápidas de menos de 5 segundos o lentes cubiertas de polvo."
+    },
+    {
+      "q": "¿Cómo sé si el sensor láser o radar de mi arenero sigue funcionando?",
+      "a": "Inicia un ciclo manual vacío desde el botón del equipo y, cuando el tambor empiece a girar, introduce tu mano o un cartón por la entrada sin tocar nada: el tambor debe detenerse en menos de 1 segundo. Si no se para, desenchufa y contacta con soporte."
+    }
+  ],
+  "related": [
+    "/adaptacion-y-comportamiento/peso-minimo-gatitos-arenero-automatico-modo-manual/",
+    "/tecnologia-smart-pet/sensores-laser-tof-time-of-flight-vs-infrarrojos-ir-en-areneros/",
+    "/configuracion-y-problemas/como-calibrar-bascula-sensor-peso-arenero/",
+    "/configuracion-y-problemas/notificaciones-falsas-de-peso-por-gato-apoyado-fuera/",
+    "/configuracion-y-problemas/calibrar-arenero-inteligente-en-suelos-irregulares/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/por-que-el-arenero-no-detecta-al-gato-al-entrar.webp"
+}

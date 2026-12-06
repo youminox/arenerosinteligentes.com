@@ -1,0 +1,129 @@
+{
+  "slug": "catlink-scooper-error-radar-y-desconexion",
+  "pillar": "configuracion-y-problemas",
+  "path": "/configuracion-y-problemas/catlink-scooper-error-radar-y-desconexion/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "Catlink Scooper error radar y wifi",
+  "title": "Catlink Scooper Pro y BayMax: Solución a errores de radar, peso y WiFi",
+  "seoTitle": "Catlink Scooper Pro y BayMax: Solución a errores de radar, peso y WiFi | arenerosinteligentes.com",
+  "metaDescription": "Catlink Scooper error radar y WiFi: soluciona falsas detecciones del radar de microondas, desconexiones en la App CATLINK y fallos de lectura de peso.",
+  "excerpt": "Los modelos CATLINK utilizan radar de microondas muy sensible que puede detectar movimiento tras una pared fina o sufrir cortes en redes WiFi mixtas. Te enseñamos a ajustarlo.",
+  "quickAnswer": "Para solucionar **Catlink Scooper error radar y wifi** en modelos **Scooper Pro Ultra** y **BayMax**: si el radar se pausa sin haber gato, **aleja la máquina 10–15 cm de electrodomésticos, tuberías o cortinas en movimiento** y limpia el panel frontal; si se desconecta de la **App CATLINK**, fuerza una **red WiFi dedicada de 2.4 GHz con seguridad WPA2** (sin Band Steering 5 GHz); y si falla el peso, ejecuta una **puesta a cero** desde la App tras rellenar arena.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: front panel of a sleek white CATLINK automatic cat litter box positioned on a clean light tile floor next to a smartphone resting on a wooden stool showing a clean app interface screen. Bright natural indoor light, realistic textures, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Panel frontal de un arenero Catlink junto a un smartphone mostrando la pantalla de calibración de la aplicación"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Tanto el [CATLINK Scooper Pro Ultra](/resenas-areneros/catlink-scooper-pro-ultra/) como el [CATLINK BayMax compacto](/resenas-areneros/catlink-baymax-compacto/) confían en un sistema combinado de **radar de microondas** y **sensores gravitacionales de peso** para identificar a cada gato en hogares multigato. Aunque el radar es mucho más inmune al polvo que los sensores ópticos antiguos, su propia naturaleza electromagnética lo hace sensible a vibraciones cercanas, paredes de pladur con personas pasando al otro lado o interferencias de red WiFi."
+    },
+    {
+      "type": "h2",
+      "text": "Diagnóstico de fallos de radar, báscula y conectividad en CATLINK"
+    },
+    {
+      "type": "table",
+      "caption": "Guía de resolución de errores en CATLINK Scooper Pro, Young y BayMax",
+      "headers": [
+        "Problema en App CATLINK",
+        "Causa raíz más habitual",
+        "Solución técnica paso a paso"
+      ],
+      "rows": [
+        [
+          "Radar activado / Pausa sin gato",
+          "Cortina moviéndose, ventilador, robot aspirador o paso tras tabique fino",
+          "Gira ligeramente la boca del arenero y separa 15 cm de la pared"
+        ],
+        [
+          "Desconexión WiFi frecuente (Offline)",
+          "Router con red unificada 2.4/5 GHz o encriptación WPA3",
+          "Separa SSID 2.4 GHz, usa WPA2-PSK y desactiva IPv6 si da fallo"
+        ],
+        [
+          "Peso incorrecto / No identifica gato",
+          "Suelo blando, escalón tocando la base o falta de tara",
+          "Separa el escalón 2 cm y pulsa 'Calibrar peso' en la App"
+        ],
+        [
+          "Error de cubierta superior o globo",
+          "Tapa superior mal asentada o pelo en contactos traseros",
+          "Levanta la cubierta, limpia pines de contacto y encaja con firmeza"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo estabilizar el WiFi en la App CATLINK"
+    },
+    {
+      "type": "p",
+      "text": "Los módulos WiFi de CATLINK operan exclusivamente en la banda de **2.4 GHz**. Si tu router combina 2.4 y 5 GHz bajo el mismo nombre de red, el arenero suele perder la conexión cada vez que el router renueva canales. Sigue las pautas detalladas en [por qué el arenero inteligente no se conecta al WiFi 2.4 GHz](/configuracion-y-problemas/por-que-el-arenero-inteligente-no-se-conecta-al-wifi-2-4-ghz/) para asignar una red exclusiva de 2.4 GHz y fija un canal estable (1, 6 u 11)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Despeja el campo del radar frontal",
+          "text": "Asegúrate de que no haya cortinas largas, puertas abatibles, ventiladores ni el muelle de carga del robot aspirador a menos de 80 cm frente a la entrada del CATLINK."
+        },
+        {
+          "name": "Revincula en red 2.4 GHz pura",
+          "text": "Mantén pulsado el botón de WiFi/enlace del panel hasta oír los pitidos de emparejamiento, conecta tu móvil temporalmente a la red 2.4 GHz y completa el alta con Bluetooth y Ubicación activos."
+        },
+        {
+          "name": "Ejecuta puesta a cero de báscula",
+          "text": "Con el globo limpio de gatos y apoyado en baldosa o tarima firme, abre Ajustes del dispositivo en la App CATLINK y ejecuta la calibración de peso."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Precaución con la cubierta superior en modelos Pro",
+      "text": "Si desmontas la tapa superior para limpiar el globo, revisa que los contactos metálicos traseros estén completamente secos antes de volver a cerrarla. Un poco de humedad residual ahí provoca avisos continuos de tapa abierta o errores de radar."
+    },
+    {
+      "type": "h2",
+      "text": "Consejos para mantener la precisión multigato"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Registra el peso exacto de cada gato** en la App; si dos gatos pesan casi igual (diferencia menor a **300 g**), la cámara IA del Pro Ultra o el historial horario te ayudarán a distinguirlos.",
+        "**Evita colocar objetos sobre el techo del BayMax o Scooper**: además de alterar la tara, algunos objetos metálicos reflejan la señal del radar."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Consulta en Amazon los filtros de carbón activado compatibles y bolsas reforzadas para tu CATLINK Scooper Pro o BayMax."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿El radar de microondas del Catlink puede atravesar una pared y detectar cuando paso por el pasillo?",
+      "a": "En paredes muy finas de pladur o madera sí puede ocurrir si el arenero está pegado a la pared. Separar la máquina 10-15 cm o girarla 45 grados suele eliminar por completo esas falsas detecciones."
+    },
+    {
+      "q": "¿Si el Catlink se desconecta del WiFi deja de limpiar automáticamente?",
+      "a": "No. La limpieza automática por sensores de peso y radar sigue funcionando de forma local aunque se caiga Internet; únicamente dejarás de recibir notificaciones en el móvil hasta que recupere la señal."
+    },
+    {
+      "q": "¿Por qué la App CATLINK tarda en mostrar la gráfica de peso tras una actualización?",
+      "a": "Tras actualizar firmware conviene desenchufar el arenero 30 segundos, volver a enchufarlo y esperar a que realice su ciclo de comprobación inicial para que sincronice los datos con el servidor."
+    }
+  ],
+  "related": [
+    "/resenas-areneros/catlink-scooper-pro-ultra/",
+    "/resenas-areneros/catlink-baymax-compacto/",
+    "/configuracion-y-problemas/por-que-el-arenero-inteligente-no-se-conecta-al-wifi-2-4-ghz/",
+    "/mejores-areneros/mejores-filtros-carbon-activado-universales/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/catlink-scooper-error-radar-y-desconexion.webp"
+}

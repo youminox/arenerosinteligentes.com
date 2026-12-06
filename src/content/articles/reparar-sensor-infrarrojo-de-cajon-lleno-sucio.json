@@ -1,0 +1,130 @@
+{
+  "slug": "reparar-sensor-infrarrojo-de-cajon-lleno-sucio",
+  "pillar": "repuestos-y-reparacion-diy",
+  "path": "/repuestos-y-reparacion-diy/reparar-sensor-infrarrojo-de-cajon-lleno-sucio/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "sensor infrarrojo cajon lleno dañado",
+  "title": "Cómo Diagnosticar el Sensor Infrarrojo de Cajón Lleno Antes de Comprar Repuesto",
+  "seoTitle": "Cómo Diagnosticar el Sensor Infrarrojo de Cajón Lleno Antes de Comprar Repuesto | arenerosinteligentes.com",
+  "metaDescription": "¿Sensor infrarrojo de cajón lleno dañado? Aprende a diferenciar un diodo IR tapado por polvo de bentonita de una avería real usando la cámara del móvil.",
+  "excerpt": "Método práctico para verificar con la cámara de un smartphone si los emisores infrarrojos del cajón de residuos siguen vivos antes de desmontar ni pedir repuestos.",
+  "quickAnswer": "Antes de dar por hecho que tienes un **sensor infrarrojo de cajón lleno dañado**, limpia los dos pequeños ojos ópticos con un paño de microfibra seco y haz la **prueba de la cámara del móvil**: apunta con la cámara trasera (o delantera sin filtro IR) hacia el emisor dentro del hueco del cajón con el equipo encendido. Si ves un **punto violeta/rosado brillante**, el diodo IR funciona perfectamente y la falsa alarma se debía a **polvo de bentonita** o a una bolsa mal colocada.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Eye-level 35mm macro documentary photograph: spotless clean interior cavity of a smart cat litter waste drawer slot showing the two tiny dark glossy optical infrared sensor windows mounted cleanly on the side walls. Crisp studio lighting. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Interior limpio del compartimento del cajón señalando los dos pequeños ojos ópticos laterales"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Una de las alertas más frustrantes en cualquier arenero autolimpiable es vaciar el cajón, poner una bolsa impecable y ver que la pantalla sigue parpadeando en rojo bloqueando el ciclo automático. Muchos usuarios buscan de inmediato un **sensor infrarrojo de cajón lleno dañado** para reemplazar la placa, cuando en nueve de cada diez ocasiones el emisor óptico está intacto pero cegado por una película invisible de polvo."
+    },
+    {
+      "type": "h2",
+      "text": "Cómo funciona la barrera óptica del cajón y qué la engaña"
+    },
+    {
+      "type": "p",
+      "text": "Los modelos con detección de llenado usan o bien un par de diodos frente a frente (emisor y receptor infrarrojo a ambos lados del hueco) o un módulo **ToF / láser** superior apuntando hacia el fondo (como en **Litter-Robot 4**). Cualquier obstáculo que corte o refleje ese haz invisible —como una bolsa arrugada o una nube de arcilla— provoca el clásico [error de cajón de residuos lleno cuando está vacío](/configuracion-y-problemas/error-cajon-de-residuos-lleno-cuando-esta-vacio/). Por eso insistimos tanto en evitar el [peligro del polvo de arena en sensores láser e infrarrojos](/arenas-y-consumibles/peligro-polvo-arena-en-sensores-laser-infrarrojos/)."
+    },
+    {
+      "type": "table",
+      "caption": "Diagnóstico paso a paso del sensor de llenado del cajón",
+      "headers": [
+        "Prueba",
+        "Resultado observado",
+        "Diagnóstico real"
+      ],
+      "rows": [
+        [
+          "Prueba sin bolsa puesta en el cajón",
+          "El error desaparece y marca 0 %",
+          "Sensor sano; tu bolsa tapaba o reflejaba el haz"
+        ],
+        [
+          "Limpieza suave con bastoncillo seco",
+          "Vuelve a medir correctamente",
+          "Polvo fino de bentonita cubría la lente acrílica"
+        ],
+        [
+          "Prueba con cámara de smartphone",
+          "Se ve luz violeta tenue en el emisor",
+          "Diodo emisor vivo; revisar limpieza o cable del receptor"
+        ],
+        [
+          "Cámara no muestra luz + limpieza hecha",
+          "Oscuridad total en el emisor",
+          "Diodo emisor quemado o cable desconectado en placa"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "El truco de la cámara del móvil y limpieza sin rayaduras"
+    },
+    {
+      "type": "p",
+      "text": "El ojo humano no ve la luz infrarroja de **850-940 nm**, pero los sensores CMOS de la mayoría de cámaras de teléfonos (especialmente la cámara frontal selfie, que suele llevar un filtro IR menos restrictivo) la captan como un destello violeta o blanco rosado. Antes de tocar nada, limpia las ventanas siguiendo nuestra guía de [cómo limpiar las lentes de los sensores sin rayarlas](/limpieza-y-olores/como-limpiar-las-lentes-de-los-sensores-sin-rayarlas/): nunca uses papel de cocina áspero ni disolventes agresivos sobre el metacrilato óptico."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Saca el cajón y limpia las dos ventanillas ópticas",
+          "text": "Pasa una pera de aire o bastoncillo seco de microfibra por ambos lados del compartimento (o por el techo en modelos ToF)."
+        },
+        {
+          "name": "Haz una prueba sin bolsa durante un ciclo",
+          "text": "Introduce el cajón completamente vacío sin plástico y pulsa Reset. Si el aviso desaparece, el culpable era el borde de la bolsa."
+        },
+        {
+          "name": "Verifica el haz con la cámara del teléfono",
+          "text": "Abre la app de cámara, apunta al pequeño LED oscuro lateral y pulsa Reset para forzar la lectura. Si brilla en violeta, el emisor funciona."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Por qué las bolsas negras o muy brillantes dan falsos llenos",
+      "text": "En sensores de reflexión superior (ToF), una bolsa blanca muy brillante o con pliegues altos refleja el láser demasiado pronto; en sensores de barrera lateral, una bolsa opaca con borde subido bloquea el paso del haz. Usa siempre bolsas tensadas por debajo del borde."
+    },
+    {
+      "type": "h2",
+      "text": "Mantenimiento preventivo para evitar falsos llenos"
+    },
+    {
+      "type": "p",
+      "text": "Pasa un paño de microfibra seco por las ventanillas del cajón cada vez que cambies la bolsa semanal. Este gesto de cinco segundos evita la acumulación electrostática de polvo de arcilla sobre los diodos."
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas kits de limpieza óptica seguros para sensores o bolsas transparentes de borde bajo que no bloqueen el infrarrojo? Revisa las opciones recomendadas en las tarjetas de Amazon integradas en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿El sol directo entrando por la ventana puede afectar al sensor infrarrojo del cajón?",
+      "a": "Sí. Si el arenero está frente a una ventana por donde entra luz solar directa hacia el cajón o la boca del tambor, la radiación infrarroja del sol puede saturar el receptor y dar lecturas erróneas."
+    },
+    {
+      "q": "¿Se puede desactivar el sensor de cajón lleno en la app si se estropea de verdad?",
+      "a": "Algunos modelos permiten ignorar el aviso o cambiar a modo temporizado, pero en la mayoría de firmwares un sensor de cajón bloqueado impide el giro automático para evitar desbordamientos."
+    },
+    {
+      "q": "¿Es difícil cambiar el módulo del sensor infrarrojo si realmente está muerto?",
+      "a": "No. Suelen venir en pequeñas plaquitas independientes atornilladas al lateral interno con un cable de 2 o 3 pines conectado a la placa principal."
+    }
+  ],
+  "related": [
+    "/configuracion-y-problemas/error-cajon-de-residuos-lleno-cuando-esta-vacio/",
+    "/limpieza-y-olores/como-limpiar-las-lentes-de-los-sensores-sin-rayarlas/",
+    "/arenas-y-consumibles/peligro-polvo-arena-en-sensores-laser-infrarrojos/",
+    "/repuestos-y-reparacion-diy/como-limpiar-contactos-metalicos-oxidados-por-orina/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/reparar-sensor-infrarrojo-de-cajon-lleno-sucio.webp"
+}

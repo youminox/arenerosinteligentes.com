@@ -1,0 +1,123 @@
+{
+  "slug": "relacion-perdida-apetito-y-descenso-de-visitas-arenero",
+  "pillar": "salud-e-higiene-felina",
+  "path": "/salud-e-higiene-felina/relacion-perdida-apetito-y-descenso-de-visitas-arenero/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "gato come menos y va menos al arenero",
+  "title": "Cuando tu Gato Come Menos y Reduce Visitas al Arenero: Señal de Alerta Combinada",
+  "seoTitle": "Cuando tu Gato Come Menos y Reduce Visitas al Arenero: Señal de Alerta Combinada | arenerosinteligentes.com",
+  "metaDescription": "Si tu gato come menos y va menos al arenero inteligente, aprende a cruzar datos del comedero WiFi, la fuente y la báscula para detectar alertas tempranas.",
+  "excerpt": "La caída simultánea de la ingesta en el comedero y de las visitas en el arenero rara vez es casual. Descubre cómo interpretar esta señal combinada en tu ecosistema Smart Pet.",
+  "quickAnswer": "Cuando un **gato come menos y va menos al arenero** durante más de **24 a 48 horas**, existe una señal clínica combinada de **malestar sistémico, dolor, náuseas o deshidratación**. Cruzar el registro de gramos comidos en el comedero WiFi con la caída de visitas y de peso en la App del arenero permite detectar el problema antes de que aparezca **lipidosis hepática** o una crisis grave.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Photorealistic interior photo of a connected Smart Pet home corner featuring a sleek automatic feeder, a stainless steel water fountain, and a clean white smart litter box arranged neatly with proper spacing in a bright modern apartment, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Estación Smart Pet conectada con comedero, fuente de agua y arenero inteligente en el hogar"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "En medicina felina, un gato que deja de comer más de **48 horas** corre un riesgo serio de desarrollar **lipidosis hepática** (hígado graso), especialmente si tiene sobrepeso. Cuando además notas que tu **gato come menos y va menos al arenero**, los datos combinados confirman que no se trata de un simple capricho con el sabor del pienso: la reducción de entradas refleja menor volumen urinario, menor tránsito intestinal o falta de energía para levantarse."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué cruzar comedero, fuente y arenero multiplica la detección precoz"
+    },
+    {
+      "type": "p",
+      "text": "Un dispositivo aislado solo cuenta la mitad de la historia. Si el comedero automático registra que quedaron **35 gramos intactos** en el plato y, al abrir el historial del robot, ves que el gato pasó de **4 visitas diarias a 1 sola** y bajó **80 gramos** en dos días, tienes una fotografía clínica completa. Puedes ver cómo unificar estas métricas en una sola interfaz en nuestra guía sobre [ecosistema Smart Pet: sincronizar arenero, comedero y fuente en una app](/tecnologia-smart-pet/ecosistema-smart-pet-sincronizar-arenero-comedero-y-fuente-en-una-app/)."
+    },
+    {
+      "type": "table",
+      "caption": "Interpretación rápida de la caída combinada entre comedero y arenero inteligente",
+      "headers": [
+        "Combinación observada en Apps",
+        "Posibles causas frecuentes",
+        "Ventana máxima de espera",
+        "Qué revisar de inmediato"
+      ],
+      "rows": [
+        [
+          "Come menos + 0-1 visitas al arenero",
+          "Dolor agudo, fiebre, obstrucción o náuseas",
+          "Máximo 24 horas (urgente si no orina)",
+          "Comprobar si hay grumos nuevos en el cajón"
+        ],
+        [
+          "Come menos + entra muchas veces sin éxito",
+          "Estreñimiento severo o cistitis/obstrucción",
+          "Urgencias el mismo día",
+          "Palpar postura encorvada o maullido al entrar"
+        ],
+        [
+          "Come menos + descenso gradual de peso",
+          "Enfermedad dental, renal o digestiva crónica",
+          "Cita veterinaria en 24-48 horas",
+          "Revisar curva semanal en [control de peso felino](/salud-e-higiene-felina/control-de-peso-felino-como-detectar-perdida-de-peso-silenciosa/)"
+        ],
+        [
+          "Rechaza pienso pero bebe mucho + orina mucho",
+          "Descompensación renal o diabética",
+          "Cita veterinaria prioritaria",
+          "Anotar ml bebidos y tamaño de grumos"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cuándo pasa de observación a urgencia veterinaria"
+    },
+    {
+      "type": "p",
+      "text": "Si la caída de visitas al arenero se acompaña de intentos improductivos, vómitos o ausencia total de orina durante más de 24 horas, no esperes a ver si mejora al día siguiente. Repasa de inmediato nuestra [guía de signos de emergencia urinaria felina para saber cuándo ir a urgencias](/salud-e-higiene-felina/guia-de-signos-de-emergencia-urinaria-felina-cuando-ir-a-urgencias/) y ten la báscula calibrada para aportar el dato exacto en clínica."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Aviso veterinario obligatorio",
+      "text": "Esta información **no sustituye el diagnóstico ni la consulta con un médico veterinario colegiado**. Un gato que deja de comer y reduce sus visitas al arenero durante más de 24-48 horas requiere exploración física, analítica sanguínea y valoración veterinaria presencial sin demora."
+    },
+    {
+      "type": "h2",
+      "text": "Qué datos llevar apuntados a la consulta"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Gramos diarios ingeridos** en los últimos 5 días (desde el historial del comedero).",
+        "**Número de micciones y defecaciones** de las últimas 48 horas en el arenero inteligente.",
+        "**Variación de peso en gramos** registrada por la báscula del robot."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Quieres construir un ecosistema conectado con comedero, fuente y arenero bajo la misma aplicación para vigilar la salud diaria de tu gato? Descubre nuestras guías de integración."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuántos días puede estar un gato comiendo muy poco antes de ser peligroso?",
+      "a": "Más de 24 a 48 horas de anorexia o hiporexia marcada ya suponen un riesgo real en gatos, especialmente riesgo de lipidosis hepática. No conviene esperar más de ese plazo para consultar al veterinario."
+    },
+    {
+      "q": "¿El calor del verano puede hacer que coma menos y vaya menos al arenero?",
+      "a": "El calor puede reducir ligeramente el apetito diurno, pero el gato suele compensarlo por la noche y mantiene sus micciones normales si bebe agua fresca. Una bajada clara en ambos indicadores no debe atribuirse solo al calor."
+    },
+    {
+      "q": "¿Cómo sé si va menos al arenero porque está enfermo o porque se asustó del robot?",
+      "a": "Si el motivo es miedo al robot, seguirá comiendo con normalidad y probablemente buscará otro sitio de la casa (alfombra, bañera, sofá) para hacer sus necesidades."
+    }
+  ],
+  "related": [
+    "/tecnologia-smart-pet/ecosistema-smart-pet-sincronizar-arenero-comedero-y-fuente-en-una-app/",
+    "/salud-e-higiene-felina/guia-de-signos-de-emergencia-urinaria-felina-cuando-ir-a-urgencias/",
+    "/salud-e-higiene-felina/control-de-peso-felino-como-detectar-perdida-de-peso-silenciosa/",
+    "/salud-e-higiene-felina/hipertiroidismo-felino-peso-y-deposiciones-en-app/",
+    "/salud-e-higiene-felina/monitoreo-postoperatorio-del-gato-en-el-arenero/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/relacion-perdida-apetito-y-descenso-de-visitas-arenero.webp"
+}

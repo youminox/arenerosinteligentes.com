@@ -1,0 +1,117 @@
+{
+  "slug": "engranaje-central-desgastado-causas-y-prevencion",
+  "pillar": "repuestos-y-reparacion-diy",
+  "path": "/repuestos-y-reparacion-diy/engranaje-central-desgastado-causas-y-prevencion/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "desgaste engranaje central arenero automatico",
+  "title": "Desgaste del Piñón Central del Arenero: Causas por Exceso de Peso y Cómo Prevenirlo",
+  "seoTitle": "Desgaste del Piñón Central del Arenero: Causas por Exceso de Peso y Cómo Prevenirlo | arenerosinteligentes.com",
+  "metaDescription": "Descubre las causas del desgaste del engranaje central en areneros automáticos: exceso de arena pesada, polvo mineral y cómo prevenir dientes rotos.",
+  "excerpt": "Análisis mecánico del piñón motriz y la corona dentada del tambor: por qué se redondean los dientes de nailon, síntomas de salto de paso y prevención con arenas ligeras.",
+  "quickAnswer": "El **desgaste del engranaje central de un arenero automático** se produce casi siempre por tres causas evitables: superar la **línea MAX con arena mineral pesada**, dejar caer **polvo de bentonita sobre la corona dentada** sin limpiarla y forzar el tambor con la mano cuando está engranado. Respetar el nivel óptimo de carga, usar arenas ligeras (como **tofu o mezcla fina**) y aspirar los dientes cada mes evita tener que sustituir el piñón.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Eye-level 35mm macro documentary photograph: clean white engineering plastic spur gear pinion mounted on a motor shaft inside a smart pet litter box base, inspected under bright natural light showing intact sharp gear teeth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Piñón dentado blanco de plástico técnico limpio inspeccionado con luz natural"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Todo el peso de la arena limpia, los grumos húmedos y el cilindro recae sobre un pequeño **piñón dentado** de plástico técnico (normalmente POM o nailon reforzado) que engrana con la corona exterior del tambor. Cuando notas que el tambor da un pequeño salto con un «clack» fuerte al empezar a girar o patina en vacío, estás ante un **desgaste del engranaje central del arenero automático**."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué el exceso de arena destruye los dientes del piñón"
+    },
+    {
+      "type": "p",
+      "text": "Muchos cuidadores llenan el tambor por encima del borde pensando que así tendrán más autonomía. Sin embargo, la bentonita sódica tiene una densidad altísima (alrededor de 0,9-1,0 kg/litro): añadir 2 litros de más supone cargar **2 kilos extra de par torsional** en cada arranque. Como explicamos en [qué pasa si pones demasiada arena por encima de la línea MAX](/arenas-y-consumibles/linea-max-de-llenado-de-arena-que-pasa-si-pones-demasiada/), ese sobreesfuerzo multiplica el desgaste en la cara de empuje de cada diente y dispara el [fallo de sobrecarga del motor (overcurrent)](/configuracion-y-problemas/fallo-de-sobrecarga-del-motor-overcurrent-en-arenero-automatico/)."
+    },
+    {
+      "type": "table",
+      "caption": "Factores de carga y desgaste sobre el piñón motriz según tipo de arena y hábitos",
+      "headers": [
+        "Factor mecánico",
+        "Impacto en el engranaje",
+        "Medida preventiva"
+      ],
+      "rows": [
+        [
+          "Llenado por encima de línea MAX con bentonita",
+          "Sobrecarga de par (+30 % esfuerzo en dientes)",
+          "Mantener nivel exacto entre MIN y MAX"
+        ],
+        [
+          "Granos de arena incrustados entre dientes",
+          "Separación forzada de ejes y desgaste por abrasión",
+          "Cepillar y aspirar corona y piñón cada 30 días"
+        ],
+        [
+          "Empujar o girar el tambor a mano estando montado",
+          "Cizallamiento brusco de los dientes del piñón",
+          "Levantar siempre el tambor verticalmente para sacarlo"
+        ],
+        [
+          "Cambiar a arena ligera de tofu o mixta",
+          "Reduce peso total móvil en un 40-50 %",
+          "Ideal en modelos con piñón pequeño"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo inspeccionar y limpiar la corona sin dañarla"
+    },
+    {
+      "type": "p",
+      "text": "Una vez al mes, al retirar el tambor para vaciar o lavar, dedica dos minutos a revisar el engranaje de la base siguiendo las indicaciones de [cómo limpiar los engranajes y rodillos de apoyo del tambor](/limpieza-y-olores/como-limpiar-los-engranajes-y-rodillos-de-apoyo-del-tambor/). Busca dientes afilados como aletas de tiburón, grietas en la base del piñón o virutas blancas de plástico acumuladas debajo."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Nunca gires el tambor a mano mientras esté apoyado en el piñón",
+      "text": "La caja reductora del motor tiene una relación de transmisión altísima (más de 100:1), lo que significa que el motor está bloqueado mecánicamente desde fuera. Si intentas girar el globo con tus manos para alinearlo, toda la fuerza irá contra dos dientes del piñón de plástico y puedes partirlos en un segundo."
+    },
+    {
+      "type": "h2",
+      "text": "Qué hacer si el piñón ya tiene dientes gastados"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Sustituye el piñón cuanto antes:** Un piñón de repuesto cuesta entre 8 € y 15 €; seguir usándolo así acabará redondeando también la corona fija del tambor, que es mucho más cara.",
+        "**Comprueba el tornillo prisionero o pasador:** En algunos modelos (como Litter-Robot), el piñón no está roto, sino que se ha aflojado el tornillo que lo fija al eje metálico D del motor.",
+        "**Reduce peso de trabajo:** Tras montar el piñón nuevo, cambia a una arena aglomerante ligera o mantén el nivel justo en la marca media."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Buscas arenas ligeras de tofu que cuiden el motor de tu equipo o piñones de repuesto compatibles? Consulta las opciones disponibles en las tarjetas de Amazon integradas en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Es mejor comprar un piñón de repuesto metálico (latón o acero) si existe para mi modelo?",
+      "a": "Solo si la corona del tambor también fuera metálica. Si pones un piñón de acero duro contra una corona de plástico ABS, el metal actuará como una fresadora y destrozará los dientes del tambor en pocos meses."
+    },
+    {
+      "q": "¿Hay que echar grasa en el piñón central para que no se desgaste?",
+      "a": "No. En la zona expuesta al polvo de arena, la grasa retiene granos minerales y acelera el desgaste. Debe trabajar completamente limpio y seco."
+    },
+    {
+      "q": "¿Por qué hace un ruido fuerte al encajar el tambor tras limpiarlo?",
+      "a": "Asegúrate de colocar el tambor en su posición horizontal exacta (Home) al bajarlo sobre la base para que los dientes de la corona entren suavemente entre los dientes del piñón."
+    }
+  ],
+  "related": [
+    "/arenas-y-consumibles/linea-max-de-llenado-de-arena-que-pasa-si-pones-demasiada/",
+    "/configuracion-y-problemas/fallo-de-sobrecarga-del-motor-overcurrent-en-arenero-automatico/",
+    "/limpieza-y-olores/como-limpiar-los-engranajes-y-rodillos-de-apoyo-del-tambor/",
+    "/repuestos-y-reparacion-diy/como-cambiar-motor-paso-a-paso-arenero-inteligente/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/engranaje-central-desgastado-causas-y-prevencion.webp"
+}

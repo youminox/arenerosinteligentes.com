@@ -1,0 +1,131 @@
+{
+  "slug": "limpiar-sensor-laser-superior-sin-rayar-acrilico",
+  "pillar": "limpieza-y-olores",
+  "path": "/limpieza-y-olores/limpiar-sensor-laser-superior-sin-rayar-acrilico/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "limpiar ventana laser sensor arenero",
+  "title": "Cómo Limpiar el Cristal de los Sensores Láser sin Opacar el Policarbonato",
+  "seoTitle": "Cómo Limpiar el Cristal de los Sensores Láser sin Opacar el Policarbonato | arenerosinteligentes.com",
+  "metaDescription": "Aprende a limpiar la ventana láser TOF o infrarroja de tu arenero automático sin rayar ni opacar el acrílico o policarbonato. Qué líquidos evitar.",
+  "excerpt": "Cuidados ópticos para ventanas protectoras de sensores láser TOF e infrarrojos: por qué el alcohol opaca el policarbonato y cómo quitar el polvo abrasivo.",
+  "quickAnswer": "Para **limpiar la ventana láser del sensor del arenero** sin opacar el policarbonato, **sopla primero el polvo abrasivo** con una pera de aire manual y pasa después una **gamuza óptica de microfibra seca** (como la de las gafas) sin apretar. **Nunca uses alcohol isopropílico fuerte, acetona, amoníaco ni papel de cocina**, ya que provocan microfisuras opacas (*crazing*) que ciegan el haz infrarrojo.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Macro studio photograph of a rubber manual air blower gently puffing fine dust away from the dark glossy optical sensor window on top of a white automatic cat litter box, clean indoor lighting, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Pera de aire manual soplando polvo fino de la ventana óptica superior de un arenero"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cuando un robot sanitario se detiene a mitad de ciclo sin que haya ningún gato dentro o marca presencia continua en la app, el problema suele estar en una capa microscópica de polvo o arañazos sobre la visera superior. Saber **limpiar ventana laser sensor arenero** correctamente es vital porque esas mirillas no son de cristal templado, sino de **policarbonato (PC) o acrílico (PMMA)** transparente a la longitud de onda infrarroja."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué un mal limpiador ciega los sensores TOF e infrarrojos"
+    },
+    {
+      "type": "p",
+      "text": "Los sistemas de seguridad modernos —cuya física detallamos en [sensores láser TOF vs infrarrojos IR en areneros](/tecnologia-smart-pet/sensores-laser-tof-time-of-flight-vs-infrarrojos-ir-en-areneros/)— miden rebotes de luz en nanosegundos. Si la ventana protectora se vuelve turbia o se llena de microarañazos circulares, parte del haz láser rebota en el propio plástico antes de salir, haciendo creer al microcontrolador que hay un obstáculo a pocos centímetros."
+    },
+    {
+      "type": "table",
+      "caption": "Compatibilidad química y mecánica sobre ventanas ópticas de acrílico o policarbonato",
+      "headers": [
+        "Producto / Material",
+        "Efecto sobre PC / PMMA",
+        "Impacto en la lectura láser",
+        "Veredicto"
+      ],
+      "rows": [
+        [
+          "Pera de aire + gamuza óptica seca",
+          "Retira granos sin fricción",
+          "Transmisión al 100 %",
+          "Método principal"
+        ],
+        [
+          "Agua destilada (1 gota en gamuza)",
+          "Inocua si se seca al instante",
+          "Elimina huellas grasas",
+          "Seguro si hay suciedad pegada"
+        ],
+        [
+          "Alcohol 70-96° / Limpiacristales",
+          "Microfisuras por estrés (crazing) y opacidad",
+          "Falsos rebotes y paradas en vacío",
+          "Prohibido"
+        ],
+        [
+          "Papel de cocina o servilleta",
+          "Las fibras de celulosa rayan el acrílico",
+          "Dispersión progresiva del haz",
+          "Prohibido"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Protocolo óptico en 3 pasos para limpiar sin rayar"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Sopla antes de tocar",
+          "text": "El polvo de bentonita contiene sílice y minerales más duros que el acrílico. Si pasas un paño directamente encima, arrastrarás esos granos como papel de lija. Usa primero una pera de aire de fotografía."
+        },
+        {
+          "name": "Pasa la gamuza óptica en un solo sentido",
+          "text": "Con una gamuza limpia de microfibra fina (sin pelusa), desliza suavemente sin presionar sobre la mirilla superior y los laterales de la boca."
+        },
+        {
+          "name": "Usa agua destilada solo si hay manchas grasas",
+          "text": "Si un gato tocó la lente con la nariz o patas húmedas, humedece una esquina de la gamuza con agua destilada (nunca chorro directo) y seca de inmediato con la parte seca."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "El fallo silencioso del pelo pegado por estática",
+      "text": "En épocas de muda, un solo pelo fino atravesado sobre la ventana TOF basta para disparar alertas falsas. Revisa nuestro diagnóstico de [error de radar o cortina láser bloqueada por pelo de gato](/configuracion-y-problemas/error-de-radar-o-cortina-laser-bloqueada-por-pelo-de-gato/) y sigue la guía general de [cómo limpiar las lentes de los sensores sin rayarlas](/limpieza-y-olores/como-limpiar-las-lentes-de-los-sensores-sin-rayarlas/)."
+    },
+    {
+      "type": "h2",
+      "text": "Cómo saber si la ventana óptica está realmente limpia"
+    },
+    {
+      "type": "p",
+      "text": "Ilumina la mirilla de lado con la linterna del móvil: si ves reflejos uniformes sin halos lechosos ni pelusas, la transmisión infrarroja está despejada. Tras limpiar, ejecuta un ciclo manual vacío para confirmar que no hay paradas falsas."
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas un kit de gamuzas ópticas sin pelusa y pera de aire para mantener impecables los sensores de seguridad de tu robot? Consulta a nuestro Asesor IA o revisa las opciones en Amazon."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar toallitas húmedas limpiagafas para limpiar el sensor del arenero?",
+      "a": "Solo si especifican en la etiqueta que son 100 % libres de alcohol y aptas para lentes de policarbonato con tratamiento antirreflejo. Muchas toallitas económicas llevan isopropanol, que opaca el acrílico con el tiempo."
+    },
+    {
+      "q": "¿Qué hago si ya rayé u opaqué la ventana del sensor con alcohol?",
+      "a": "Si la opacidad es superficial, algunos kits de pulido suave para plásticos acrílicos (tipo PolyWatch) pueden recuperar parte de la transparencia, pero si tiene grietas internas habrá que pedir el embellecedor o cubierta de repuesto."
+    },
+    {
+      "q": "¿Cada cuánto tiempo hay que soplar la ventana láser?",
+      "a": "Una vez cada 1 o 2 semanas, especialmente justo después de rellenar arena nueva."
+    }
+  ],
+  "related": [
+    "/limpieza-y-olores/como-limpiar-las-lentes-de-los-sensores-sin-rayarlas/",
+    "/tecnologia-smart-pet/sensores-laser-tof-time-of-flight-vs-infrarrojos-ir-en-areneros/",
+    "/configuracion-y-problemas/error-de-radar-o-cortina-laser-bloqueada-por-pelo-de-gato/",
+    "/limpieza-y-olores/como-limpiar-catlink-scooper-pro-y-baymax/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/limpiar-sensor-laser-superior-sin-rayar-acrilico.webp"
+}
