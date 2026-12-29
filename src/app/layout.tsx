@@ -11,6 +11,7 @@ import {
 import ArenerosChatWidget from "@/components/ArenerosChatWidget";
 import SmoothScroll from "@/components/SmoothScroll";
 import { JsonLd } from "@/components/Breadcrumbs";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -102,6 +103,7 @@ export default function RootLayout({
         {children}
         <ArenerosChatWidget />
         <SmoothScroll />
+              <AmazonClickTracker />
       </body>
     </html>
   );
