@@ -40,6 +40,17 @@ export interface ChatAmazonProductCard {
   subtitle: string;
   urlES: string;
   urlUS: string;
+  asin?: string | null;
+  image?: string | null;
+  priceDisplay?: string | null;
+  listPriceDisplay?: string | null;
+  savingsPercentage?: number | null;
+  inStock?: boolean;
+  isOutOfStock?: boolean;
+  availabilityMessage?: string | null;
+  fetchedAt?: string | null;
+  live?: boolean;
+  ctaLabel?: string;
 }
 
 interface ChatMessage {
@@ -476,22 +487,76 @@ export default function ArenerosChatWidget() {
                     <div className="space-y-2 pl-1">
                       {m.recommendedProducts.map((prod) => {
                         const prodUrl = region === "ES" ? prod.urlES : prod.urlUS;
+                        const showLiveES =
+                          region === "ES" && Boolean(prod.priceDisplay);
+                        const ctaText =
+                          region === "ES" && prod.ctaLabel
+                            ? prod.ctaLabel
+                            : `Ver oferta hoy en ${storeName}`;
                         return (
                           <div
                             key={prod.id}
                             className="rounded-2xl border-2 border-amber-400/80 bg-gradient-to-br from-[#fffdf7] to-[#fef5dc] p-3 shadow-sm"
                           >
-                            <div className="flex items-center justify-between gap-2">
-                              <span className="rounded-full bg-amber-400/30 px-2 py-0.5 text-[10px] font-extrabold text-amber-950">
-                                {prod.badge}
-                              </span>
+                            <div className="flex items-start gap-2.5">
+                              {prod.image && (
+                                <div className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-amber-200/80 bg-white p-1.5">
+                                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                                  <img
+                                    src={prod.image}
+                                    alt={prod.title}
+                                    loading="lazy"
+                                    decoding="async"
+                                    onError={(e) => {
+                                      const parent = e.currentTarget.parentElement;
+                                      if (parent) parent.style.display = "none";
+                                    }}
+                                    className="h-full w-full object-contain"
+                                  />
+                                </div>
+                              )}
+                              <div className="min-w-0 flex-1">
+                                <span className="inline-block rounded-full bg-amber-400/30 px-2 py-0.5 text-[10px] font-extrabold text-amber-950">
+                                  {prod.badge}
+                                </span>
+                                <p className="mt-1 font-display text-xs font-extrabold text-slate-900 leading-snug">
+                                  {prod.title}
+                                </p>
+                                {showLiveES && (
+                                  <div className="mt-1 flex flex-wrap items-baseline gap-1.5">
+                                    <span className="font-display text-sm font-extrabold text-slate-950">
+                                      {prod.priceDisplay}
+                                    </span>
+                                    {prod.listPriceDisplay &&
+                                      prod.listPriceDisplay !==
+                                        prod.priceDisplay && (
+                                        <span className="text-[10px] text-slate-400 line-through">
+                                          {prod.listPriceDisplay}
+                                        </span>
+                                      )}
+                                    {typeof prod.savingsPercentage ===
+                                      "number" &&
+                                      prod.savingsPercentage > 0 && (
+                                        <span className="rounded-full bg-emerald-500 px-1.5 py-0.5 text-[9px] font-extrabold text-white">
+                                          -{prod.savingsPercentage}%
+                                        </span>
+                                      )}
+                                  </div>
+                                )}
+                                {region === "ES" && prod.isOutOfStock ? (
+                                  <p className="mt-0.5 text-[10px] font-extrabold text-amber-800">
+                                    ⚠ Temporalmente sin stock
+                                  </p>
+                                ) : region === "ES" && prod.inStock ? (
+                                  <p className="mt-0.5 text-[10px] font-bold text-emerald-700">
+                                    ✓ En stock en Amazon.es
+                                  </p>
+                                ) : null}
+                                <p className="mt-0.5 text-[11px] text-slate-600 line-clamp-2">
+                                  {prod.subtitle}
+                                </p>
+                              </div>
                             </div>
-                            <p className="mt-1 font-display text-xs font-extrabold text-slate-900 leading-snug">
-                              {prod.title}
-                            </p>
-                            <p className="mt-0.5 text-[11px] text-slate-600 line-clamp-2">
-                              {prod.subtitle}
-                            </p>
                             <a
                               href={prodUrl}
                               target="_blank"
@@ -499,17 +564,22 @@ export default function ArenerosChatWidget() {
                               onClick={() =>
                                 trackClick("chat-product-card", {
                                   session_id: sessionId,
-                                  article_slug: prod.id,
+                                  article_slug: prod.asin || prod.id,
                                   article_title: prod.title,
                                   category: "amazon",
                                   target_url: prodUrl,
                                 })
                               }
-                              className="mt-2 flex w-full items-center justify-center gap-1.5 rounded-xl bg-amber-500 px-3 py-2 text-xs font-extrabold text-slate-950 hover:bg-amber-400 transition"
+                              className="mt-2.5 flex w-full items-center justify-center gap-1.5 rounded-xl bg-amber-500 px-3 py-2 text-xs font-extrabold text-slate-950 hover:bg-amber-400 transition"
                             >
-                              <span>🛒 Ver oferta hoy en {storeName}</span>
+                              <span>🛒 {ctaText}</span>
                               <span>↗</span>
                             </a>
+                            {showLiveES && (
+                              <p className="mt-1 text-center text-[9px] text-slate-500">
+                                Precio en Amazon.es sujeto a cambios.
+                              </p>
+                            )}
                           </div>
                         );
                       })}

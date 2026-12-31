@@ -19,6 +19,7 @@ const SITE = "https://arenerosinteligentes.com";
 const ALLOWED_MODELS = ["gpt-4o-mini", "gpt-4o"];
 const AMAZON_TAG_ES = "arenerosinteligentes-21";
 const AMAZON_TAG_US = "arenerosinteligentes-20";
+const AMAZON_ENRICH_TIMEOUT_MS = 2200;
 
 export interface ArticleRow {
   slug: string;
@@ -47,104 +48,371 @@ export interface AmazonProductCard {
   badge: string;
   title: string;
   subtitle: string;
-  rating: string;
-  reviewsCount: string;
   urlES: string;
   urlUS: string;
+  asin?: string | null;
+  image?: string | null;
+  priceDisplay?: string | null;
+  listPriceDisplay?: string | null;
+  savingsPercentage?: number | null;
+  inStock?: boolean;
+  isOutOfStock?: boolean;
+  availabilityMessage?: string | null;
+  fetchedAt?: string | null;
+  live?: boolean;
+  ctaLabel?: string;
 }
 
-const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
+interface CuratedAmazonProduct extends AmazonProductCard {
+  queryES: string;
+  asinES?: string;
+}
+
+const AMAZON_PRODUCTS: Record<string, CuratedAmazonProduct> = {
   "petkit-pura-max-2": {
     id: "petkit-pura-max-2",
     badge: "🏆 #1 Más Vendido · Cilindro 76L Anti-Fugas",
-    title: "PETKIT Pura Max 2 — Arenero Autolimpiable Inteligente 76L con Sensores xSecure",
+    title:
+      "PETKIT Pura Max 2 — Arenero Autolimpiable Inteligente 76L con Sensores xSecure",
     subtitle:
       "Cilindro impermeable ShieldBase 360° sin juntas, 11 sensores de seguridad, control total por App WiFi y triple desodorización.",
-    urlES: `https://www.amazon.es/s?k=${encodeURIComponent("PETKIT Pura Max 2 arenero autolimpiable inteligente gatos automatico")}&tag=${AMAZON_TAG_ES}`,
-    urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("PETKIT PuraMax 2 Self Cleaning Cat Litter Box Automatic")}&tag=${AMAZON_TAG_US}`,
+    queryES:
+      "PETKIT Pura Max 2 arenero autolimpiable inteligente gatos automatico",
+    urlES: `https://www.amazon.es/s?k=${encodeURIComponent(
+      "PETKIT Pura Max 2 arenero autolimpiable inteligente gatos automatico"
+    )}&tag=${AMAZON_TAG_ES}`,
+    urlUS: `https://www.amazon.com/s?k=${encodeURIComponent(
+      "PETKIT PuraMax 2 Self Cleaning Cat Litter Box Automatic"
+    )}&tag=${AMAZON_TAG_US}`,
   },
   "neakasa-m1-open": {
     id: "neakasa-m1-open",
     badge: "🐈 #1 Mejor Arenero Abierto (Gatos Grandes)",
-    title: "Neakasa M1 Open-Top — Arenero Automático Abierto para Gatos Grandes y Miedosos",
+    title:
+      "Neakasa M1 Open-Top — Arenero Automático Abierto para Gatos Grandes y Miedosos",
     subtitle:
       "Diseño abierto sin techo que elimina la claustrofobia felina, ideal para Maine Coon y gatos grandes, con cajón de 11.2 L.",
-    urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Neakasa M1 arenero autolimpiable abierto gatos automatico")}&tag=${AMAZON_TAG_ES}`,
-    urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Neakasa M1 Open Top Self Cleaning Cat Litter Box")}&tag=${AMAZON_TAG_US}`,
+    queryES: "Neakasa M1 arenero autolimpiable abierto gatos automatico",
+    urlES: `https://www.amazon.es/s?k=${encodeURIComponent(
+      "Neakasa M1 arenero autolimpiable abierto gatos automatico"
+    )}&tag=${AMAZON_TAG_ES}`,
+    urlUS: `https://www.amazon.com/s?k=${encodeURIComponent(
+      "Neakasa M1 Open Top Self Cleaning Cat Litter Box"
+    )}&tag=${AMAZON_TAG_US}`,
   },
   "litter-robot-4": {
     id: "litter-robot-4",
     badge: "👑 Gama Ultra-Premium · Láser OmniSense",
-    title: "Litter-Robot 4 Whisker — Arenero Rotatorio Premium con Sensores Láser y Radar",
+    title:
+      "Litter-Robot 4 Whisker — Arenero Rotatorio Premium con Sensores Láser y Radar",
     subtitle:
       "Tecnología de cortina láser y sensores de peso de alta precisión, apertura frontal extra amplia y 34 dB WhisperQuiet.",
-    urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Litter Robot 4 Whisker arenero autolimpiable automatico gatos premium")}&tag=${AMAZON_TAG_ES}`,
-    urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Litter-Robot 4 Whisker Automatic Self Cleaning Cat Litter Box")}&tag=${AMAZON_TAG_US}`,
+    queryES:
+      "Litter Robot 4 Whisker arenero autolimpiable automatico gatos premium",
+    urlES: `https://www.amazon.es/s?k=${encodeURIComponent(
+      "Litter Robot 4 Whisker arenero autolimpiable automatico gatos premium"
+    )}&tag=${AMAZON_TAG_ES}`,
+    urlUS: `https://www.amazon.com/s?k=${encodeURIComponent(
+      "Litter-Robot 4 Whisker Automatic Self Cleaning Cat Litter Box"
+    )}&tag=${AMAZON_TAG_US}`,
   },
   "petkit-purobot-ultra": {
     id: "petkit-purobot-ultra",
     badge: "📹 Nuevo con Cámara IA 180° + Empacado Auto",
-    title: "PETKIT Purobot Ultra — Arenero Inteligente con Cámara IA y Sellado Automático",
+    title:
+      "PETKIT Purobot Ultra — Arenero Inteligente con Cámara IA y Sellado Automático",
     subtitle:
       "Reconocimiento facial multi-gato mediante cámara 1080p, análisis visual de heces/orina y sellado de bolsa sin contacto.",
-    urlES: `https://www.amazon.es/s?k=${encodeURIComponent("PETKIT Purobot Ultra camara IA arenero autolimpiable gatos")}&tag=${AMAZON_TAG_ES}`,
-    urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("PETKIT Purobot Ultra AI Camera Self Cleaning Cat Litter Box")}&tag=${AMAZON_TAG_US}`,
+    queryES: "PETKIT Purobot Ultra camara IA arenero autolimpiable gatos",
+    urlES: `https://www.amazon.es/s?k=${encodeURIComponent(
+      "PETKIT Purobot Ultra camara IA arenero autolimpiable gatos"
+    )}&tag=${AMAZON_TAG_ES}`,
+    urlUS: `https://www.amazon.com/s?k=${encodeURIComponent(
+      "PETKIT Purobot Ultra AI Camera Self Cleaning Cat Litter Box"
+    )}&tag=${AMAZON_TAG_US}`,
   },
   "meowant-mw-sc01": {
     id: "meowant-mw-sc01",
     badge: "💸 Mejor Calidad/Precio Compacto (13.5 cm)",
-    title: "MeoWant MW-SC01 / MW-SC02 — Arenero Autolimpiable Silencioso con Entrada Baja",
+    title:
+      "MeoWant MW-SC01 / MW-SC02 — Arenero Autolimpiable Silencioso con Entrada Baja",
     subtitle:
       "El superventas compacto de entrada baja (13.5 cm) ideal para pisos pequeños, gatitos mayores de 1.5 kg y gatos senior.",
-    urlES: `https://www.amazon.es/s?k=${encodeURIComponent("MeoWant arenero autolimpiable gatos automatico WiFi")}&tag=${AMAZON_TAG_ES}`,
-    urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("MeoWant Self Cleaning Cat Litter Box Automatic WiFi")}&tag=${AMAZON_TAG_US}`,
+    queryES: "MeoWant arenero autolimpiable gatos automatico WiFi",
+    urlES: `https://www.amazon.es/s?k=${encodeURIComponent(
+      "MeoWant arenero autolimpiable gatos automatico WiFi"
+    )}&tag=${AMAZON_TAG_ES}`,
+    urlUS: `https://www.amazon.com/s?k=${encodeURIComponent(
+      "MeoWant Self Cleaning Cat Litter Box Automatic WiFi"
+    )}&tag=${AMAZON_TAG_US}`,
   },
   "catlink-scooper-pro": {
     id: "catlink-scooper-pro",
     badge: "🏥 Mejor Telemetría Multi-Gato + Cajón 13L",
-    title: "CATLINK Scooper Pro Ultra / BayMax — Arenero Automático con Cajón Gigante de 13 L",
+    title:
+      "CATLINK Scooper Pro Ultra / BayMax — Arenero Automático con Cajón Gigante de 13 L",
     subtitle:
       "Cajón inferior de 13 litros (hasta 21 días), filtro de carbón + UV y gráficos clínicos por gato en la App CATLINK.",
-    urlES: `https://www.amazon.es/s?k=${encodeURIComponent("CATLINK Scooper Pro arenero autolimpiable automatico gatos")}&tag=${AMAZON_TAG_ES}`,
-    urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("CATLINK Self Cleaning Cat Litter Box Scooper Pro Luxury")}&tag=${AMAZON_TAG_US}`,
+    queryES: "CATLINK Scooper Pro arenero autolimpiable automatico gatos",
+    urlES: `https://www.amazon.es/s?k=${encodeURIComponent(
+      "CATLINK Scooper Pro arenero autolimpiable automatico gatos"
+    )}&tag=${AMAZON_TAG_ES}`,
+    urlUS: `https://www.amazon.com/s?k=${encodeURIComponent(
+      "CATLINK Self Cleaning Cat Litter Box Scooper Pro Luxury"
+    )}&tag=${AMAZON_TAG_US}`,
   },
   "litter-bentonita-ultra": {
     id: "litter-bentonita-ultra",
     badge: "🪨 #1 Arena Bentonita para Areneros Automáticos",
-    title: "Arena de Bentonita Sódica Ultra-Aglomerante 99.9% Libre de Polvo (Grano Fino 1-2 mm)",
+    title:
+      "Arena de Bentonita Sódica Ultra-Aglomerante 99.9% Libre de Polvo (Grano Fino 1-2 mm)",
     subtitle:
       "Forma bolas compactas en 3 segundos que no se rompen al girar el tambor ni ensucian los sensores láser.",
-    urlES: `https://www.amazon.es/s?k=${encodeURIComponent("arena aglomerante gatos bentonita sin polvo carbon activado")}&tag=${AMAZON_TAG_ES}`,
-    urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Dr Elseys Ultra Boxiecat Pro Clumping Clay Cat Litter Dust Free")}&tag=${AMAZON_TAG_US}`,
+    queryES: "arena aglomerante gatos bentonita sin polvo carbon activado",
+    urlES: `https://www.amazon.es/s?k=${encodeURIComponent(
+      "arena aglomerante gatos bentonita sin polvo carbon activado"
+    )}&tag=${AMAZON_TAG_ES}`,
+    urlUS: `https://www.amazon.com/s?k=${encodeURIComponent(
+      "Dr Elseys Ultra Boxiecat Pro Clumping Clay Cat Litter Dust Free"
+    )}&tag=${AMAZON_TAG_US}`,
   },
   "litter-tofu-pellets": {
     id: "litter-tofu-pellets",
     badge: "🌱 #1 Arena de Tofu Corto (1.5 mm) Compatible",
-    title: "Arena Vegetal de Tofu en Micro-Pellets (1.5 mm) para Areneros Inteligentes",
+    title:
+      "Arena Vegetal de Tofu en Micro-Pellets (1.5 mm) para Areneros Inteligentes",
     subtitle:
       "Micro-pellets cortos diseñados para pasar por las rejillas de Petkit, Neakasa, Catlink y Litter-Robot sin desperdicio.",
-    urlES: `https://www.amazon.es/s?k=${encodeURIComponent("arena tofu gatos aglomerante pellets finos arenero automatico")}&tag=${AMAZON_TAG_ES}`,
-    urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("PIDAN PETKIT Tofu Cat Litter Clumping Flushable Automatic Litter Box")}&tag=${AMAZON_TAG_US}`,
+    queryES: "arena tofu gatos aglomerante pellets finos arenero automatico",
+    urlES: `https://www.amazon.es/s?k=${encodeURIComponent(
+      "arena tofu gatos aglomerante pellets finos arenero automatico"
+    )}&tag=${AMAZON_TAG_ES}`,
+    urlUS: `https://www.amazon.com/s?k=${encodeURIComponent(
+      "PIDAN PETKIT Tofu Cat Litter Clumping Flushable Automatic Litter Box"
+    )}&tag=${AMAZON_TAG_US}`,
   },
   "bags-deodorizer-pack": {
     id: "bags-deodorizer-pack",
     badge: "🛍️ Pack Ahorro Bolsas + Desodorizador N50",
-    title: "Pack de Bolsas de Recambio Ultra-Gruesas con Cordón + Recambios Desodorizantes N50",
+    title:
+      "Pack de Bolsas de Recambio Ultra-Gruesas con Cordón + Recambios Desodorizantes N50",
     subtitle:
       "Bolsas de polietileno reforzado anti-desgarros y bloques neutralizadores de amoníaco para el cajón de residuos.",
-    urlES: `https://www.amazon.es/s?k=${encodeURIComponent("bolsas recambio arenero autolimpiable PETKIT N50 desodorizante carbon")}&tag=${AMAZON_TAG_ES}`,
-    urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Automatic Cat Litter Box Liner Bags Drawstring PETKIT N50 Deodorizer")}&tag=${AMAZON_TAG_US}`,
+    queryES:
+      "bolsas recambio arenero autolimpiable PETKIT N50 desodorizante carbon",
+    urlES: `https://www.amazon.es/s?k=${encodeURIComponent(
+      "bolsas recambio arenero autolimpiable PETKIT N50 desodorizante carbon"
+    )}&tag=${AMAZON_TAG_ES}`,
+    urlUS: `https://www.amazon.com/s?k=${encodeURIComponent(
+      "Automatic Cat Litter Box Liner Bags Drawstring PETKIT N50 Deodorizer"
+    )}&tag=${AMAZON_TAG_US}`,
   },
   "mat-honeycomb-xxl": {
     id: "mat-honeycomb-xxl",
     badge: "🐾 #1 Alfombrilla Atrapa-Arena Panal XXL",
-    title: "Alfombrilla Panal EVA Doble Capa Impermeable XXL (90×60 cm) + Rampa Escalón",
+    title:
+      "Alfombrilla Panal EVA Doble Capa Impermeable XXL (90×60 cm) + Rampa Escalón",
     subtitle:
       "Atrapa el 95% de los granos que salen en las patas del gato al saltar del arenero inteligente.",
-    urlES: `https://www.amazon.es/s?k=${encodeURIComponent("alfombrilla arenero gatos doble capa panal impermeable XXL")}&tag=${AMAZON_TAG_ES}`,
-    urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Double Layer Honeycomb Cat Litter Trapping Mat Waterproof XXL")}&tag=${AMAZON_TAG_US}`,
+    queryES: "alfombrilla arenero gatos doble capa panal impermeable XXL",
+    urlES: `https://www.amazon.es/s?k=${encodeURIComponent(
+      "alfombrilla arenero gatos doble capa panal impermeable XXL"
+    )}&tag=${AMAZON_TAG_ES}`,
+    urlUS: `https://www.amazon.com/s?k=${encodeURIComponent(
+      "Double Layer Honeycomb Cat Litter Trapping Mat Waterproof XXL"
+    )}&tag=${AMAZON_TAG_US}`,
   },
 };
+
+function applyTagES(rawUrl: string | null | undefined, fallback: string): string {
+  if (!rawUrl) return fallback;
+  try {
+    const parsed = new URL(rawUrl);
+    if (/amazon\.es$/i.test(parsed.hostname)) {
+      parsed.searchParams.set("tag", AMAZON_TAG_ES);
+      return parsed.toString();
+    }
+    return rawUrl;
+  } catch {
+    return fallback;
+  }
+}
+
+function toPublicCard(
+  curated: CuratedAmazonProduct,
+  region: "ES" | "US"
+): AmazonProductCard {
+  const storeName = region === "ES" ? "Amazon.es" : "Amazon.com";
+  return {
+    id: curated.id,
+    badge: curated.badge,
+    title: curated.title,
+    subtitle: curated.subtitle,
+    urlES: curated.urlES,
+    urlUS: curated.urlUS,
+    live: false,
+    ctaLabel: `Ver oferta hoy en ${storeName}`,
+  };
+}
+
+function mergeLiveItem(
+  curated: CuratedAmazonProduct,
+  liveItem: Record<string, any> | null
+): AmazonProductCard {
+  const base = toPublicCard(curated, "ES");
+  if (!liveItem) return base;
+
+  const avail = String(liveItem.availability_type || "").toUpperCase();
+  const isOut =
+    typeof liveItem.is_out_of_stock === "boolean"
+      ? liveItem.is_out_of_stock
+      : avail === "OUT_OF_STOCK" ||
+        avail === "UNAVAILABLE" ||
+        avail === "PREORDER_UNAVAILABLE";
+  const inStock =
+    typeof liveItem.in_stock === "boolean"
+      ? liveItem.in_stock
+      : !isOut &&
+        (avail === "IN_STOCK" ||
+          avail === "IN_STOCK_SCARCE" ||
+          Boolean(liveItem.price_display));
+
+  const image =
+    liveItem.image_large_url || liveItem.image_medium_url || null;
+  const priceDisplay =
+    typeof liveItem.price_display === "string" && liveItem.price_display
+      ? liveItem.price_display
+      : null;
+  const listPriceDisplay =
+    typeof liveItem.list_price_display === "string" &&
+    liveItem.list_price_display
+      ? liveItem.list_price_display
+      : null;
+  const savingsPercentage =
+    typeof liveItem.savings_percentage === "number" &&
+    liveItem.savings_percentage > 0
+      ? Math.round(liveItem.savings_percentage)
+      : null;
+
+  return {
+    ...base,
+    asin: liveItem.asin || curated.asinES || null,
+    image,
+    priceDisplay,
+    listPriceDisplay,
+    savingsPercentage,
+    inStock,
+    isOutOfStock: isOut,
+    availabilityMessage: liveItem.availability_message || null,
+    fetchedAt: liveItem.fetched_at || null,
+    live: Boolean(priceDisplay || image),
+    urlES: applyTagES(liveItem.detail_page_url, curated.urlES),
+    ctaLabel: isOut
+      ? "Ver alternativas en Amazon.es"
+      : priceDisplay
+      ? `Ver oferta (${priceDisplay}) en Amazon.es`
+      : "Ver oferta hoy en Amazon.es",
+  };
+}
+
+async function enrichProductES(
+  curated: CuratedAmazonProduct
+): Promise<AmazonProductCard> {
+  try {
+    const nowIso = new Date().toISOString();
+
+    // 1. Check amazon_products_cache by ASIN if available
+    if (curated.asinES) {
+      const { data: prodRow } = await supabase
+        .from("amazon_products_cache")
+        .select(
+          "asin,title,detail_page_url,image_large_url,image_medium_url,price_display,list_price_display,savings_percentage,availability_type,availability_message,fetched_at"
+        )
+        .eq("country", "ES")
+        .eq("partner_tag", AMAZON_TAG_ES)
+        .eq("asin", curated.asinES)
+        .gt("expires_at", nowIso)
+        .maybeSingle();
+
+      if (prodRow) {
+        return mergeLiveItem(curated, prodRow);
+      }
+    }
+
+    // 2. Check amazon_search_cache by normalized query_key
+    const cleanKeywords = curated.queryES.trim().slice(0, 140);
+    const queryKey = `all:${cleanKeywords.toLowerCase()}`;
+    const { data: searchCacheRow } = await supabase
+      .from("amazon_search_cache")
+      .select("items")
+      .eq("country", "ES")
+      .eq("query_key", queryKey)
+      .eq("partner_tag", AMAZON_TAG_ES)
+      .gt("expires_at", nowIso)
+      .maybeSingle();
+
+    if (
+      searchCacheRow &&
+      Array.isArray(searchCacheRow.items) &&
+      searchCacheRow.items.length > 0
+    ) {
+      return mergeLiveItem(
+        curated,
+        searchCacheRow.items[0] as Record<string, any>
+      );
+    }
+
+    // 3. Call amazon-products Edge Function with strict 2200ms timeout
+    if (!SUPABASE_URL) return toPublicCard(curated, "ES");
+
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), AMAZON_ENRICH_TIMEOUT_MS);
+    try {
+      const res = await fetch(`${SUPABASE_URL}/functions/v1/amazon-products`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          ...(SUPABASE_SERVICE_ROLE_KEY
+            ? { Authorization: `Bearer ${SUPABASE_SERVICE_ROLE_KEY}` }
+            : {}),
+        },
+        body: JSON.stringify({
+          action: "search",
+          country: "ES",
+          partner_tag: AMAZON_TAG_ES,
+          keywords: cleanKeywords,
+          limit: 1,
+        }),
+        signal: controller.signal,
+      });
+      clearTimeout(timer);
+
+      if (!res.ok) return toPublicCard(curated, "ES");
+      const data = await res.json().catch(() => null);
+      const first =
+        Array.isArray(data?.results) && data.results.length > 0
+          ? data.results[0]
+          : null;
+      return mergeLiveItem(curated, first);
+    } catch {
+      clearTimeout(timer);
+      return toPublicCard(curated, "ES");
+    }
+  } catch {
+    return toPublicCard(curated, "ES");
+  }
+}
+
+async function enrichRecommendedProducts(
+  curatedList: CuratedAmazonProduct[],
+  region: "ES" | "US"
+): Promise<AmazonProductCard[]> {
+  if (curatedList.length === 0) return [];
+  if (region !== "ES") {
+    return curatedList.map((p) => toPublicCard(p, "US"));
+  }
+  return await Promise.all(curatedList.map((p) => enrichProductES(p)));
+}
 
 function calculateCostUsd(
   model: string,
@@ -465,7 +733,7 @@ Deno.serve(async (req: Request) => {
     const visitorId = String(
       body.visitor_id || "ai-" + crypto.randomUUID().slice(0, 8)
     ).slice(0, 80);
-    const region = body.region === "US" ? "US" : "ES";
+    const region: "ES" | "US" = body.region === "US" ? "US" : "ES";
     const storeName = region === "ES" ? "Amazon.es" : "Amazon.com";
     const pageUrl = String(body.page_url || SITE + "/").slice(0, 500);
     const userAgent = String(
@@ -555,6 +823,7 @@ Tu doble misión es:
 2. AYUDAR ACTIVAMENTE A QUE COMPREN EL PRODUCTO IDEAL EN AMAZON (${storeName}):
    - Recomienda siempre el modelo o consumible exacto de nuestro CATÁLOGO AMAZON OFICIAL de abajo.
    - Incluye en tu texto un enlace Markdown directo al producto en ${storeName} usando su URL_${region} exacta y añade entre 1 y 2 IDs en "recommended_product_ids".
+   - NO inventes precios exactos en texto (los precios reales en vivo se muestran automáticamente en las tarjetas visuales).
 
 CATÁLOGO AMAZON OFICIAL (${storeName}):
 ${amazonCatalogPrompt}
@@ -630,12 +899,22 @@ Responde ÚNICAMENTE con un objeto JSON válido con estas 4 llaves exactas:
       .filter((r): r is ArticleRow => Boolean(r))
       .map(toArticleCard);
 
-    const productIds: string[] = Array.isArray(parsed.recommended_product_ids)
+    const rawProductIds: string[] = Array.isArray(parsed.recommended_product_ids)
       ? parsed.recommended_product_ids.slice(0, 2)
-      : ["petkit-pura-max-2"];
-    const recommendedProducts: AmazonProductCard[] = productIds
+      : [];
+    let curatedProducts: CuratedAmazonProduct[] = rawProductIds
       .map((id) => AMAZON_PRODUCTS[id])
-      .filter((p): p is AmazonProductCard => Boolean(p));
+      .filter((p): p is CuratedAmazonProduct => Boolean(p));
+
+    if (curatedProducts.length === 0) {
+      curatedProducts = [AMAZON_PRODUCTS["petkit-pura-max-2"]];
+    }
+
+    // Enrich recommended_products with Amazon Creators API ES live data (2200ms timeout, silent fallback)
+    const recommendedProducts = await enrichRecommendedProducts(
+      curatedProducts,
+      region
+    );
 
     const suggestedOptions: string[] = Array.isArray(parsed.suggested_options)
       ? parsed.suggested_options
@@ -663,6 +942,7 @@ Responde ÚNICAMENTE con un objeto JSON válido con estas 4 llaves exactas:
         role: "assistant",
         content: replyText,
         recommended_articles: recommendedArticles,
+        recommended_products: recommendedProducts,
         suggested_options: suggestedOptions,
         model: activeModel,
         prompt_tokens: promptTokens,
