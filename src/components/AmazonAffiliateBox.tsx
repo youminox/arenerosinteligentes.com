@@ -350,7 +350,7 @@ export default function AmazonAffiliateBox({
   const changeRegion = (next: AmazonStoreRegion) => {
     setRegion(next);
     try {
-      window.localStorage.setItem("ai_amazon_region", next);
+      window.localStorage.setItem("ai_amazon_region_v2", next);
     } catch {
       // ignore
     }

@@ -59,31 +59,14 @@ export function buildAmazonUrl(
  * Detecta automáticamente si el usuario navega desde España/Europa (ES) o América (US)
  */
 export function detectUserAmazonRegion(): AmazonStoreRegion {
-  if (typeof window === "undefined") {
-    return "ES";
-  }
+  if (typeof window === "undefined") return "ES";
   try {
-    const saved = window.localStorage.getItem("ai_amazon_region");
+    const saved = window.localStorage.getItem("ai_amazon_region_v2");
     if (saved === "ES" || saved === "US") return saved;
   } catch {
-    // ignore
+    // ignore storage errors
   }
-  try {
-    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-    const lang = (navigator.language || "").toLowerCase();
-    if (
-      tz === "Europe/Madrid" ||
-      tz === "Atlantic/Canary" ||
-      tz === "Europe/Ceuta" ||
-      tz.startsWith("Europe/") ||
-      lang === "es-es"
-    ) {
-      return "ES";
-    }
-    return "US";
-  } catch {
-    return "ES";
-  }
+  return "ES";
 }
 
 export const CATALOG: Record<string, AmazonProductRecommendation> = {
